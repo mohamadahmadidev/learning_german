@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "name": "فارسی",
+    "dir": "rtl",
+    "lang": "fa"
+  },
+  "app": {
+    "title": "واژه‌های آلمانی",
+    "tagline": "واژه‌های آلمانی را درس به درس یاد بگیرید."
+  },
+  "nav": {
+    "home": "خانه",
+    "levels": "سطح‌ها",
+    "lessons": "درس‌ها",
+    "learned": "واژه‌های یادگرفته",
+    "profile": "پروفایل",
+    "back": "بازگشت",
+    "menu": "منو",
+    "language": "زبان برنامه",
+    "theme": "نمای برنامه"
+  },
+  "theme": {
+    "system": "سیستم",
+    "light": "روشن",
+    "dark": "تیره",
+    "toggle": "تغییر نما"
+  },
+  "welcome": {
+    "heading": "واژه‌های آلمانی را ماندگار یاد بگیرید",
+    "body": "کارت‌های برگردان با جمله نمونه، ترجمه و صدا. پیشرفت شما ذخیره می‌شود تا روی هر دستگاهی ادامه دهید.",
+    "start": "شروع یادگیری",
+    "haveCode": "کد دارم",
+    "codeLabel": "کد شما",
+    "codePlaceholder": "مثلاً K7mPq2XbRtVn",
+    "continue": "ادامه",
+    "cancel": "لغو",
+    "invalidCode": "این کد درست به نظر نمی‌رسد. کد ۱۰ تا ۱۲ حرف و رقم است.",
+    "notFound": "این کد پیدا نشد. آن را بررسی کنید و دوباره تلاش کنید.",
+    "creating": "در حال آماده‌سازی...",
+    "feature1": "۶۸۲ واژه سطح A1 از فهرست رسمی گوته",
+    "feature2": "جمله نمونه، ترجمه و صدا روی هر کارت",
+    "feature3": "بدون ثبت‌نام و رمز - فقط یک کد"
+  },
+  "home": {
+    "greeting": "خوش آمدید",
+    "continueLearning": "ادامه از جایی که بودید",
+    "lessonProgress": "درس {n}، واژه {i} از {total}",
+    "allDone": "همه واژه‌های این سطح را یاد گرفتید. آفرین.",
+    "chooseLevel": "انتخاب سطح",
+    "currentLevel": "سطح کنونی"
+  },
+  "levels": {
+    "heading": "سطح خود را انتخاب کنید",
+    "body": "با A1 شروع کنید. سطح‌های بعدی به‌تدریج با آماده شدن ترجمه‌ها اضافه می‌شوند.",
+    "words": "{count} واژه",
+    "lessons": "{count} درس",
+    "comingSoon": "به‌زودی",
+    "comingSoonNote": "پس از آماده شدن ترجمه‌های فارسی فعال می‌شود.",
+    "open": "بازکردن",
+    "continue": "ادامه",
+    "start": "شروع",
+    "progress": "{learned} واژه از {total} یاد گرفته شد"
+  },
+  "lessons": {
+    "heading": "درس‌های {level}",
+    "lesson": "درس {n}",
+    "locked": "قفل",
+    "lockedWhy": "برای باز شدن این درس، درس {n} را کامل کنید.",
+    "complete": "کامل",
+    "inProgress": "در جریان",
+    "notStarted": "شروع نشده",
+    "progress": "{learned} / {total}",
+    "levelProgress": "{learned} واژه از {total} یاد گرفته شد",
+    "open": "باز کردن درس {n}",
+    "words": "واژه"
+  },
+  "card": {
+    "position": "{i} / {total}",
+    "flipHint": "برای دیدن معنی روی کارت بزنید",
+    "flipBack": "برای بازگشت بزنید",
+    "flip": "برگرداندن کارت",
+    "learned": "یاد گرفتم",
+    "markLearned": "علامت زدن به‌عنوان یادگرفته",
+    "markNotLearned": "برداشتن علامت",
+    "previous": "واژه پیشین",
+    "next": "واژه بعدی",
+    "speakWord": "شنیدن واژه",
+    "speakSentence": "شنیدن جمله",
+    "showBoth": "نمایش انگلیسی و فارسی",
+    "hideBoth": "نمایش یک زبان",
+    "meaning": "معنی",
+    "example": "نمونه",
+    "translation": "ترجمه",
+    "noTranslation": "ترجمه هنوز موجود نیست.",
+    "lessonLabel": "درس {n}",
+    "finishLesson": "بازگشت به درس‌ها",
+    "typeNoun": "اسم",
+    "typeVerb": "فعل",
+    "typeOther": "واژه"
+  },
+  "celebrate": {
+    "heading": "درس {n} کامل شد!",
+    "unlocked": "درس {n} باز شد.",
+    "levelDone": "همه درس‌های این سطح را تمام کردید.",
+    "nextLesson": "شروع درس {n}",
+    "backToLessons": "بازگشت به درس‌ها",
+    "close": "بستن"
+  },
+  "learned": {
+    "heading": "واژه‌های یادگرفته",
+    "count": "{count} واژه",
+    "empty": "هنوز واژه‌ای نیست",
+    "emptyBody": "واژه‌هایی که یادگرفته علامت می‌زنید اینجا و به ترتیب درس نشان داده می‌شوند.",
+    "goLearn": "شروع یادگیری",
+    "lesson": "درس {n}",
+    "openWord": "باز کردن {word}"
+  },
+  "profile": {
+    "heading": "پروفایل",
+    "yourCode": "کد شما",
+    "codeNote": "این کد را ذخیره کنید تا روی دستگاه دیگری ادامه دهید.",
+    "copy": "کپی کد",
+    "copied": "کپی شد",
+    "created": "ساخته‌شده در {date}",
+    "settings": "تنظیمات",
+    "interfaceLanguage": "زبان برنامه",
+    "translationLanguage": "زبان ترجمه",
+    "translationNote": "معنی‌های روی کارت با این زبان نشان داده می‌شوند.",
+    "audioSpeed": "سرعت صدا",
+    "audioNormal": "معمولی",
+    "audioSlow": "آهسته",
+    "theme": "نما",
+    "level": "سطح",
+    "switchLevel": "تغییر سطح",
+    "signOut": "استفاده از کد دیگر",
+    "signOutConfirm": "این دستگاه کد شما را فراموش می‌کند. مطمئن شوید آن را ذخیره کرده‌اید.",
+    "signOutNote": "پیشرفت شما روی سرور محفوظ می‌ماند.",
+    "confirm": "بله، فراموش کن",
+    "cancel": "لغو"
+  },
+  "audio": {
+    "unavailable": "مرورگر شما صدای آلمانی ندارد، پس پخش صدا خاموش است."
+  },
+  "sync": {
+    "offline": "آفلاین - بعداً ذخیره می‌شود",
+    "syncing": "در حال ذخیره...",
+    "failed": "ذخیره نشد. تلاش دوباره...",
+    "saved": "ذخیره شد"
+  },
+  "errors": {
+    "heading": "مشکلی پیش آمد",
+    "loadLevel": "واژه‌های این سطح بارگذاری نشد.",
+    "retry": "تلاش دوباره",
+    "notFound": "این صفحه پیدا نشد.",
+    "goHome": "رفتن به خانه",
+    "lessonLocked": "این درس هنوز قفل است."
+  },
+  "a11y": {
+    "loading": "بارگذاری",
+    "progressBar": "پیشرفت",
+    "skipToContent": "رفتن به محتوا"
+  }
+}

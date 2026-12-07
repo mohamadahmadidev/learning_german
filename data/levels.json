@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a1",
+    "name": "A1",
+    "file": "a1_vocabulary.json",
+    "enabled": true,
+    "lessonSize": 30,
+    "translations": ["en", "fa"]
+  },
+  {
+    "id": "a2",
+    "name": "A2",
+    "file": "a2_vocabulary.json",
+    "enabled": false,
+    "lessonSize": 30,
+    "translations": ["en"]
+  },
+  {
+    "id": "b1",
+    "name": "B1",
+    "file": "b1_vocabulary.json",
+    "enabled": false,
+    "lessonSize": 30,
+    "translations": ["en"]
+  }
+]

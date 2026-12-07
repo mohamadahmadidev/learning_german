@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "name": "English",
+    "dir": "ltr",
+    "lang": "en"
+  },
+  "app": {
+    "title": "German Words",
+    "tagline": "Learn German vocabulary, one lesson at a time."
+  },
+  "nav": {
+    "home": "Home",
+    "levels": "Levels",
+    "lessons": "Lessons",
+    "learned": "Learned words",
+    "profile": "Profile",
+    "back": "Back",
+    "menu": "Menu",
+    "language": "Interface language",
+    "theme": "Theme"
+  },
+  "theme": {
+    "system": "System",
+    "light": "Light",
+    "dark": "Dark",
+    "toggle": "Switch theme"
+  },
+  "welcome": {
+    "heading": "Learn German vocabulary that sticks",
+    "body": "Flip cards with example sentences, translations and audio. Your progress is saved, so you can continue on any device.",
+    "start": "Start learning",
+    "haveCode": "I already have a code",
+    "codeLabel": "Your code",
+    "codePlaceholder": "e.g. K7mPq2XbRtVn",
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "invalidCode": "That code doesn't look right. It is 10-12 letters and digits.",
+    "notFound": "We couldn't find that code. Check it and try again.",
+    "creating": "Setting things up...",
+    "feature1": "682 A1 words from the official Goethe list",
+    "feature2": "Example sentence, translation and audio on every card",
+    "feature3": "No sign-up, no password - just a code"
+  },
+  "home": {
+    "greeting": "Welcome back",
+    "continueLearning": "Continue where you left off",
+    "lessonProgress": "Lesson {n}, word {i} of {total}",
+    "allDone": "You have learned every word in this level. Wonderful.",
+    "chooseLevel": "Choose a level",
+    "currentLevel": "Current level"
+  },
+  "levels": {
+    "heading": "Choose your level",
+    "body": "Start with A1. More levels arrive as their translations are finished.",
+    "words": "{count} words",
+    "lessons": "{count} lessons",
+    "comingSoon": "Coming soon",
+    "comingSoonNote": "Available once the Persian translations are ready.",
+    "open": "Open",
+    "continue": "Continue",
+    "start": "Start",
+    "progress": "{learned} of {total} words learned"
+  },
+  "lessons": {
+    "heading": "{level} lessons",
+    "lesson": "Lesson {n}",
+    "locked": "Locked",
+    "lockedWhy": "Finish lesson {n} to unlock this one.",
+    "complete": "Complete",
+    "inProgress": "In progress",
+    "notStarted": "Not started",
+    "progress": "{learned} / {total}",
+    "levelProgress": "{learned} of {total} words learned",
+    "open": "Open lesson {n}",
+    "words": "words"
+  },
+  "card": {
+    "position": "{i} / {total}",
+    "flipHint": "Tap the card to see the meaning",
+    "flipBack": "Tap to go back",
+    "flip": "Flip card",
+    "learned": "Learned",
+    "markLearned": "Mark as learned",
+    "markNotLearned": "Mark as not learned",
+    "previous": "Previous word",
+    "next": "Next word",
+    "speakWord": "Listen to the word",
+    "speakSentence": "Listen to the sentence",
+    "showBoth": "Show English and Persian",
+    "hideBoth": "Show one language",
+    "meaning": "Meaning",
+    "example": "Example",
+    "translation": "Translation",
+    "noTranslation": "Translation not available yet.",
+    "lessonLabel": "Lesson {n}",
+    "finishLesson": "Back to lessons",
+    "typeNoun": "noun",
+    "typeVerb": "verb",
+    "typeOther": "word"
+  },
+  "celebrate": {
+    "heading": "Lesson {n} complete!",
+    "unlocked": "Lesson {n} is now unlocked.",
+    "levelDone": "You finished every lesson in this level.",
+    "nextLesson": "Start lesson {n}",
+    "backToLessons": "Back to lessons",
+    "close": "Close"
+  },
+  "learned": {
+    "heading": "Learned words",
+    "count": "{count} words",
+    "empty": "No words yet",
+    "emptyBody": "Words you tick as learned show up here, grouped by lesson.",
+    "goLearn": "Start learning",
+    "lesson": "Lesson {n}",
+    "openWord": "Open {word}"
+  },
+  "profile": {
+    "heading": "Profile",
+    "yourCode": "Your code",
+    "codeNote": "Save this code to continue on another device.",
+    "copy": "Copy code",
+    "copied": "Copied",
+    "created": "Account created {date}",
+    "settings": "Settings",
+    "interfaceLanguage": "Interface language",
+    "translationLanguage": "Translation language",
+    "translationNote": "Which language the meanings on the cards use.",
+    "audioSpeed": "Audio speed",
+    "audioNormal": "Normal",
+    "audioSlow": "Slow",
+    "theme": "Appearance",
+    "level": "Level",
+    "switchLevel": "Change level",
+    "signOut": "Use a different code",
+    "signOutConfirm": "This device will forget your code. Make sure you saved it.",
+    "signOutNote": "Your progress stays safe on the server.",
+    "confirm": "Yes, forget it",
+    "cancel": "Cancel"
+  },
+  "audio": {
+    "unavailable": "Your browser has no German voice installed, so audio is turned off."
+  },
+  "sync": {
+    "offline": "Offline - changes will sync",
+    "syncing": "Saving...",
+    "failed": "Couldn't save. Retrying...",
+    "saved": "Saved"
+  },
+  "errors": {
+    "heading": "Something went wrong",
+    "loadLevel": "We couldn't load the words for this level.",
+    "retry": "Try again",
+    "notFound": "We couldn't find that page.",
+    "goHome": "Go home",
+    "lessonLocked": "That lesson is still locked."
+  },
+  "a11y": {
+    "loading": "Loading",
+    "progressBar": "Progress",
+    "skipToContent": "Skip to content"
+  }
+}

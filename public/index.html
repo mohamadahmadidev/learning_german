@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="h-full">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>German Words</title>
+    <meta name="description" content="Learn German vocabulary level by level with flip cards, example sentences, translations and audio." />
+    <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#11141b" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/css/app.css" />
+    <script>
+      // Apply theme and text direction before the first paint to avoid a flash.
+      (function () {
+        try {
+          var prefs = JSON.parse(localStorage.getItem('lg.prefs') || '{}');
+          var theme = prefs.theme || 'system';
+          var dark = theme === 'dark' || (theme === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+          document.documentElement.classList.toggle('dark', dark);
+          if (prefs.lang) {
+            document.documentElement.lang = prefs.lang;
+            document.documentElement.dir = prefs.lang === 'fa' ? 'rtl' : 'ltr';
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="flex min-h-full flex-col">
+    <a href="#main" class="sr-only-focusable btn-primary absolute start-4 top-4 z-50" data-i18n="a11y.skipToContent">Skip to content</a>
+
+    <header
+      id="app-header"
+      class="sticky top-0 z-30 border-b border-ink-200/70 bg-ink-50/85 backdrop-blur-md dark:border-ink-800 dark:bg-ink-950/85"
+      hidden
+    >
+      <div class="mx-auto flex h-16 w-full max-w-3xl items-center gap-1 px-4">
+        <a
+          href="#/"
+          class="me-auto flex min-h-[44px] items-center gap-2 rounded-xl px-1 text-base font-bold tracking-tight text-ink-900 dark:text-ink-50"
+        >
+          <span class="grid h-8 w-8 shrink-0 place-items-center rounded-xl bg-brand-600 text-sm font-black text-white dark:bg-brand-500 dark:text-ink-950">DE</span>
+          <span class="hidden truncate xs:inline" data-i18n="app.title">German Words</span>
+        </a>
+
+        <div id="sync-indicator" class="me-1" aria-live="polite"></div>
+
+        <div id="lang-switcher" class="relative"></div>
+
+        <button id="theme-toggle" type="button" class="icon-btn" data-i18n-aria="theme.toggle"></button>
+
+        <a href="#/learned" id="nav-learned" class="icon-btn" data-i18n-aria="nav.learned"></a>
+        <a href="#/profile" id="nav-profile" class="icon-btn" data-i18n-aria="nav.profile"></a>
+      </div>
+    </header>
+
+    <main id="main" class="mx-auto w-full max-w-3xl flex-1 px-4 pb-24 pt-6" tabindex="-1">
+      <div class="space-y-4" aria-busy="true">
+        <div class="skeleton h-8 w-2/3"></div>
+        <div class="skeleton h-40 w-full"></div>
+        <div class="skeleton h-40 w-full"></div>
+      </div>
+    </main>
+
+    <div id="toast-root" class="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex flex-col items-center gap-2 px-4" aria-live="polite"></div>
+    <div id="modal-root"></div>
+
+    <noscript>
+      <div class="p-6 text-center">This app needs JavaScript to run.</div>
+    </noscript>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>

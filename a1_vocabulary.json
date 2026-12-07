@@ -1,0 +1,5482 @@
+{
+ "title": "German A1 vocabulary with example sentences",
+ "level": "A1 (CEFR)",
+ "source": {
+  "name": "Goethe-Zertifikat A1: Start Deutsch 1 – Wortliste",
+  "publisher": "Goethe-Institut",
+  "edition": "2004 (reprint 2012)",
+  "url": "https://www.goethe.de/pro/relaunch/prf/de/A1_SD1_Wortliste_02.pdf",
+  "note": "Headwords and their forms (article, plural, verb forms) follow the official alphabetical list. Example sentences and translations are new, not copied from the list."
+ },
+ "how_to_read": {
+  "vocab": "The word as it appears in the official list. Nouns: article + plural ending (¨ = umlaut in the plural, - = no change). Verbs: infinitive only (the official A1 list gives no other forms).",
+  "type": "noun, verb or other",
+  "meaning": "Short English meaning",
+  "german": "Example sentence; the A1 word is wrapped in ** **",
+  "english": "Translation; the matching English word is wrapped in ** **"
+ },
+ "notes": [
+  "The thematic groups at the front of the official list (numbers, days, colours, countries, etc.) are not included.",
+  "Words the official list repeats (an sein, auf sein) appear once.",
+  "Other words in each sentence are kept to A1 level."
+ ],
+ "count": 682,
+ "entries": [
+  {
+   "id": 1,
+   "vocab": "ab",
+   "type": "other",
+   "meaning": "from (time); off",
+   "german": "**Ab** Montag arbeite ich wieder.",
+   "english": "I'm working again **from** Monday."
+  },
+  {
+   "id": 2,
+   "vocab": "aber",
+   "type": "other",
+   "meaning": "but",
+   "german": "Das Auto ist schön, **aber** sehr teuer.",
+   "english": "The car is nice **but** very expensive."
+  },
+  {
+   "id": 3,
+   "vocab": "abfahren",
+   "type": "verb",
+   "meaning": "to leave, to depart",
+   "german": "Der Bus **fährt** um acht Uhr **ab**.",
+   "english": "The bus **leaves** at eight o'clock."
+  },
+  {
+   "id": 4,
+   "vocab": "die Abfahrt",
+   "type": "noun",
+   "meaning": "departure",
+   "german": "Wann ist die **Abfahrt**?",
+   "english": "When is the **departure**?"
+  },
+  {
+   "id": 5,
+   "vocab": "abgeben",
+   "type": "verb",
+   "meaning": "to hand in",
+   "german": "Bitte **geben** Sie das Formular hier **ab**.",
+   "english": "Please **hand in** the form here."
+  },
+  {
+   "id": 6,
+   "vocab": "abholen",
+   "type": "verb",
+   "meaning": "to pick up, to collect",
+   "german": "Ich **hole** dich um sechs am Bahnhof **ab**.",
+   "english": "I'll **pick** you **up** at the station at six."
+  },
+  {
+   "id": 7,
+   "vocab": "der Absender",
+   "type": "noun",
+   "meaning": "sender",
+   "german": "Auf dem Brief steht kein **Absender**.",
+   "english": "There's no **sender** on the letter."
+  },
+  {
+   "id": 8,
+   "vocab": "Achtung",
+   "type": "other",
+   "meaning": "attention, watch out",
+   "german": "**Achtung**, der Zug kommt!",
+   "english": "**Watch out**, the train is coming!"
+  },
+  {
+   "id": 9,
+   "vocab": "die Adresse, -n",
+   "type": "noun",
+   "meaning": "address",
+   "german": "Wie ist deine **Adresse**?",
+   "english": "What's your **address**?"
+  },
+  {
+   "id": 10,
+   "vocab": "all-",
+   "type": "other",
+   "meaning": "all, everything",
+   "german": "Sind **alle** Kinder da?",
+   "english": "Are **all** the children here?"
+  },
+  {
+   "id": 11,
+   "vocab": "allein",
+   "type": "other",
+   "meaning": "alone",
+   "german": "Mein Opa wohnt **allein**.",
+   "english": "My grandpa lives **alone**."
+  },
+  {
+   "id": 12,
+   "vocab": "also",
+   "type": "other",
+   "meaning": "so, well",
+   "german": "**Also**, wir treffen uns um drei.",
+   "english": "**So**, we'll meet at three."
+  },
+  {
+   "id": 13,
+   "vocab": "alt",
+   "type": "other",
+   "meaning": "old",
+   "german": "Wie **alt** bist du?",
+   "english": "How **old** are you?"
+  },
+  {
+   "id": 14,
+   "vocab": "das Alter",
+   "type": "noun",
+   "meaning": "age",
+   "german": "Bitte schreiben Sie Name und **Alter**.",
+   "english": "Please write your name and **age**."
+  },
+  {
+   "id": 15,
+   "vocab": "an",
+   "type": "other",
+   "meaning": "at, on",
+   "german": "Wir warten **an** der Haltestelle.",
+   "english": "We're waiting **at** the stop."
+  },
+  {
+   "id": 16,
+   "vocab": "anbieten",
+   "type": "verb",
+   "meaning": "to offer",
+   "german": "Darf ich Ihnen einen Kaffee **anbieten**?",
+   "english": "May I **offer** you a coffee?"
+  },
+  {
+   "id": 17,
+   "vocab": "das Angebot, -e",
+   "type": "noun",
+   "meaning": "offer",
+   "german": "Heute sind Äpfel im **Angebot**.",
+   "english": "Apples are on special **offer** today."
+  },
+  {
+   "id": 18,
+   "vocab": "ander-",
+   "type": "other",
+   "meaning": "other",
+   "german": "Ich möchte die **andere** Jacke.",
+   "english": "I'd like the **other** jacket."
+  },
+  {
+   "id": 19,
+   "vocab": "anfangen",
+   "type": "verb",
+   "meaning": "to begin, to start",
+   "german": "Der Film **fängt** um acht **an**.",
+   "english": "The film **starts** at eight."
+  },
+  {
+   "id": 20,
+   "vocab": "der Anfang",
+   "type": "noun",
+   "meaning": "beginning",
+   "german": "Am **Anfang** war alles neu für mich.",
+   "english": "At the **beginning** everything was new for me."
+  },
+  {
+   "id": 21,
+   "vocab": "anklicken",
+   "type": "verb",
+   "meaning": "to click on",
+   "german": "**Klick** hier **an**, dann siehst du das Foto.",
+   "english": "**Click on** this, then you'll see the photo."
+  },
+  {
+   "id": 22,
+   "vocab": "ankommen",
+   "type": "verb",
+   "meaning": "to arrive",
+   "german": "Wann **kommt** der Zug in Köln **an**?",
+   "english": "When does the train **arrive** in Cologne?"
+  },
+  {
+   "id": 23,
+   "vocab": "die Ankunft",
+   "type": "noun",
+   "meaning": "arrival",
+   "german": "Die **Ankunft** ist um 14 Uhr.",
+   "english": "**Arrival** is at 2 pm."
+  },
+  {
+   "id": 24,
+   "vocab": "ankreuzen",
+   "type": "verb",
+   "meaning": "to tick, to mark with a cross",
+   "german": "Bitte **kreuzen** Sie die richtige Antwort **an**.",
+   "english": "Please **tick** the right answer."
+  },
+  {
+   "id": 25,
+   "vocab": "anmachen",
+   "type": "verb",
+   "meaning": "to switch on",
+   "german": "**Mach** bitte das Radio **an**.",
+   "english": "Please **switch on** the radio."
+  },
+  {
+   "id": 26,
+   "vocab": "(sich) anmelden",
+   "type": "verb",
+   "meaning": "to register, to sign up",
+   "german": "Ich möchte mich für den Kurs **anmelden**.",
+   "english": "I'd like to **sign up** for the course."
+  },
+  {
+   "id": 27,
+   "vocab": "die Anmeldung",
+   "type": "noun",
+   "meaning": "registration; reception desk",
+   "german": "Die **Anmeldung** ist im ersten Stock.",
+   "english": "**Reception** is on the first floor."
+  },
+  {
+   "id": 28,
+   "vocab": "die Anrede",
+   "type": "noun",
+   "meaning": "form of address, greeting",
+   "german": "Vergessen Sie im Brief die **Anrede** nicht.",
+   "english": "Don't forget the **greeting** in the letter."
+  },
+  {
+   "id": 29,
+   "vocab": "anrufen",
+   "type": "verb",
+   "meaning": "to call, to phone",
+   "german": "Ich **rufe** dich morgen **an**.",
+   "english": "I'll **call** you tomorrow."
+  },
+  {
+   "id": 30,
+   "vocab": "der Anruf, -e",
+   "type": "noun",
+   "meaning": "call",
+   "german": "Danke für deinen **Anruf**!",
+   "english": "Thanks for your **call**!"
+  },
+  {
+   "id": 31,
+   "vocab": "der Anrufbeantworter",
+   "type": "noun",
+   "meaning": "answering machine",
+   "german": "Bitte sprechen Sie auf den **Anrufbeantworter**.",
+   "english": "Please speak onto the **answering machine**."
+  },
+  {
+   "id": 32,
+   "vocab": "die Ansage, -n",
+   "type": "noun",
+   "meaning": "announcement",
+   "german": "Hör mal, da kommt eine **Ansage**.",
+   "english": "Listen, there's an **announcement**."
+  },
+  {
+   "id": 33,
+   "vocab": "der Anschluss",
+   "type": "noun",
+   "meaning": "connection",
+   "german": "In Frankfurt haben Sie **Anschluss** nach Berlin.",
+   "english": "In Frankfurt you have a **connection** to Berlin."
+  },
+  {
+   "id": 34,
+   "vocab": "an sein",
+   "type": "verb",
+   "meaning": "to be on",
+   "german": "Das Licht **ist** noch **an**.",
+   "english": "The light **is** still **on**."
+  },
+  {
+   "id": 35,
+   "vocab": "antworten",
+   "type": "verb",
+   "meaning": "to answer",
+   "german": "Warum **antwortest** du nicht?",
+   "english": "Why don't you **answer**?"
+  },
+  {
+   "id": 36,
+   "vocab": "die Antwort, -en",
+   "type": "noun",
+   "meaning": "answer",
+   "german": "Danke für die schnelle **Antwort**.",
+   "english": "Thanks for the quick **answer**."
+  },
+  {
+   "id": 37,
+   "vocab": "die Anzeige, -n",
+   "type": "noun",
+   "meaning": "advert",
+   "german": "Ich lese die **Anzeigen** in der Zeitung.",
+   "english": "I'm reading the **adverts** in the newspaper."
+  },
+  {
+   "id": 38,
+   "vocab": "(sich) anziehen",
+   "type": "verb",
+   "meaning": "to get dressed; to put on",
+   "german": "Ich **ziehe** mich schnell **an**.",
+   "english": "I'll quickly **get dressed**."
+  },
+  {
+   "id": 39,
+   "vocab": "das Apartment, -s",
+   "type": "noun",
+   "meaning": "apartment",
+   "german": "Wir haben ein kleines **Apartment** am Meer.",
+   "english": "We have a small **apartment** by the sea."
+  },
+  {
+   "id": 40,
+   "vocab": "der Apfel, ¨-",
+   "type": "noun",
+   "meaning": "apple",
+   "german": "Ich esse jeden Tag einen **Apfel**.",
+   "english": "I eat an **apple** every day."
+  },
+  {
+   "id": 41,
+   "vocab": "der Appetit",
+   "type": "noun",
+   "meaning": "appetite",
+   "german": "Ich bin krank und habe keinen **Appetit**.",
+   "english": "I'm ill and have no **appetite**."
+  },
+  {
+   "id": 42,
+   "vocab": "arbeiten",
+   "type": "verb",
+   "meaning": "to work",
+   "german": "Wo **arbeiten** Sie?",
+   "english": "Where do you **work**?"
+  },
+  {
+   "id": 43,
+   "vocab": "die Arbeit, -en",
+   "type": "noun",
+   "meaning": "work",
+   "german": "Die **Arbeit** macht mir Spaß.",
+   "english": "I enjoy my **work**."
+  },
+  {
+   "id": 44,
+   "vocab": "arbeitslos",
+   "type": "other",
+   "meaning": "unemployed",
+   "german": "Mein Nachbar ist seit Mai **arbeitslos**.",
+   "english": "My neighbour has been **unemployed** since May."
+  },
+  {
+   "id": 45,
+   "vocab": "der Arbeitsplatz, ¨-e",
+   "type": "noun",
+   "meaning": "workplace, job",
+   "german": "Mein **Arbeitsplatz** ist nicht weit von hier.",
+   "english": "My **workplace** isn't far from here."
+  },
+  {
+   "id": 46,
+   "vocab": "der Arm, -e",
+   "type": "noun",
+   "meaning": "arm",
+   "german": "Mein **Arm** tut weh.",
+   "english": "My **arm** hurts."
+  },
+  {
+   "id": 47,
+   "vocab": "der Arzt, ¨-e",
+   "type": "noun",
+   "meaning": "doctor",
+   "german": "Du bist krank, geh zum **Arzt**!",
+   "english": "You're ill, go to the **doctor**!"
+  },
+  {
+   "id": 48,
+   "vocab": "auch",
+   "type": "other",
+   "meaning": "also, too",
+   "german": "Ich komme **auch** mit.",
+   "english": "I'm coming **too**."
+  },
+  {
+   "id": 49,
+   "vocab": "auf",
+   "type": "other",
+   "meaning": "on",
+   "german": "Das Buch liegt **auf** dem Tisch.",
+   "english": "The book is **on** the table."
+  },
+  {
+   "id": 50,
+   "vocab": "die Aufgabe, -n",
+   "type": "noun",
+   "meaning": "task, exercise",
+   "german": "Macht bitte **Aufgabe** drei.",
+   "english": "Please do **exercise** three."
+  },
+  {
+   "id": 51,
+   "vocab": "aufhören",
+   "type": "verb",
+   "meaning": "to stop",
+   "german": "Der Regen **hört** bald **auf**.",
+   "english": "The rain will **stop** soon."
+  },
+  {
+   "id": 52,
+   "vocab": "auf sein",
+   "type": "verb",
+   "meaning": "to be open",
+   "german": "Ist die Bank noch **auf**?",
+   "english": "Is the bank still **open**?"
+  },
+  {
+   "id": 53,
+   "vocab": "aufstehen",
+   "type": "verb",
+   "meaning": "to get up",
+   "german": "Ich **stehe** um sechs Uhr **auf**.",
+   "english": "I **get up** at six o'clock."
+  },
+  {
+   "id": 54,
+   "vocab": "der Aufzug, ¨-e",
+   "type": "noun",
+   "meaning": "lift",
+   "german": "Wir nehmen den **Aufzug** in den fünften Stock.",
+   "english": "We're taking the **lift** to the fifth floor."
+  },
+  {
+   "id": 55,
+   "vocab": "das Auge, -n",
+   "type": "noun",
+   "meaning": "eye",
+   "german": "Sie hat blaue **Augen**.",
+   "english": "She has blue **eyes**."
+  },
+  {
+   "id": 56,
+   "vocab": "aus",
+   "type": "other",
+   "meaning": "from; out of",
+   "german": "Ich komme **aus** dem Iran.",
+   "english": "I come **from** Iran."
+  },
+  {
+   "id": 57,
+   "vocab": "der Ausflug",
+   "type": "noun",
+   "meaning": "trip, outing",
+   "german": "Am Sonntag machen wir einen **Ausflug**.",
+   "english": "On Sunday we're going on a **trip**."
+  },
+  {
+   "id": 58,
+   "vocab": "ausfüllen",
+   "type": "verb",
+   "meaning": "to fill in",
+   "german": "Bitte **füllen** Sie das Formular **aus**.",
+   "english": "Please **fill in** the form."
+  },
+  {
+   "id": 59,
+   "vocab": "der Ausgang",
+   "type": "noun",
+   "meaning": "exit",
+   "german": "Wo ist der **Ausgang**?",
+   "english": "Where's the **exit**?"
+  },
+  {
+   "id": 60,
+   "vocab": "die Auskunft, ¨-e",
+   "type": "noun",
+   "meaning": "information",
+   "german": "Am Schalter bekommen Sie **Auskunft**.",
+   "english": "You'll get **information** at the counter."
+  },
+  {
+   "id": 61,
+   "vocab": "das Ausland",
+   "type": "noun",
+   "meaning": "abroad",
+   "german": "Mein Bruder arbeitet im **Ausland**.",
+   "english": "My brother works **abroad**."
+  },
+  {
+   "id": 62,
+   "vocab": "der Ausländer",
+   "type": "noun",
+   "meaning": "foreigner",
+   "german": "In der Stadt wohnen viele **Ausländer**.",
+   "english": "Lots of **foreigners** live in the city."
+  },
+  {
+   "id": 63,
+   "vocab": "ausländisch",
+   "type": "other",
+   "meaning": "foreign",
+   "german": "Ich habe viele **ausländische** Freunde.",
+   "english": "I have lots of **foreign** friends."
+  },
+  {
+   "id": 64,
+   "vocab": "ausmachen",
+   "type": "verb",
+   "meaning": "to switch off",
+   "german": "**Mach** bitte den Fernseher **aus**.",
+   "english": "Please **switch off** the TV."
+  },
+  {
+   "id": 65,
+   "vocab": "die Aussage, -n",
+   "type": "noun",
+   "meaning": "statement",
+   "german": "Welche **Aussage** ist richtig?",
+   "english": "Which **statement** is right?"
+  },
+  {
+   "id": 66,
+   "vocab": "aussehen",
+   "type": "verb",
+   "meaning": "to look (like)",
+   "german": "Du **siehst** heute gut **aus**!",
+   "english": "You **look** good today!"
+  },
+  {
+   "id": 67,
+   "vocab": "aus sein",
+   "type": "verb",
+   "meaning": "to be off; to be over",
+   "german": "Das Konzert **ist** um zehn **aus**.",
+   "english": "The concert **is over** at ten."
+  },
+  {
+   "id": 68,
+   "vocab": "aussteigen",
+   "type": "verb",
+   "meaning": "to get off/out",
+   "german": "Wir **steigen** an der nächsten Haltestelle **aus**.",
+   "english": "We're **getting off** at the next stop."
+  },
+  {
+   "id": 69,
+   "vocab": "der Ausweis",
+   "type": "noun",
+   "meaning": "identity card",
+   "german": "Haben Sie Ihren **Ausweis** dabei?",
+   "english": "Do you have your **ID card** with you?"
+  },
+  {
+   "id": 70,
+   "vocab": "(sich) ausziehen",
+   "type": "verb",
+   "meaning": "to get undressed; to take off",
+   "german": "Bitte **ziehen** Sie die Schuhe **aus**.",
+   "english": "Please **take off** your shoes."
+  },
+  {
+   "id": 71,
+   "vocab": "das Auto, -s",
+   "type": "noun",
+   "meaning": "car",
+   "german": "Mein **Auto** ist rot.",
+   "english": "My **car** is red."
+  },
+  {
+   "id": 72,
+   "vocab": "die Autobahn, -en",
+   "type": "noun",
+   "meaning": "motorway",
+   "german": "Auf der **Autobahn** gibt es heute viel Verkehr.",
+   "english": "There's a lot of traffic on the **motorway** today."
+  },
+  {
+   "id": 73,
+   "vocab": "der Automat",
+   "type": "noun",
+   "meaning": "machine (vending/ticket)",
+   "german": "Die Fahrkarte kannst du am **Automaten** kaufen.",
+   "english": "You can buy the ticket at the **machine**."
+  },
+  {
+   "id": 74,
+   "vocab": "automatisch",
+   "type": "other",
+   "meaning": "automatic(ally)",
+   "german": "Die Tür geht **automatisch** auf.",
+   "english": "The door opens **automatically**."
+  },
+  {
+   "id": 75,
+   "vocab": "das Baby, -s",
+   "type": "noun",
+   "meaning": "baby",
+   "german": "Das **Baby** schläft.",
+   "english": "The **baby** is sleeping."
+  },
+  {
+   "id": 76,
+   "vocab": "die Bäckerei",
+   "type": "noun",
+   "meaning": "bakery",
+   "german": "Ich kaufe Brot in der **Bäckerei**.",
+   "english": "I buy bread at the **bakery**."
+  },
+  {
+   "id": 77,
+   "vocab": "das Bad",
+   "type": "noun",
+   "meaning": "bathroom; bath",
+   "german": "Die Wohnung hat ein großes **Bad**.",
+   "english": "The flat has a big **bathroom**."
+  },
+  {
+   "id": 78,
+   "vocab": "baden",
+   "type": "verb",
+   "meaning": "to bathe, to have a bath",
+   "german": "Die Kinder **baden** gern im See.",
+   "english": "The children like **bathing** in the lake."
+  },
+  {
+   "id": 79,
+   "vocab": "die Bahn",
+   "type": "noun",
+   "meaning": "railway, train",
+   "german": "Ich fahre mit der **Bahn** nach Hamburg.",
+   "english": "I'm going to Hamburg by **train**."
+  },
+  {
+   "id": 80,
+   "vocab": "der Bahnhof",
+   "type": "noun",
+   "meaning": "station",
+   "german": "Der **Bahnhof** ist nicht weit.",
+   "english": "The **station** isn't far."
+  },
+  {
+   "id": 81,
+   "vocab": "der Bahnsteig",
+   "type": "noun",
+   "meaning": "platform",
+   "german": "Der Zug kommt an **Bahnsteig** drei.",
+   "english": "The train arrives at **platform** three."
+  },
+  {
+   "id": 82,
+   "vocab": "bald",
+   "type": "other",
+   "meaning": "soon",
+   "german": "Bis **bald**!",
+   "english": "See you **soon**!"
+  },
+  {
+   "id": 83,
+   "vocab": "der Balkon",
+   "type": "noun",
+   "meaning": "balcony",
+   "german": "Wir frühstücken auf dem **Balkon**.",
+   "english": "We have breakfast on the **balcony**."
+  },
+  {
+   "id": 84,
+   "vocab": "die Banane, -n",
+   "type": "noun",
+   "meaning": "banana",
+   "german": "Das Kind isst eine **Banane**.",
+   "english": "The child is eating a **banana**."
+  },
+  {
+   "id": 85,
+   "vocab": "die Bank",
+   "type": "noun",
+   "meaning": "bank; bench",
+   "german": "Ich hole Geld von der **Bank**.",
+   "english": "I'm getting money from the **bank**."
+  },
+  {
+   "id": 86,
+   "vocab": "bar",
+   "type": "other",
+   "meaning": "(in) cash",
+   "german": "Kann ich **bar** bezahlen?",
+   "english": "Can I pay in **cash**?"
+  },
+  {
+   "id": 87,
+   "vocab": "der Bauch",
+   "type": "noun",
+   "meaning": "stomach, belly",
+   "german": "Mein **Bauch** tut weh.",
+   "english": "My **stomach** hurts."
+  },
+  {
+   "id": 88,
+   "vocab": "der Baum, ¨-e",
+   "type": "noun",
+   "meaning": "tree",
+   "german": "Im Garten steht ein großer **Baum**.",
+   "english": "There's a big **tree** in the garden."
+  },
+  {
+   "id": 89,
+   "vocab": "der Beamte, -n",
+   "type": "noun",
+   "meaning": "civil servant, official",
+   "german": "Der **Beamte** prüft meinen Pass.",
+   "english": "The **official** checks my passport."
+  },
+  {
+   "id": 90,
+   "vocab": "bedeuten",
+   "type": "verb",
+   "meaning": "to mean",
+   "german": "Was **bedeutet** dieses Wort?",
+   "english": "What does this word **mean**?"
+  },
+  {
+   "id": 91,
+   "vocab": "beginnen",
+   "type": "verb",
+   "meaning": "to begin",
+   "german": "Wann **beginnt** der Unterricht?",
+   "english": "When does the lesson **begin**?"
+  },
+  {
+   "id": 92,
+   "vocab": "bei",
+   "type": "other",
+   "meaning": "at; near; with",
+   "german": "Ich wohne **bei** meinen Eltern.",
+   "english": "I live **with** my parents."
+  },
+  {
+   "id": 93,
+   "vocab": "beide",
+   "type": "other",
+   "meaning": "both",
+   "german": "**Beide** Kinder gehen in die Schule.",
+   "english": "**Both** children go to school."
+  },
+  {
+   "id": 94,
+   "vocab": "das Bein, -e",
+   "type": "noun",
+   "meaning": "leg",
+   "german": "Er hat lange **Beine**.",
+   "english": "He has long **legs**."
+  },
+  {
+   "id": 95,
+   "vocab": "das Beispiel, -e",
+   "type": "noun",
+   "meaning": "example",
+   "german": "Kannst du ein **Beispiel** geben?",
+   "english": "Can you give an **example**?"
+  },
+  {
+   "id": 96,
+   "vocab": "zum Beispiel / z. B.",
+   "type": "other",
+   "meaning": "for example",
+   "german": "Ich esse gern Obst, **zum Beispiel** Bananen.",
+   "english": "I like eating fruit, **for example** bananas."
+  },
+  {
+   "id": 97,
+   "vocab": "bekannt",
+   "type": "other",
+   "meaning": "well-known",
+   "german": "Der Sänger ist sehr **bekannt**.",
+   "english": "The singer is very **well-known**."
+  },
+  {
+   "id": 98,
+   "vocab": "der/die Bekannte, -n",
+   "type": "noun",
+   "meaning": "acquaintance",
+   "german": "Eine **Bekannte** von mir arbeitet hier.",
+   "english": "An **acquaintance** of mine works here."
+  },
+  {
+   "id": 99,
+   "vocab": "bekommen",
+   "type": "verb",
+   "meaning": "to get, to receive",
+   "german": "Ich habe einen Brief **bekommen**.",
+   "english": "I've **received** a letter."
+  },
+  {
+   "id": 100,
+   "vocab": "benutzen",
+   "type": "verb",
+   "meaning": "to use",
+   "german": "Darf ich dein Telefon **benutzen**?",
+   "english": "May I **use** your phone?"
+  },
+  {
+   "id": 101,
+   "vocab": "der Beruf, -e",
+   "type": "noun",
+   "meaning": "job, profession",
+   "german": "Was sind Sie von **Beruf**?",
+   "english": "What's your **job**?"
+  },
+  {
+   "id": 102,
+   "vocab": "besetzt",
+   "type": "other",
+   "meaning": "occupied; engaged",
+   "german": "Ist der Platz **besetzt**?",
+   "english": "Is this seat **taken**?"
+  },
+  {
+   "id": 103,
+   "vocab": "besichtigen",
+   "type": "verb",
+   "meaning": "to visit, to see (sights)",
+   "german": "Morgen **besichtigen** wir die Altstadt.",
+   "english": "Tomorrow we're **visiting** the old town."
+  },
+  {
+   "id": 104,
+   "vocab": "besser",
+   "type": "other",
+   "meaning": "better",
+   "german": "Heute geht es mir **besser**.",
+   "english": "I feel **better** today."
+  },
+  {
+   "id": 105,
+   "vocab": "best-",
+   "type": "other",
+   "meaning": "best",
+   "german": "Das ist der **beste** Kuchen!",
+   "english": "This is the **best** cake!"
+  },
+  {
+   "id": 106,
+   "vocab": "bestellen",
+   "type": "verb",
+   "meaning": "to order",
+   "german": "Wir möchten bitte **bestellen**.",
+   "english": "We'd like to **order**, please."
+  },
+  {
+   "id": 107,
+   "vocab": "besuchen",
+   "type": "verb",
+   "meaning": "to visit",
+   "german": "Am Wochenende **besuche** ich meine Oma.",
+   "english": "At the weekend I'm **visiting** my grandma."
+  },
+  {
+   "id": 108,
+   "vocab": "das Bett, -en",
+   "type": "noun",
+   "meaning": "bed",
+   "german": "Ich gehe um elf ins **Bett**.",
+   "english": "I go to **bed** at eleven."
+  },
+  {
+   "id": 109,
+   "vocab": "bezahlen",
+   "type": "verb",
+   "meaning": "to pay",
+   "german": "Ich möchte **bezahlen**, bitte.",
+   "english": "I'd like to **pay**, please."
+  },
+  {
+   "id": 110,
+   "vocab": "das Bier",
+   "type": "noun",
+   "meaning": "beer",
+   "german": "Ein **Bier**, bitte!",
+   "english": "A **beer**, please!"
+  },
+  {
+   "id": 111,
+   "vocab": "das Bild, -er",
+   "type": "noun",
+   "meaning": "picture",
+   "german": "Das **Bild** hängt im Wohnzimmer.",
+   "english": "The **picture** is hanging in the living room."
+  },
+  {
+   "id": 112,
+   "vocab": "billig",
+   "type": "other",
+   "meaning": "cheap",
+   "german": "Das T-Shirt war sehr **billig**.",
+   "english": "The T-shirt was very **cheap**."
+  },
+  {
+   "id": 113,
+   "vocab": "die Birne, -n",
+   "type": "noun",
+   "meaning": "pear; light bulb",
+   "german": "Ich kaufe ein Kilo **Birnen**.",
+   "english": "I'm buying a kilo of **pears**."
+  },
+  {
+   "id": 114,
+   "vocab": "bis",
+   "type": "other",
+   "meaning": "until; to",
+   "german": "Der Laden ist **bis** acht Uhr offen.",
+   "english": "The shop is open **until** eight o'clock."
+  },
+  {
+   "id": 115,
+   "vocab": "bisschen",
+   "type": "other",
+   "meaning": "a little, a bit",
+   "german": "Ich spreche ein **bisschen** Deutsch.",
+   "english": "I speak a **little** German."
+  },
+  {
+   "id": 116,
+   "vocab": "bitte",
+   "type": "other",
+   "meaning": "please; you're welcome",
+   "german": "Ein Wasser, **bitte**.",
+   "english": "A water, **please**."
+  },
+  {
+   "id": 117,
+   "vocab": "die Bitte, -n",
+   "type": "noun",
+   "meaning": "request",
+   "german": "Ich habe eine **Bitte**: Kannst du mir helfen?",
+   "english": "I have a **request**: can you help me?"
+  },
+  {
+   "id": 118,
+   "vocab": "bitten",
+   "type": "other",
+   "meaning": "to ask (for)",
+   "german": "Er **bittet** mich um Hilfe.",
+   "english": "He **asks** me for help."
+  },
+  {
+   "id": 119,
+   "vocab": "bitter",
+   "type": "other",
+   "meaning": "bitter",
+   "german": "Der Kaffee ist sehr **bitter**.",
+   "english": "The coffee is very **bitter**."
+  },
+  {
+   "id": 120,
+   "vocab": "bleiben",
+   "type": "verb",
+   "meaning": "to stay",
+   "german": "Heute **bleibe** ich zu Hause.",
+   "english": "Today I'm **staying** at home."
+  },
+  {
+   "id": 121,
+   "vocab": "der Bleistift, -e",
+   "type": "noun",
+   "meaning": "pencil",
+   "german": "Schreib bitte mit **Bleistift**.",
+   "english": "Please write in **pencil**."
+  },
+  {
+   "id": 122,
+   "vocab": "der Blick",
+   "type": "noun",
+   "meaning": "view",
+   "german": "Vom Hotel hat man einen schönen **Blick** auf das Meer.",
+   "english": "From the hotel there's a nice **view** of the sea."
+  },
+  {
+   "id": 123,
+   "vocab": "die Blume, -n",
+   "type": "noun",
+   "meaning": "flower",
+   "german": "Ich bringe dir **Blumen** mit.",
+   "english": "I'll bring you **flowers**."
+  },
+  {
+   "id": 124,
+   "vocab": "der Bogen",
+   "type": "noun",
+   "meaning": "sheet (of paper), form",
+   "german": "Hier ist der **Bogen** für die Prüfung.",
+   "english": "Here is the **sheet** for the exam."
+  },
+  {
+   "id": 125,
+   "vocab": "böse",
+   "type": "other",
+   "meaning": "angry; bad",
+   "german": "Bist du **böse** auf mich?",
+   "english": "Are you **angry** with me?"
+  },
+  {
+   "id": 126,
+   "vocab": "brauchen",
+   "type": "verb",
+   "meaning": "to need",
+   "german": "Ich **brauche** einen neuen Computer.",
+   "english": "I **need** a new computer."
+  },
+  {
+   "id": 127,
+   "vocab": "breit",
+   "type": "other",
+   "meaning": "wide",
+   "german": "Die Straße ist sehr **breit**.",
+   "english": "The street is very **wide**."
+  },
+  {
+   "id": 128,
+   "vocab": "der Brief, -e",
+   "type": "noun",
+   "meaning": "letter",
+   "german": "Ich schreibe einen **Brief** an meine Freundin.",
+   "english": "I'm writing a **letter** to my friend."
+  },
+  {
+   "id": 129,
+   "vocab": "die Briefmarke, -n",
+   "type": "noun",
+   "meaning": "stamp",
+   "german": "Für den Brief brauchst du eine **Briefmarke**.",
+   "english": "You need a **stamp** for the letter."
+  },
+  {
+   "id": 130,
+   "vocab": "bringen",
+   "type": "verb",
+   "meaning": "to bring",
+   "german": "Ich **bringe** dir morgen das Buch.",
+   "english": "I'll **bring** you the book tomorrow."
+  },
+  {
+   "id": 131,
+   "vocab": "das Brot, -e",
+   "type": "noun",
+   "meaning": "bread",
+   "german": "Das **Brot** ist frisch.",
+   "english": "The **bread** is fresh."
+  },
+  {
+   "id": 132,
+   "vocab": "das Brötchen, -",
+   "type": "noun",
+   "meaning": "bread roll",
+   "german": "Zum Frühstück esse ich zwei **Brötchen**.",
+   "english": "I eat two **rolls** for breakfast."
+  },
+  {
+   "id": 133,
+   "vocab": "der Bruder, ¨-",
+   "type": "noun",
+   "meaning": "brother",
+   "german": "Mein **Bruder** ist zehn Jahre alt.",
+   "english": "My **brother** is ten years old."
+  },
+  {
+   "id": 134,
+   "vocab": "das Buch, ¨-er",
+   "type": "noun",
+   "meaning": "book",
+   "german": "Ich lese gerade ein **Buch**.",
+   "english": "I'm reading a **book** at the moment."
+  },
+  {
+   "id": 135,
+   "vocab": "der Buchstabe, -n",
+   "type": "noun",
+   "meaning": "letter (of the alphabet)",
+   "german": "Das Wort hat fünf **Buchstaben**.",
+   "english": "The word has five **letters**."
+  },
+  {
+   "id": 136,
+   "vocab": "buchstabieren",
+   "type": "verb",
+   "meaning": "to spell",
+   "german": "Können Sie das bitte **buchstabieren**?",
+   "english": "Could you **spell** that, please?"
+  },
+  {
+   "id": 137,
+   "vocab": "der Bus, -se",
+   "type": "noun",
+   "meaning": "bus",
+   "german": "Ich fahre mit dem **Bus** zur Arbeit.",
+   "english": "I go to work by **bus**."
+  },
+  {
+   "id": 138,
+   "vocab": "die Butter",
+   "type": "noun",
+   "meaning": "butter",
+   "german": "Ich esse Brot mit **Butter**.",
+   "english": "I eat bread with **butter**."
+  },
+  {
+   "id": 139,
+   "vocab": "das Café, -s",
+   "type": "noun",
+   "meaning": "café",
+   "german": "Wir trinken einen Kaffee im **Café**.",
+   "english": "We're having a coffee in the **café**."
+  },
+  {
+   "id": 140,
+   "vocab": "die CD, -s",
+   "type": "noun",
+   "meaning": "CD",
+   "german": "Ich höre eine **CD**.",
+   "english": "I'm listening to a **CD**."
+  },
+  {
+   "id": 141,
+   "vocab": "der Chef",
+   "type": "noun",
+   "meaning": "boss",
+   "german": "Mein **Chef** ist sehr nett.",
+   "english": "My **boss** is very nice."
+  },
+  {
+   "id": 142,
+   "vocab": "circa / ca.",
+   "type": "other",
+   "meaning": "about, approximately",
+   "german": "Die Fahrt dauert **circa** eine Stunde.",
+   "english": "The journey takes **about** an hour."
+  },
+  {
+   "id": 143,
+   "vocab": "der Computer, -",
+   "type": "noun",
+   "meaning": "computer",
+   "german": "Ich arbeite viel am **Computer**.",
+   "english": "I work a lot on the **computer**."
+  },
+  {
+   "id": 144,
+   "vocab": "da",
+   "type": "other",
+   "meaning": "there; here",
+   "german": "Ist Peter **da**?",
+   "english": "Is Peter **there**?"
+  },
+  {
+   "id": 145,
+   "vocab": "die Dame, -n",
+   "type": "noun",
+   "meaning": "lady",
+   "german": "Die **Dame** an der Kasse ist sehr freundlich.",
+   "english": "The **lady** at the till is very friendly."
+  },
+  {
+   "id": 146,
+   "vocab": "daneben",
+   "type": "other",
+   "meaning": "next to it",
+   "german": "Hier ist die Post, und **daneben** ist eine Bank.",
+   "english": "Here's the post office, and **next to it** is a bank."
+  },
+  {
+   "id": 147,
+   "vocab": "danken",
+   "type": "verb",
+   "meaning": "to thank",
+   "german": "Ich **danke** dir für deine Hilfe.",
+   "english": "I **thank** you for your help."
+  },
+  {
+   "id": 148,
+   "vocab": "der Dank",
+   "type": "noun",
+   "meaning": "thanks",
+   "german": "Vielen **Dank**!",
+   "english": "Many **thanks**!"
+  },
+  {
+   "id": 149,
+   "vocab": "danke",
+   "type": "other",
+   "meaning": "thank you",
+   "german": "**Danke**, das ist sehr nett.",
+   "english": "**Thank you**, that's very kind."
+  },
+  {
+   "id": 150,
+   "vocab": "dann",
+   "type": "other",
+   "meaning": "then",
+   "german": "Zuerst esse ich, **dann** gehe ich spazieren.",
+   "english": "First I eat, **then** I go for a walk."
+  },
+  {
+   "id": 151,
+   "vocab": "das Datum",
+   "type": "noun",
+   "meaning": "date",
+   "german": "Schreiben Sie bitte das **Datum** hier.",
+   "english": "Please write the **date** here."
+  },
+  {
+   "id": 152,
+   "vocab": "dauern",
+   "type": "verb",
+   "meaning": "to last, to take (time)",
+   "german": "Der Kurs **dauert** drei Monate.",
+   "english": "The course **lasts** three months."
+  },
+  {
+   "id": 153,
+   "vocab": "dein-",
+   "type": "other",
+   "meaning": "your",
+   "german": "Ist das **dein** Fahrrad?",
+   "english": "Is that **your** bike?"
+  },
+  {
+   "id": 154,
+   "vocab": "denn",
+   "type": "other",
+   "meaning": "because; then (in questions)",
+   "german": "Was machst du **denn** hier?",
+   "english": "What are you doing here, **then**?"
+  },
+  {
+   "id": 155,
+   "vocab": "der, die, das",
+   "type": "noun",
+   "meaning": "the",
+   "german": "**Der** Mann, **die** Frau und **das** Kind gehen spazieren.",
+   "english": "**The** man, **the** woman and **the** child are going for a walk."
+  },
+  {
+   "id": 156,
+   "vocab": "dich",
+   "type": "other",
+   "meaning": "you (accusative)",
+   "german": "Ich liebe **dich**.",
+   "english": "I love **you**."
+  },
+  {
+   "id": 157,
+   "vocab": "dies-",
+   "type": "other",
+   "meaning": "this",
+   "german": "**Dieser** Pullover ist zu groß.",
+   "english": "**This** jumper is too big."
+  },
+  {
+   "id": 158,
+   "vocab": "dir",
+   "type": "other",
+   "meaning": "(to) you (dative)",
+   "german": "Ich gebe **dir** das Buch.",
+   "english": "I'll give **you** the book."
+  },
+  {
+   "id": 159,
+   "vocab": "die Disco",
+   "type": "noun",
+   "meaning": "disco",
+   "german": "Wir tanzen am Samstag in der **Disco**.",
+   "english": "We dance at the **disco** on Saturday."
+  },
+  {
+   "id": 160,
+   "vocab": "der Doktor",
+   "type": "noun",
+   "meaning": "doctor",
+   "german": "Das Kind muss zum **Doktor**.",
+   "english": "The child has to go to the **doctor**."
+  },
+  {
+   "id": 161,
+   "vocab": "das Doppelzimmer",
+   "type": "noun",
+   "meaning": "double room",
+   "german": "Haben Sie noch ein **Doppelzimmer** frei?",
+   "english": "Do you still have a **double room** free?"
+  },
+  {
+   "id": 162,
+   "vocab": "das Dorf, ¨-er",
+   "type": "noun",
+   "meaning": "village",
+   "german": "Ich komme aus einem kleinen **Dorf**.",
+   "english": "I come from a small **village**."
+  },
+  {
+   "id": 163,
+   "vocab": "dort, dorther, dorthin",
+   "type": "other",
+   "meaning": "there; from there; (to) there",
+   "german": "Ich war letztes Jahr in Wien. **Dort** ist es sehr schön.",
+   "english": "I was in Vienna last year. It's very nice **there**."
+  },
+  {
+   "id": 164,
+   "vocab": "draußen",
+   "type": "other",
+   "meaning": "outside",
+   "german": "Heute essen wir **draußen**.",
+   "english": "Today we're eating **outside**."
+  },
+  {
+   "id": 165,
+   "vocab": "drucken",
+   "type": "verb",
+   "meaning": "to print",
+   "german": "Ich **drucke** den Brief noch schnell.",
+   "english": "I'll just **print** the letter quickly."
+  },
+  {
+   "id": 166,
+   "vocab": "der Drucker, -",
+   "type": "noun",
+   "meaning": "printer",
+   "german": "Der **Drucker** steht im Büro.",
+   "english": "The **printer** is in the office."
+  },
+  {
+   "id": 167,
+   "vocab": "drücken",
+   "type": "verb",
+   "meaning": "to press, to push",
+   "german": "**Drücken** Sie bitte die Taste.",
+   "english": "Please **press** the button."
+  },
+  {
+   "id": 168,
+   "vocab": "durch",
+   "type": "other",
+   "meaning": "through",
+   "german": "Wir gehen **durch** den Park.",
+   "english": "We're walking **through** the park."
+  },
+  {
+   "id": 169,
+   "vocab": "die Durchsage, -n",
+   "type": "noun",
+   "meaning": "announcement",
+   "german": "Hören Sie bitte die **Durchsage**.",
+   "english": "Please listen to the **announcement**."
+  },
+  {
+   "id": 170,
+   "vocab": "dürfen",
+   "type": "verb",
+   "meaning": "may, to be allowed to",
+   "german": "Hier **darf** man nicht rauchen.",
+   "english": "You're not **allowed** to smoke here."
+  },
+  {
+   "id": 171,
+   "vocab": "der Durst",
+   "type": "noun",
+   "meaning": "thirst",
+   "german": "Hast du **Durst**? Hier ist Wasser.",
+   "english": "Are you **thirsty**? Here's some water."
+  },
+  {
+   "id": 172,
+   "vocab": "(sich) duschen",
+   "type": "verb",
+   "meaning": "to (have a) shower",
+   "german": "Ich **dusche** mich jeden Morgen.",
+   "english": "I **have a shower** every morning."
+  },
+  {
+   "id": 173,
+   "vocab": "die Dusche",
+   "type": "noun",
+   "meaning": "shower",
+   "german": "Das Hotelzimmer hat eine **Dusche**.",
+   "english": "The hotel room has a **shower**."
+  },
+  {
+   "id": 174,
+   "vocab": "die Ecke, -n",
+   "type": "noun",
+   "meaning": "corner",
+   "german": "Die Bäckerei ist gleich um die **Ecke**.",
+   "english": "The bakery is just round the **corner**."
+  },
+  {
+   "id": 175,
+   "vocab": "die Ehefrau, -en / der Ehemann, ¨-er",
+   "type": "noun",
+   "meaning": "wife / husband",
+   "german": "Meine **Ehefrau** kommt aus Italien.",
+   "english": "My **wife** comes from Italy."
+  },
+  {
+   "id": 176,
+   "vocab": "das Ei, -er",
+   "type": "noun",
+   "meaning": "egg",
+   "german": "Zum Frühstück esse ich ein **Ei**.",
+   "english": "I eat an **egg** for breakfast."
+  },
+  {
+   "id": 177,
+   "vocab": "eilig",
+   "type": "other",
+   "meaning": "in a hurry; urgent",
+   "german": "Entschuldigung, ich habe es **eilig**.",
+   "english": "Sorry, I'm **in a hurry**."
+  },
+  {
+   "id": 178,
+   "vocab": "ein-",
+   "type": "other",
+   "meaning": "a, an; one",
+   "german": "Ich habe **einen** Bruder und **eine** Schwester.",
+   "english": "I have **a** brother and **a** sister."
+  },
+  {
+   "id": 179,
+   "vocab": "einfach",
+   "type": "other",
+   "meaning": "simple, easy; single (ticket)",
+   "german": "Einmal **einfach** nach Bonn, bitte.",
+   "english": "A **single** to Bonn, please."
+  },
+  {
+   "id": 180,
+   "vocab": "der Eingang",
+   "type": "noun",
+   "meaning": "entrance",
+   "german": "Wir treffen uns am **Eingang**.",
+   "english": "We'll meet at the **entrance**."
+  },
+  {
+   "id": 181,
+   "vocab": "einkaufen",
+   "type": "verb",
+   "meaning": "to shop",
+   "german": "Am Samstag **kaufe** ich immer **ein**.",
+   "english": "I always **do the shopping** on Saturday."
+  },
+  {
+   "id": 182,
+   "vocab": "einladen",
+   "type": "verb",
+   "meaning": "to invite",
+   "german": "Wir **laden** euch zum Essen **ein**.",
+   "english": "We're **inviting** you for dinner."
+  },
+  {
+   "id": 183,
+   "vocab": "die Einladung",
+   "type": "noun",
+   "meaning": "invitation",
+   "german": "Hast du die **Einladung** bekommen?",
+   "english": "Did you get the **invitation**?"
+  },
+  {
+   "id": 184,
+   "vocab": "einmal",
+   "type": "other",
+   "meaning": "once",
+   "german": "Ich war **einmal** in Rom.",
+   "english": "I was in Rome **once**."
+  },
+  {
+   "id": 185,
+   "vocab": "einsteigen",
+   "type": "verb",
+   "meaning": "to get on/in",
+   "german": "Bitte **steigen** Sie jetzt **ein**.",
+   "english": "Please **get on** now."
+  },
+  {
+   "id": 186,
+   "vocab": "der Eintritt",
+   "type": "noun",
+   "meaning": "admission",
+   "german": "Kinder haben freien **Eintritt**.",
+   "english": "Children get free **admission**."
+  },
+  {
+   "id": 187,
+   "vocab": "das Einzelzimmer",
+   "type": "noun",
+   "meaning": "single room",
+   "german": "Das **Einzelzimmer** kostet 60 Euro.",
+   "english": "The **single room** costs 60 euros."
+  },
+  {
+   "id": 188,
+   "vocab": "die Eltern (Pl.)",
+   "type": "noun",
+   "meaning": "parents",
+   "german": "Meine **Eltern** wohnen in Hamburg.",
+   "english": "My **parents** live in Hamburg."
+  },
+  {
+   "id": 189,
+   "vocab": "die E-Mail, -s",
+   "type": "noun",
+   "meaning": "email",
+   "german": "Schreib mir eine **E-Mail**!",
+   "english": "Write me an **email**!"
+  },
+  {
+   "id": 190,
+   "vocab": "der Empfänger, -",
+   "type": "noun",
+   "meaning": "recipient",
+   "german": "Bitte schreiben Sie hier den Namen vom **Empfänger**.",
+   "english": "Please write the **recipient**'s name here."
+  },
+  {
+   "id": 191,
+   "vocab": "empfehlen",
+   "type": "verb",
+   "meaning": "to recommend",
+   "german": "Was **empfehlen** Sie heute?",
+   "english": "What do you **recommend** today?"
+  },
+  {
+   "id": 192,
+   "vocab": "enden",
+   "type": "verb",
+   "meaning": "to end",
+   "german": "Die Party **endet** um Mitternacht.",
+   "english": "The party **ends** at midnight."
+  },
+  {
+   "id": 193,
+   "vocab": "das Ende",
+   "type": "noun",
+   "meaning": "end",
+   "german": "Am **Ende** der Straße ist ein Park.",
+   "english": "There's a park at the **end** of the street."
+  },
+  {
+   "id": 194,
+   "vocab": "entschuldigen",
+   "type": "verb",
+   "meaning": "to excuse",
+   "german": "**Entschuldigen** Sie, wo ist der Bahnhof?",
+   "english": "**Excuse** me, where's the station?"
+  },
+  {
+   "id": 195,
+   "vocab": "die Entschuldigung",
+   "type": "noun",
+   "meaning": "excuse me; apology",
+   "german": "**Entschuldigung**, ist hier noch frei?",
+   "english": "**Excuse me**, is this seat free?"
+  },
+  {
+   "id": 196,
+   "vocab": "er",
+   "type": "other",
+   "meaning": "he; it",
+   "german": "Das ist Tom. **Er** kommt aus England.",
+   "english": "This is Tom. **He** comes from England."
+  },
+  {
+   "id": 197,
+   "vocab": "das Ergebnis, -se",
+   "type": "noun",
+   "meaning": "result",
+   "german": "Das **Ergebnis** der Prüfung kommt nächste Woche.",
+   "english": "The exam **result** comes next week."
+  },
+  {
+   "id": 198,
+   "vocab": "erklären",
+   "type": "verb",
+   "meaning": "to explain",
+   "german": "Der Lehrer **erklärt** die Aufgabe.",
+   "english": "The teacher **explains** the exercise."
+  },
+  {
+   "id": 199,
+   "vocab": "erlauben",
+   "type": "verb",
+   "meaning": "to allow",
+   "german": "Meine Eltern **erlauben** das nicht.",
+   "english": "My parents don't **allow** that."
+  },
+  {
+   "id": 200,
+   "vocab": "der/die Erwachsene, -n",
+   "type": "noun",
+   "meaning": "adult",
+   "german": "Der Eintritt kostet für **Erwachsene** acht Euro.",
+   "english": "Admission costs eight euros for **adults**."
+  },
+  {
+   "id": 201,
+   "vocab": "erzählen",
+   "type": "verb",
+   "meaning": "to tell",
+   "german": "Opa **erzählt** gern von früher.",
+   "english": "Grandpa likes **telling** stories about the old days."
+  },
+  {
+   "id": 202,
+   "vocab": "es",
+   "type": "other",
+   "meaning": "it",
+   "german": "Wo ist das Buch? – **Es** liegt auf dem Tisch.",
+   "english": "Where's the book? – **It**'s on the table."
+  },
+  {
+   "id": 203,
+   "vocab": "essen",
+   "type": "verb",
+   "meaning": "to eat",
+   "german": "Wir **essen** um zwölf Uhr zu Mittag.",
+   "english": "We **eat** lunch at twelve o'clock."
+  },
+  {
+   "id": 204,
+   "vocab": "das Essen",
+   "type": "noun",
+   "meaning": "food; meal",
+   "german": "Das **Essen** schmeckt sehr gut.",
+   "english": "The **food** tastes very good."
+  },
+  {
+   "id": 205,
+   "vocab": "euer",
+   "type": "other",
+   "meaning": "your (plural)",
+   "german": "Ist das **euer** Haus?",
+   "english": "Is that **your** house?"
+  },
+  {
+   "id": 206,
+   "vocab": "fahren",
+   "type": "verb",
+   "meaning": "to go (by vehicle), to drive",
+   "german": "Wir **fahren** im Sommer nach Spanien.",
+   "english": "We're **going** to Spain in the summer."
+  },
+  {
+   "id": 207,
+   "vocab": "der Fahrer",
+   "type": "noun",
+   "meaning": "driver",
+   "german": "Der **Fahrer** wartet vor dem Hotel.",
+   "english": "The **driver** is waiting in front of the hotel."
+  },
+  {
+   "id": 208,
+   "vocab": "die Fahrkarte, -n",
+   "type": "noun",
+   "meaning": "ticket",
+   "german": "Eine **Fahrkarte** nach Berlin, bitte.",
+   "english": "A **ticket** to Berlin, please."
+  },
+  {
+   "id": 209,
+   "vocab": "das Fahrrad, ¨-er",
+   "type": "noun",
+   "meaning": "bicycle",
+   "german": "Mein **Fahrrad** ist kaputt.",
+   "english": "My **bicycle** is broken."
+  },
+  {
+   "id": 210,
+   "vocab": "falsch",
+   "type": "other",
+   "meaning": "wrong",
+   "german": "Das ist die **falsche** Nummer.",
+   "english": "That's the **wrong** number."
+  },
+  {
+   "id": 211,
+   "vocab": "die Familie, -n",
+   "type": "noun",
+   "meaning": "family",
+   "german": "Meine **Familie** wohnt in Teheran.",
+   "english": "My **family** lives in Tehran."
+  },
+  {
+   "id": 212,
+   "vocab": "der Familienname",
+   "type": "noun",
+   "meaning": "surname",
+   "german": "Bitte schreiben Sie Ihren **Familiennamen**.",
+   "english": "Please write your **surname**."
+  },
+  {
+   "id": 213,
+   "vocab": "der Familienstand",
+   "type": "noun",
+   "meaning": "marital status",
+   "german": "**Familienstand**: verheiratet.",
+   "english": "**Marital status**: married."
+  },
+  {
+   "id": 214,
+   "vocab": "die Farbe, -n",
+   "type": "noun",
+   "meaning": "colour",
+   "german": "Welche **Farbe** hat dein Auto?",
+   "english": "What **colour** is your car?"
+  },
+  {
+   "id": 215,
+   "vocab": "das Fax, -e",
+   "type": "noun",
+   "meaning": "fax",
+   "german": "Schicken Sie mir bitte ein **Fax**.",
+   "english": "Please send me a **fax**."
+  },
+  {
+   "id": 216,
+   "vocab": "Feier- (Feierabend, Feiertag)",
+   "type": "other",
+   "meaning": "end of work; public holiday",
+   "german": "Morgen ist ein **Feiertag**, die Geschäfte sind zu.",
+   "english": "Tomorrow is a **public holiday**, the shops are closed."
+  },
+  {
+   "id": 217,
+   "vocab": "feiern",
+   "type": "verb",
+   "meaning": "to celebrate",
+   "german": "Am Samstag **feiern** wir eine Party.",
+   "english": "On Saturday we're **having** a party."
+  },
+  {
+   "id": 218,
+   "vocab": "fehlen",
+   "type": "verb",
+   "meaning": "to be missing",
+   "german": "Wer **fehlt** heute?",
+   "english": "Who's **missing** today?"
+  },
+  {
+   "id": 219,
+   "vocab": "der Fehler, -",
+   "type": "noun",
+   "meaning": "mistake",
+   "german": "Der Text hat drei **Fehler**.",
+   "english": "The text has three **mistakes**."
+  },
+  {
+   "id": 220,
+   "vocab": "fernsehen",
+   "type": "verb",
+   "meaning": "to watch TV",
+   "german": "Die Kinder **sehen** jeden Abend **fern**.",
+   "english": "The children **watch TV** every evening."
+  },
+  {
+   "id": 221,
+   "vocab": "fertig",
+   "type": "other",
+   "meaning": "ready, finished",
+   "german": "Das Essen ist **fertig**!",
+   "english": "Dinner is **ready**!"
+  },
+  {
+   "id": 222,
+   "vocab": "das Feuer",
+   "type": "noun",
+   "meaning": "fire; light",
+   "german": "Haben Sie **Feuer**?",
+   "english": "Have you got a **light**?"
+  },
+  {
+   "id": 223,
+   "vocab": "das Fieber",
+   "type": "noun",
+   "meaning": "fever",
+   "german": "Ich habe **Fieber** und Kopfschmerzen.",
+   "english": "I have a **fever** and a headache."
+  },
+  {
+   "id": 224,
+   "vocab": "der Film, -e",
+   "type": "noun",
+   "meaning": "film",
+   "german": "Wir sehen heute einen **Film**.",
+   "english": "We're watching a **film** today."
+  },
+  {
+   "id": 225,
+   "vocab": "finden",
+   "type": "verb",
+   "meaning": "to find; to think",
+   "german": "Wie **findest** du die Wohnung?",
+   "english": "What do you **think** of the flat?"
+  },
+  {
+   "id": 226,
+   "vocab": "die Firma",
+   "type": "noun",
+   "meaning": "company",
+   "german": "Die **Firma** ist in der Stadtmitte.",
+   "english": "The **company** is in the town centre."
+  },
+  {
+   "id": 227,
+   "vocab": "der Fisch, -e",
+   "type": "noun",
+   "meaning": "fish",
+   "german": "Ich esse keinen **Fisch**.",
+   "english": "I don't eat **fish**."
+  },
+  {
+   "id": 228,
+   "vocab": "die Flasche, -n",
+   "type": "noun",
+   "meaning": "bottle",
+   "german": "Wir brauchen zwei **Flaschen** Milch.",
+   "english": "We need two **bottles** of milk."
+  },
+  {
+   "id": 229,
+   "vocab": "das Fleisch",
+   "type": "noun",
+   "meaning": "meat",
+   "german": "Das **Fleisch** ist sehr gut.",
+   "english": "The **meat** is very good."
+  },
+  {
+   "id": 230,
+   "vocab": "fliegen",
+   "type": "verb",
+   "meaning": "to fly",
+   "german": "Ich **fliege** morgen nach Paris.",
+   "english": "I'm **flying** to Paris tomorrow."
+  },
+  {
+   "id": 231,
+   "vocab": "abfliegen",
+   "type": "verb",
+   "meaning": "to take off, to depart (plane)",
+   "german": "Das Flugzeug **fliegt** um 9 Uhr **ab**.",
+   "english": "The plane **takes off** at 9 o'clock."
+  },
+  {
+   "id": 232,
+   "vocab": "der Abflug",
+   "type": "noun",
+   "meaning": "departure (flight)",
+   "german": "Der **Abflug** ist um 10:30 Uhr.",
+   "english": "**Departure** is at 10.30."
+  },
+  {
+   "id": 233,
+   "vocab": "der Flughafen",
+   "type": "noun",
+   "meaning": "airport",
+   "german": "Wie komme ich zum **Flughafen**?",
+   "english": "How do I get to the **airport**?"
+  },
+  {
+   "id": 234,
+   "vocab": "das Flugzeug",
+   "type": "noun",
+   "meaning": "plane",
+   "german": "Das **Flugzeug** ist sehr groß.",
+   "english": "The **plane** is very big."
+  },
+  {
+   "id": 235,
+   "vocab": "das Formular, -e",
+   "type": "noun",
+   "meaning": "form",
+   "german": "Füllen Sie bitte dieses **Formular** aus.",
+   "english": "Please fill in this **form**."
+  },
+  {
+   "id": 236,
+   "vocab": "das Foto, -s",
+   "type": "noun",
+   "meaning": "photo",
+   "german": "Ich mache ein **Foto** von dir.",
+   "english": "I'll take a **photo** of you."
+  },
+  {
+   "id": 237,
+   "vocab": "fragen",
+   "type": "verb",
+   "meaning": "to ask",
+   "german": "Darf ich etwas **fragen**?",
+   "english": "May I **ask** something?"
+  },
+  {
+   "id": 238,
+   "vocab": "die Frage, -n",
+   "type": "noun",
+   "meaning": "question",
+   "german": "Haben Sie noch **Fragen**?",
+   "english": "Do you have any more **questions**?"
+  },
+  {
+   "id": 239,
+   "vocab": "die Frau, -en",
+   "type": "noun",
+   "meaning": "woman; Mrs; wife",
+   "german": "Die **Frau** dort ist meine Lehrerin.",
+   "english": "The **woman** over there is my teacher."
+  },
+  {
+   "id": 240,
+   "vocab": "frei",
+   "type": "other",
+   "meaning": "free",
+   "german": "Ist der Tisch noch **frei**?",
+   "english": "Is the table still **free**?"
+  },
+  {
+   "id": 241,
+   "vocab": "die Freizeit",
+   "type": "noun",
+   "meaning": "free time",
+   "german": "Was machst du in der **Freizeit**?",
+   "english": "What do you do in your **free time**?"
+  },
+  {
+   "id": 242,
+   "vocab": "fremd",
+   "type": "other",
+   "meaning": "foreign, strange",
+   "german": "Ich bin hier auch **fremd**.",
+   "english": "I'm a **stranger** here too."
+  },
+  {
+   "id": 243,
+   "vocab": "(sich) freuen",
+   "type": "verb",
+   "meaning": "to be pleased",
+   "german": "Ich **freue** mich, dich zu sehen!",
+   "english": "I'm **pleased** to see you!"
+  },
+  {
+   "id": 244,
+   "vocab": "der Freund, -e",
+   "type": "noun",
+   "meaning": "friend; boyfriend",
+   "german": "Mein **Freund** heißt Ali.",
+   "english": "My **friend** is called Ali."
+  },
+  {
+   "id": 245,
+   "vocab": "früher",
+   "type": "other",
+   "meaning": "earlier; in the past",
+   "german": "**Früher** hatte ich einen Hund.",
+   "english": "I **used to** have a dog."
+  },
+  {
+   "id": 246,
+   "vocab": "frühstücken",
+   "type": "verb",
+   "meaning": "to have breakfast",
+   "german": "Wir **frühstücken** um sieben Uhr.",
+   "english": "We **have breakfast** at seven o'clock."
+  },
+  {
+   "id": 247,
+   "vocab": "das Frühstück",
+   "type": "noun",
+   "meaning": "breakfast",
+   "german": "Das **Frühstück** ist im Preis inklusive.",
+   "english": "**Breakfast** is included in the price."
+  },
+  {
+   "id": 248,
+   "vocab": "die Führung",
+   "type": "noun",
+   "meaning": "guided tour",
+   "german": "Die **Führung** dauert eine Stunde.",
+   "english": "The **guided tour** lasts an hour."
+  },
+  {
+   "id": 249,
+   "vocab": "für",
+   "type": "other",
+   "meaning": "for",
+   "german": "Ich kaufe Blumen **für** meine Mutter.",
+   "english": "I'm buying flowers **for** my mother."
+  },
+  {
+   "id": 250,
+   "vocab": "der Fuß, ¨-e",
+   "type": "noun",
+   "meaning": "foot",
+   "german": "Mein **Fuß** tut weh.",
+   "english": "My **foot** hurts."
+  },
+  {
+   "id": 251,
+   "vocab": "der Fußball",
+   "type": "noun",
+   "meaning": "football",
+   "german": "Mein Sohn spielt gern **Fußball**.",
+   "english": "My son likes playing **football**."
+  },
+  {
+   "id": 252,
+   "vocab": "der Garten",
+   "type": "noun",
+   "meaning": "garden",
+   "german": "Die Kinder spielen im **Garten**.",
+   "english": "The children are playing in the **garden**."
+  },
+  {
+   "id": 253,
+   "vocab": "der Gast, ¨-e",
+   "type": "noun",
+   "meaning": "guest",
+   "german": "Wir haben heute **Gäste**.",
+   "english": "We have **guests** today."
+  },
+  {
+   "id": 254,
+   "vocab": "geben",
+   "type": "verb",
+   "meaning": "to give",
+   "german": "Kannst du mir das Salz **geben**?",
+   "english": "Can you **give** me the salt?"
+  },
+  {
+   "id": 255,
+   "vocab": "geboren",
+   "type": "other",
+   "meaning": "born",
+   "german": "Wann bist du **geboren**?",
+   "english": "When were you **born**?"
+  },
+  {
+   "id": 256,
+   "vocab": "das Geburtsjahr",
+   "type": "noun",
+   "meaning": "year of birth",
+   "german": "Bitte schreiben Sie Ihr **Geburtsjahr** hier.",
+   "english": "Please write your **year of birth** here."
+  },
+  {
+   "id": 257,
+   "vocab": "der Geburtsort",
+   "type": "noun",
+   "meaning": "place of birth",
+   "german": "Mein **Geburtsort** ist ein kleines Dorf.",
+   "english": "My **place of birth** is a small village."
+  },
+  {
+   "id": 258,
+   "vocab": "der Geburtstag",
+   "type": "noun",
+   "meaning": "birthday",
+   "german": "Alles Gute zum **Geburtstag**!",
+   "english": "Happy **birthday**!"
+  },
+  {
+   "id": 259,
+   "vocab": "gefallen",
+   "type": "verb",
+   "meaning": "to like, to please",
+   "german": "Das Kleid **gefällt** mir.",
+   "english": "I **like** the dress."
+  },
+  {
+   "id": 260,
+   "vocab": "gegen",
+   "type": "other",
+   "meaning": "against; around (time)",
+   "german": "Ich komme **gegen** acht Uhr.",
+   "english": "I'll come **around** eight o'clock."
+  },
+  {
+   "id": 261,
+   "vocab": "gehen",
+   "type": "verb",
+   "meaning": "to go",
+   "german": "Wir **gehen** ins Kino.",
+   "english": "We're **going** to the cinema."
+  },
+  {
+   "id": 262,
+   "vocab": "gehören",
+   "type": "verb",
+   "meaning": "to belong",
+   "german": "Wem **gehört** die Tasche?",
+   "english": "Who does the bag **belong** to?"
+  },
+  {
+   "id": 263,
+   "vocab": "das Geld",
+   "type": "noun",
+   "meaning": "money",
+   "german": "Ich habe nicht genug **Geld**.",
+   "english": "I don't have enough **money**."
+  },
+  {
+   "id": 264,
+   "vocab": "das Gemüse",
+   "type": "noun",
+   "meaning": "vegetables",
+   "german": "Ich esse viel **Gemüse**.",
+   "english": "I eat a lot of **vegetables**."
+  },
+  {
+   "id": 265,
+   "vocab": "das Gepäck",
+   "type": "noun",
+   "meaning": "luggage",
+   "german": "Wo ist Ihr **Gepäck**?",
+   "english": "Where's your **luggage**?"
+  },
+  {
+   "id": 266,
+   "vocab": "gerade",
+   "type": "other",
+   "meaning": "just; at the moment",
+   "german": "Er telefoniert **gerade**.",
+   "english": "He's on the phone **at the moment**."
+  },
+  {
+   "id": 267,
+   "vocab": "geradeaus",
+   "type": "other",
+   "meaning": "straight on",
+   "german": "Fahren Sie immer **geradeaus**.",
+   "english": "Keep driving **straight on**."
+  },
+  {
+   "id": 268,
+   "vocab": "gern(e)",
+   "type": "other",
+   "meaning": "gladly, like to",
+   "german": "Ich tanze **gern**.",
+   "english": "I **like** dancing."
+  },
+  {
+   "id": 269,
+   "vocab": "das Geschäft, -e",
+   "type": "noun",
+   "meaning": "shop",
+   "german": "Die **Geschäfte** sind am Sonntag zu.",
+   "english": "The **shops** are closed on Sunday."
+  },
+  {
+   "id": 270,
+   "vocab": "das Geschenk, -e",
+   "type": "noun",
+   "meaning": "present",
+   "german": "Das ist ein **Geschenk** für dich.",
+   "english": "This is a **present** for you."
+  },
+  {
+   "id": 271,
+   "vocab": "die Geschwister (Pl.)",
+   "type": "noun",
+   "meaning": "brothers and sisters, siblings",
+   "german": "Hast du **Geschwister**?",
+   "english": "Do you have any **brothers or sisters**?"
+  },
+  {
+   "id": 272,
+   "vocab": "das Gespräch, -e",
+   "type": "noun",
+   "meaning": "conversation",
+   "german": "Das war ein gutes **Gespräch**.",
+   "english": "That was a good **conversation**."
+  },
+  {
+   "id": 273,
+   "vocab": "gestern",
+   "type": "other",
+   "meaning": "yesterday",
+   "german": "**Gestern** war ich krank.",
+   "english": "I was ill **yesterday**."
+  },
+  {
+   "id": 274,
+   "vocab": "gestorben",
+   "type": "other",
+   "meaning": "died, dead",
+   "german": "Mein Opa ist letztes Jahr **gestorben**.",
+   "english": "My grandpa **died** last year."
+  },
+  {
+   "id": 275,
+   "vocab": "das Getränk, -e",
+   "type": "noun",
+   "meaning": "drink",
+   "german": "**Getränke** gibt es an der Bar.",
+   "english": "**Drinks** are available at the bar."
+  },
+  {
+   "id": 276,
+   "vocab": "das Gewicht",
+   "type": "noun",
+   "meaning": "weight",
+   "german": "Das **Gewicht** vom Koffer ist 20 Kilo.",
+   "english": "The **weight** of the suitcase is 20 kilos."
+  },
+  {
+   "id": 277,
+   "vocab": "gewinnen",
+   "type": "verb",
+   "meaning": "to win",
+   "german": "Wer **gewinnt** das Spiel?",
+   "english": "Who's **winning** the game?"
+  },
+  {
+   "id": 278,
+   "vocab": "das Glas, ¨-er",
+   "type": "noun",
+   "meaning": "glass",
+   "german": "Ich möchte ein **Glas** Wasser.",
+   "english": "I'd like a **glass** of water."
+  },
+  {
+   "id": 279,
+   "vocab": "glauben",
+   "type": "verb",
+   "meaning": "to believe, to think",
+   "german": "Ich **glaube**, er kommt nicht.",
+   "english": "I **think** he isn't coming."
+  },
+  {
+   "id": 280,
+   "vocab": "gleich",
+   "type": "other",
+   "meaning": "right away; same",
+   "german": "Wir haben die **gleiche** Jacke!",
+   "english": "We have the **same** jacket!"
+  },
+  {
+   "id": 281,
+   "vocab": "das Gleis, -e",
+   "type": "noun",
+   "meaning": "platform, track",
+   "german": "Der Zug fährt heute von **Gleis** 7.",
+   "english": "The train leaves from **platform** 7 today."
+  },
+  {
+   "id": 282,
+   "vocab": "das Glück",
+   "type": "noun",
+   "meaning": "luck",
+   "german": "Ich hatte **Glück**!",
+   "english": "I was **lucky**!"
+  },
+  {
+   "id": 283,
+   "vocab": "glücklich",
+   "type": "other",
+   "meaning": "happy",
+   "german": "Sie sieht sehr **glücklich** aus.",
+   "english": "She looks very **happy**."
+  },
+  {
+   "id": 284,
+   "vocab": "der Glückwunsch",
+   "type": "noun",
+   "meaning": "congratulations",
+   "german": "Herzlichen **Glückwunsch**!",
+   "english": "**Congratulations**!"
+  },
+  {
+   "id": 285,
+   "vocab": "Grad (Celsius)",
+   "type": "other",
+   "meaning": "degree(s) (Celsius)",
+   "german": "Heute sind es 25 **Grad**.",
+   "english": "It's 25 **degrees** today."
+  },
+  {
+   "id": 286,
+   "vocab": "gratulieren",
+   "type": "verb",
+   "meaning": "to congratulate",
+   "german": "Ich **gratuliere** dir zum Geburtstag!",
+   "english": "I **congratulate** you on your birthday!"
+  },
+  {
+   "id": 287,
+   "vocab": "grillen",
+   "type": "verb",
+   "meaning": "to barbecue",
+   "german": "Am Sonntag **grillen** wir im Garten.",
+   "english": "On Sunday we're **having a barbecue** in the garden."
+  },
+  {
+   "id": 288,
+   "vocab": "groß",
+   "type": "other",
+   "meaning": "big; tall",
+   "german": "Mein Bruder ist sehr **groß**.",
+   "english": "My brother is very **tall**."
+  },
+  {
+   "id": 289,
+   "vocab": "die Größe",
+   "type": "noun",
+   "meaning": "size",
+   "german": "Haben Sie die Schuhe in **Größe** 40?",
+   "english": "Do you have the shoes in **size** 40?"
+  },
+  {
+   "id": 290,
+   "vocab": "die Großeltern (Pl.)",
+   "type": "noun",
+   "meaning": "grandparents",
+   "german": "Meine **Großeltern** wohnen auf dem Land.",
+   "english": "My **grandparents** live in the country."
+  },
+  {
+   "id": 291,
+   "vocab": "die Großmutter",
+   "type": "noun",
+   "meaning": "grandmother",
+   "german": "Meine **Großmutter** ist 80 Jahre alt.",
+   "english": "My **grandmother** is 80 years old."
+  },
+  {
+   "id": 292,
+   "vocab": "der Großvater",
+   "type": "noun",
+   "meaning": "grandfather",
+   "german": "Mein **Großvater** liest jeden Tag die Zeitung.",
+   "english": "My **grandfather** reads the newspaper every day."
+  },
+  {
+   "id": 293,
+   "vocab": "die Gruppe, -n",
+   "type": "noun",
+   "meaning": "group",
+   "german": "Wir machen die Führung in einer **Gruppe**.",
+   "english": "We're doing the tour in a **group**."
+  },
+  {
+   "id": 294,
+   "vocab": "der Gruß, ¨-e",
+   "type": "noun",
+   "meaning": "greeting",
+   "german": "Viele **Grüße** an deine Eltern!",
+   "english": "Best **wishes** to your parents!"
+  },
+  {
+   "id": 295,
+   "vocab": "gültig",
+   "type": "other",
+   "meaning": "valid",
+   "german": "Ist mein Pass noch **gültig**?",
+   "english": "Is my passport still **valid**?"
+  },
+  {
+   "id": 296,
+   "vocab": "günstig",
+   "type": "other",
+   "meaning": "cheap, good value",
+   "german": "Das Hotel ist sehr **günstig**.",
+   "english": "The hotel is very **good value**."
+  },
+  {
+   "id": 297,
+   "vocab": "gut",
+   "type": "other",
+   "meaning": "good; well",
+   "german": "Das Wetter ist heute **gut**.",
+   "english": "The weather is **good** today."
+  },
+  {
+   "id": 298,
+   "vocab": "das Haar, -e",
+   "type": "noun",
+   "meaning": "hair",
+   "german": "Er hat kurze **Haare**.",
+   "english": "He has short **hair**."
+  },
+  {
+   "id": 299,
+   "vocab": "haben",
+   "type": "verb",
+   "meaning": "to have",
+   "german": "Ich **habe** eine Katze.",
+   "english": "I **have** a cat."
+  },
+  {
+   "id": 300,
+   "vocab": "das Hähnchen",
+   "type": "noun",
+   "meaning": "chicken",
+   "german": "Ich nehme das **Hähnchen** mit Pommes.",
+   "english": "I'll have the **chicken** with chips."
+  },
+  {
+   "id": 301,
+   "vocab": "die Halbpension",
+   "type": "noun",
+   "meaning": "half board",
+   "german": "Das Zimmer mit **Halbpension** kostet 80 Euro.",
+   "english": "The room with **half board** costs 80 euros."
+  },
+  {
+   "id": 302,
+   "vocab": "die Halle",
+   "type": "noun",
+   "meaning": "hall",
+   "german": "Das Konzert ist in einer großen **Halle**.",
+   "english": "The concert is in a big **hall**."
+  },
+  {
+   "id": 303,
+   "vocab": "hallo",
+   "type": "other",
+   "meaning": "hello",
+   "german": "**Hallo**, ich bin Mohamad!",
+   "english": "**Hello**, I'm Mohamad!"
+  },
+  {
+   "id": 304,
+   "vocab": "halten",
+   "type": "verb",
+   "meaning": "to stop; to hold",
+   "german": "**Hält** dieser Zug in Bonn?",
+   "english": "Does this train **stop** in Bonn?"
+  },
+  {
+   "id": 305,
+   "vocab": "die Haltestelle",
+   "type": "noun",
+   "meaning": "stop",
+   "german": "Ich warte an der **Haltestelle**.",
+   "english": "I'm waiting at the **stop**."
+  },
+  {
+   "id": 306,
+   "vocab": "die Hand, ¨-e",
+   "type": "noun",
+   "meaning": "hand",
+   "german": "Gib mir die **Hand**!",
+   "english": "Give me your **hand**!"
+  },
+  {
+   "id": 307,
+   "vocab": "das Handy, -s",
+   "type": "noun",
+   "meaning": "mobile phone",
+   "german": "Ich habe ein neues **Handy**.",
+   "english": "I have a new **mobile**."
+  },
+  {
+   "id": 308,
+   "vocab": "das Haus, ¨-er",
+   "type": "noun",
+   "meaning": "house",
+   "german": "Das **Haus** hat einen großen Garten.",
+   "english": "The **house** has a big garden."
+  },
+  {
+   "id": 309,
+   "vocab": "die Hausaufgabe, -n",
+   "type": "noun",
+   "meaning": "homework",
+   "german": "Hast du deine **Hausaufgaben** gemacht?",
+   "english": "Have you done your **homework**?"
+  },
+  {
+   "id": 310,
+   "vocab": "die Hausfrau, -en / der Hausmann, ¨-er",
+   "type": "noun",
+   "meaning": "housewife / househusband",
+   "german": "Mein Mann ist zurzeit **Hausmann**.",
+   "english": "My husband is a **househusband** at the moment."
+  },
+  {
+   "id": 311,
+   "vocab": "die Heimat",
+   "type": "noun",
+   "meaning": "homeland",
+   "german": "Meine **Heimat** ist weit weg.",
+   "english": "My **homeland** is far away."
+  },
+  {
+   "id": 312,
+   "vocab": "heiraten",
+   "type": "verb",
+   "meaning": "to get married",
+   "german": "Wir **heiraten** im Mai.",
+   "english": "We're **getting married** in May."
+  },
+  {
+   "id": 313,
+   "vocab": "heißen",
+   "type": "verb",
+   "meaning": "to be called",
+   "german": "Ich **heiße** Anna.",
+   "english": "I'm **called** Anna."
+  },
+  {
+   "id": 314,
+   "vocab": "helfen",
+   "type": "verb",
+   "meaning": "to help",
+   "german": "Ich **helfe** dir gern.",
+   "english": "I'm happy to **help** you."
+  },
+  {
+   "id": 315,
+   "vocab": "hell",
+   "type": "other",
+   "meaning": "bright, light",
+   "german": "Die Küche ist sehr **hell**.",
+   "english": "The kitchen is very **bright**."
+  },
+  {
+   "id": 316,
+   "vocab": "der Herd",
+   "type": "noun",
+   "meaning": "cooker, stove",
+   "german": "Der Topf steht auf dem **Herd**.",
+   "english": "The pot is on the **cooker**."
+  },
+  {
+   "id": 317,
+   "vocab": "der Herr, -en",
+   "type": "noun",
+   "meaning": "Mr; gentleman",
+   "german": "Das ist **Herr** Weber, mein Chef.",
+   "english": "This is **Mr** Weber, my boss."
+  },
+  {
+   "id": 318,
+   "vocab": "herzlich",
+   "type": "other",
+   "meaning": "warm, hearty",
+   "german": "**Herzlich** willkommen!",
+   "english": "A **warm** welcome!"
+  },
+  {
+   "id": 319,
+   "vocab": "heute",
+   "type": "other",
+   "meaning": "today",
+   "german": "**Heute** ist Montag.",
+   "english": "**Today** is Monday."
+  },
+  {
+   "id": 320,
+   "vocab": "hier",
+   "type": "other",
+   "meaning": "here",
+   "german": "**Hier** ist mein Pass.",
+   "english": "**Here**'s my passport."
+  },
+  {
+   "id": 321,
+   "vocab": "die Hilfe",
+   "type": "noun",
+   "meaning": "help",
+   "german": "Brauchen Sie **Hilfe**?",
+   "english": "Do you need **help**?"
+  },
+  {
+   "id": 322,
+   "vocab": "hinten",
+   "type": "other",
+   "meaning": "at the back",
+   "german": "Wir sitzen **hinten** im Bus.",
+   "english": "We sit **at the back** of the bus."
+  },
+  {
+   "id": 323,
+   "vocab": "das Hobby, -s",
+   "type": "noun",
+   "meaning": "hobby",
+   "german": "Lesen ist mein **Hobby**.",
+   "english": "Reading is my **hobby**."
+  },
+  {
+   "id": 324,
+   "vocab": "hoch",
+   "type": "other",
+   "meaning": "high",
+   "german": "Das Haus ist zwanzig Meter **hoch**.",
+   "english": "The house is twenty metres **high**."
+  },
+  {
+   "id": 325,
+   "vocab": "die Hochzeit",
+   "type": "noun",
+   "meaning": "wedding",
+   "german": "Die **Hochzeit** ist im Juni.",
+   "english": "The **wedding** is in June."
+  },
+  {
+   "id": 326,
+   "vocab": "holen",
+   "type": "verb",
+   "meaning": "to fetch, to get",
+   "german": "Ich **hole** uns etwas zu trinken.",
+   "english": "I'll **get** us something to drink."
+  },
+  {
+   "id": 327,
+   "vocab": "hören",
+   "type": "verb",
+   "meaning": "to hear; to listen",
+   "german": "Ich **höre** gern Musik.",
+   "english": "I like **listening** to music."
+  },
+  {
+   "id": 328,
+   "vocab": "das Hotel, -s",
+   "type": "noun",
+   "meaning": "hotel",
+   "german": "Das **Hotel** ist direkt am Bahnhof.",
+   "english": "The **hotel** is right by the station."
+  },
+  {
+   "id": 329,
+   "vocab": "der Hund, -e",
+   "type": "noun",
+   "meaning": "dog",
+   "german": "Der **Hund** spielt im Park.",
+   "english": "The **dog** is playing in the park."
+  },
+  {
+   "id": 330,
+   "vocab": "der Hunger",
+   "type": "noun",
+   "meaning": "hunger",
+   "german": "Hast du **Hunger**?",
+   "english": "Are you **hungry**?"
+  },
+  {
+   "id": 331,
+   "vocab": "ich",
+   "type": "other",
+   "meaning": "I",
+   "german": "**Ich** bin 30 Jahre alt.",
+   "english": "**I**'m 30 years old."
+  },
+  {
+   "id": 332,
+   "vocab": "ihr / ihm / ihn",
+   "type": "other",
+   "meaning": "you (pl.); (to) him; him",
+   "german": "Ich sehe **ihn** jeden Tag.",
+   "english": "I see **him** every day."
+  },
+  {
+   "id": 333,
+   "vocab": "immer",
+   "type": "other",
+   "meaning": "always",
+   "german": "Sie ist **immer** pünktlich.",
+   "english": "She's **always** on time."
+  },
+  {
+   "id": 334,
+   "vocab": "in",
+   "type": "other",
+   "meaning": "in",
+   "german": "Ich wohne **in** Berlin.",
+   "english": "I live **in** Berlin."
+  },
+  {
+   "id": 335,
+   "vocab": "die Information, -en",
+   "type": "noun",
+   "meaning": "information",
+   "german": "Wo bekomme ich **Informationen** über die Stadt?",
+   "english": "Where can I get **information** about the city?"
+  },
+  {
+   "id": 336,
+   "vocab": "international",
+   "type": "other",
+   "meaning": "international",
+   "german": "Das ist eine **internationale** Schule.",
+   "english": "This is an **international** school."
+  },
+  {
+   "id": 337,
+   "vocab": "das Internet",
+   "type": "noun",
+   "meaning": "internet",
+   "german": "Ich suche die Adresse im **Internet**.",
+   "english": "I'm looking for the address on the **internet**."
+  },
+  {
+   "id": 338,
+   "vocab": "ja",
+   "type": "other",
+   "meaning": "yes",
+   "german": "**Ja**, das ist richtig.",
+   "english": "**Yes**, that's right."
+  },
+  {
+   "id": 339,
+   "vocab": "die Jacke, -n",
+   "type": "noun",
+   "meaning": "jacket",
+   "german": "Die **Jacke** ist zu klein.",
+   "english": "The **jacket** is too small."
+  },
+  {
+   "id": 340,
+   "vocab": "jed-",
+   "type": "other",
+   "meaning": "every, each",
+   "german": "Ich gehe **jeden** Tag zur Arbeit.",
+   "english": "I go to work **every** day."
+  },
+  {
+   "id": 341,
+   "vocab": "jetzt",
+   "type": "other",
+   "meaning": "now",
+   "german": "Wo bist du **jetzt**?",
+   "english": "Where are you **now**?"
+  },
+  {
+   "id": 342,
+   "vocab": "der Job, -s",
+   "type": "noun",
+   "meaning": "job",
+   "german": "Sie hat einen **Job** in einem Café.",
+   "english": "She has a **job** in a café."
+  },
+  {
+   "id": 343,
+   "vocab": "der/die Jugendliche, -n",
+   "type": "noun",
+   "meaning": "young person",
+   "german": "Viele **Jugendliche** spielen hier Fußball.",
+   "english": "Lots of **young people** play football here."
+  },
+  {
+   "id": 344,
+   "vocab": "jung",
+   "type": "other",
+   "meaning": "young",
+   "german": "Die Lehrerin ist noch sehr **jung**.",
+   "english": "The teacher is still very **young**."
+  },
+  {
+   "id": 345,
+   "vocab": "der Junge, -n",
+   "type": "noun",
+   "meaning": "boy",
+   "german": "Der **Junge** ist acht Jahre alt.",
+   "english": "The **boy** is eight years old."
+  },
+  {
+   "id": 346,
+   "vocab": "der Kaffee",
+   "type": "noun",
+   "meaning": "coffee",
+   "german": "Ich trinke morgens **Kaffee**.",
+   "english": "I drink **coffee** in the morning."
+  },
+  {
+   "id": 347,
+   "vocab": "kaputt",
+   "type": "other",
+   "meaning": "broken",
+   "german": "Der Fernseher ist **kaputt**.",
+   "english": "The TV is **broken**."
+  },
+  {
+   "id": 348,
+   "vocab": "die Karte, -n",
+   "type": "noun",
+   "meaning": "card; ticket; map",
+   "german": "Ich kaufe zwei **Karten** für das Konzert.",
+   "english": "I'm buying two **tickets** for the concert."
+  },
+  {
+   "id": 349,
+   "vocab": "die (Kredit-)Karte, -n",
+   "type": "noun",
+   "meaning": "(credit) card",
+   "german": "Kann ich mit **Kreditkarte** bezahlen?",
+   "english": "Can I pay by **credit card**?"
+  },
+  {
+   "id": 350,
+   "vocab": "die Kartoffel, -n",
+   "type": "noun",
+   "meaning": "potato",
+   "german": "Ich koche **Kartoffeln**.",
+   "english": "I'm cooking **potatoes**."
+  },
+  {
+   "id": 351,
+   "vocab": "die Kasse",
+   "type": "noun",
+   "meaning": "till, checkout",
+   "german": "Bitte bezahlen Sie an der **Kasse**.",
+   "english": "Please pay at the **till**."
+  },
+  {
+   "id": 352,
+   "vocab": "kaufen",
+   "type": "verb",
+   "meaning": "to buy",
+   "german": "Ich **kaufe** ein Brot.",
+   "english": "I'm **buying** a loaf of bread."
+  },
+  {
+   "id": 353,
+   "vocab": "kein",
+   "type": "other",
+   "meaning": "no, not a",
+   "german": "Ich habe heute **keine** Zeit.",
+   "english": "I have **no** time today."
+  },
+  {
+   "id": 354,
+   "vocab": "kennen",
+   "type": "verb",
+   "meaning": "to know (people, places)",
+   "german": "Ich **kenne** die Stadt gut.",
+   "english": "I **know** the city well."
+  },
+  {
+   "id": 355,
+   "vocab": "kennenlernen",
+   "type": "verb",
+   "meaning": "to get to know, to meet",
+   "german": "Ich möchte deine Familie **kennenlernen**.",
+   "english": "I'd like to **meet** your family."
+  },
+  {
+   "id": 356,
+   "vocab": "das Kind, -er",
+   "type": "noun",
+   "meaning": "child",
+   "german": "Wir haben zwei **Kinder**.",
+   "english": "We have two **children**."
+  },
+  {
+   "id": 357,
+   "vocab": "der Kindergarten",
+   "type": "noun",
+   "meaning": "nursery, kindergarten",
+   "german": "Der **Kindergarten** beginnt um acht Uhr.",
+   "english": "**Nursery** starts at eight o'clock."
+  },
+  {
+   "id": 358,
+   "vocab": "das Kino, -s",
+   "type": "noun",
+   "meaning": "cinema",
+   "german": "Das **Kino** ist neben dem Café.",
+   "english": "The **cinema** is next to the café."
+  },
+  {
+   "id": 359,
+   "vocab": "der Kiosk",
+   "type": "noun",
+   "meaning": "kiosk",
+   "german": "Am **Kiosk** gibt es Zeitungen.",
+   "english": "You can get newspapers at the **kiosk**."
+  },
+  {
+   "id": 360,
+   "vocab": "klar",
+   "type": "other",
+   "meaning": "clear; of course",
+   "german": "Hilfst du mir? – **Klar**!",
+   "english": "Will you help me? – **Of course**!"
+  },
+  {
+   "id": 361,
+   "vocab": "die Klasse",
+   "type": "noun",
+   "meaning": "class",
+   "german": "In meiner **Klasse** sind zwanzig Schüler.",
+   "english": "There are twenty pupils in my **class**."
+  },
+  {
+   "id": 362,
+   "vocab": "die Kleidung",
+   "type": "noun",
+   "meaning": "clothes",
+   "german": "Ich kaufe neue **Kleidung** für den Winter.",
+   "english": "I'm buying new **clothes** for the winter."
+  },
+  {
+   "id": 363,
+   "vocab": "klein",
+   "type": "other",
+   "meaning": "small, little",
+   "german": "Wir haben eine **kleine** Wohnung.",
+   "english": "We have a **small** flat."
+  },
+  {
+   "id": 364,
+   "vocab": "kochen",
+   "type": "verb",
+   "meaning": "to cook",
+   "german": "Heute **koche** ich Suppe.",
+   "english": "Today I'm **cooking** soup."
+  },
+  {
+   "id": 365,
+   "vocab": "der Koffer, -",
+   "type": "noun",
+   "meaning": "suitcase",
+   "german": "Der **Koffer** ist schon im Auto.",
+   "english": "The **suitcase** is already in the car."
+  },
+  {
+   "id": 366,
+   "vocab": "der Kollege, -n",
+   "type": "noun",
+   "meaning": "colleague",
+   "german": "Mein **Kollege** ist heute krank.",
+   "english": "My **colleague** is ill today."
+  },
+  {
+   "id": 367,
+   "vocab": "kommen",
+   "type": "verb",
+   "meaning": "to come",
+   "german": "Wann **kommst** du?",
+   "english": "When are you **coming**?"
+  },
+  {
+   "id": 368,
+   "vocab": "können",
+   "type": "verb",
+   "meaning": "can, to be able to",
+   "german": "Ich **kann** gut kochen.",
+   "english": "I **can** cook well."
+  },
+  {
+   "id": 369,
+   "vocab": "das Konto",
+   "type": "noun",
+   "meaning": "(bank) account",
+   "german": "Ich habe ein **Konto** bei dieser Bank.",
+   "english": "I have an **account** at this bank."
+  },
+  {
+   "id": 370,
+   "vocab": "der Kopf",
+   "type": "noun",
+   "meaning": "head",
+   "german": "Mein **Kopf** tut weh.",
+   "english": "My **head** hurts."
+  },
+  {
+   "id": 371,
+   "vocab": "kosten",
+   "type": "verb",
+   "meaning": "to cost",
+   "german": "Wie viel **kostet** die Fahrkarte?",
+   "english": "How much does the ticket **cost**?"
+  },
+  {
+   "id": 372,
+   "vocab": "krank",
+   "type": "other",
+   "meaning": "ill, sick",
+   "german": "Mein Kind ist **krank**.",
+   "english": "My child is **ill**."
+  },
+  {
+   "id": 373,
+   "vocab": "kriegen",
+   "type": "verb",
+   "meaning": "to get",
+   "german": "Was **kriegen** Sie? – Zwei Brötchen, bitte.",
+   "english": "What can I **get** you? – Two rolls, please."
+  },
+  {
+   "id": 374,
+   "vocab": "die Küche",
+   "type": "noun",
+   "meaning": "kitchen",
+   "german": "Die **Küche** ist sehr klein.",
+   "english": "The **kitchen** is very small."
+  },
+  {
+   "id": 375,
+   "vocab": "der Kuchen",
+   "type": "noun",
+   "meaning": "cake",
+   "german": "Der **Kuchen** ist für den Geburtstag.",
+   "english": "The **cake** is for the birthday."
+  },
+  {
+   "id": 376,
+   "vocab": "der Kugelschreiber",
+   "type": "noun",
+   "meaning": "ballpoint pen",
+   "german": "Hast du einen **Kugelschreiber** für mich?",
+   "english": "Do you have a **pen** for me?"
+  },
+  {
+   "id": 377,
+   "vocab": "der Kühlschrank",
+   "type": "noun",
+   "meaning": "fridge",
+   "german": "Die Butter ist im **Kühlschrank**.",
+   "english": "The butter is in the **fridge**."
+  },
+  {
+   "id": 378,
+   "vocab": "kulturell",
+   "type": "other",
+   "meaning": "cultural",
+   "german": "Die Stadt hat ein großes **kulturelles** Angebot.",
+   "english": "The city has a lot to offer **culturally**."
+  },
+  {
+   "id": 379,
+   "vocab": "sich kümmern",
+   "type": "verb",
+   "meaning": "to look after",
+   "german": "Ich **kümmere** mich um die Kinder.",
+   "english": "I'm **looking after** the children."
+  },
+  {
+   "id": 380,
+   "vocab": "der Kunde, -n",
+   "type": "noun",
+   "meaning": "customer",
+   "german": "Der **Kunde** möchte bezahlen.",
+   "english": "The **customer** would like to pay."
+  },
+  {
+   "id": 381,
+   "vocab": "der Kurs, -e",
+   "type": "noun",
+   "meaning": "course",
+   "german": "Ich mache einen Deutsch**kurs**.",
+   "english": "I'm doing a German **course**."
+  },
+  {
+   "id": 382,
+   "vocab": "kurz",
+   "type": "other",
+   "meaning": "short",
+   "german": "Der Weg zur Schule ist **kurz**.",
+   "english": "The way to school is **short**."
+  },
+  {
+   "id": 383,
+   "vocab": "lachen",
+   "type": "verb",
+   "meaning": "to laugh",
+   "german": "Warum **lachst** du?",
+   "english": "Why are you **laughing**?"
+  },
+  {
+   "id": 384,
+   "vocab": "der Laden, ¨-",
+   "type": "noun",
+   "meaning": "shop",
+   "german": "Der **Laden** macht um neun Uhr auf.",
+   "english": "The **shop** opens at nine o'clock."
+  },
+  {
+   "id": 385,
+   "vocab": "das Land, ¨-er",
+   "type": "noun",
+   "meaning": "country; countryside",
+   "german": "Aus welchem **Land** kommen Sie?",
+   "english": "Which **country** do you come from?"
+  },
+  {
+   "id": 386,
+   "vocab": "lang",
+   "type": "other",
+   "meaning": "long",
+   "german": "Sie hat **lange** Haare.",
+   "english": "She has **long** hair."
+  },
+  {
+   "id": 387,
+   "vocab": "lange",
+   "type": "other",
+   "meaning": "(for) a long time",
+   "german": "Wie **lange** bleibst du hier?",
+   "english": "How **long** are you staying here?"
+  },
+  {
+   "id": 388,
+   "vocab": "langsam",
+   "type": "other",
+   "meaning": "slow(ly)",
+   "german": "Bitte sprechen Sie **langsam**.",
+   "english": "Please speak **slowly**."
+  },
+  {
+   "id": 389,
+   "vocab": "laufen",
+   "type": "verb",
+   "meaning": "to run; to walk",
+   "german": "Ich **laufe** jeden Morgen im Park.",
+   "english": "I **run** in the park every morning."
+  },
+  {
+   "id": 390,
+   "vocab": "laut",
+   "type": "other",
+   "meaning": "loud(ly)",
+   "german": "Die Musik ist sehr **laut**.",
+   "english": "The music is very **loud**."
+  },
+  {
+   "id": 391,
+   "vocab": "leben",
+   "type": "verb",
+   "meaning": "to live",
+   "german": "Wir **leben** seit fünf Jahren in Deutschland.",
+   "english": "We've been **living** in Germany for five years."
+  },
+  {
+   "id": 392,
+   "vocab": "das Leben",
+   "type": "noun",
+   "meaning": "life",
+   "german": "Das **Leben** hier ist schön.",
+   "english": "**Life** here is nice."
+  },
+  {
+   "id": 393,
+   "vocab": "die Lebensmittel (Pl.)",
+   "type": "noun",
+   "meaning": "food, groceries",
+   "german": "Ich kaufe **Lebensmittel** im Supermarkt.",
+   "english": "I buy **groceries** in the supermarket."
+  },
+  {
+   "id": 394,
+   "vocab": "ledig",
+   "type": "other",
+   "meaning": "single, unmarried",
+   "german": "Sind Sie verheiratet oder **ledig**?",
+   "english": "Are you married or **single**?"
+  },
+  {
+   "id": 395,
+   "vocab": "legen",
+   "type": "verb",
+   "meaning": "to put, to lay",
+   "german": "Ich **lege** das Buch auf den Tisch.",
+   "english": "I'm **putting** the book on the table."
+  },
+  {
+   "id": 396,
+   "vocab": "der Lehrer, -",
+   "type": "noun",
+   "meaning": "teacher",
+   "german": "Unser **Lehrer** kommt aus Österreich.",
+   "english": "Our **teacher** comes from Austria."
+  },
+  {
+   "id": 397,
+   "vocab": "leicht",
+   "type": "other",
+   "meaning": "easy; light",
+   "german": "Die Aufgabe ist **leicht**.",
+   "english": "The exercise is **easy**."
+  },
+  {
+   "id": 398,
+   "vocab": "leider",
+   "type": "other",
+   "meaning": "unfortunately",
+   "german": "Ich habe **leider** keine Zeit.",
+   "english": "**Unfortunately** I don't have time."
+  },
+  {
+   "id": 399,
+   "vocab": "leise",
+   "type": "other",
+   "meaning": "quiet(ly)",
+   "german": "Bitte sei **leise**!",
+   "english": "Please be **quiet**!"
+  },
+  {
+   "id": 400,
+   "vocab": "lernen",
+   "type": "verb",
+   "meaning": "to learn",
+   "german": "Ich **lerne** Deutsch.",
+   "english": "I'm **learning** German."
+  },
+  {
+   "id": 401,
+   "vocab": "lesen",
+   "type": "verb",
+   "meaning": "to read",
+   "german": "Mein Vater **liest** die Zeitung.",
+   "english": "My father is **reading** the newspaper."
+  },
+  {
+   "id": 402,
+   "vocab": "letzt-",
+   "type": "other",
+   "meaning": "last",
+   "german": "**Letzten** Sommer war ich in Spanien.",
+   "english": "**Last** summer I was in Spain."
+  },
+  {
+   "id": 403,
+   "vocab": "die Leute (Pl.)",
+   "type": "noun",
+   "meaning": "people",
+   "german": "Die **Leute** hier sind sehr nett.",
+   "english": "The **people** here are very nice."
+  },
+  {
+   "id": 404,
+   "vocab": "das Licht",
+   "type": "noun",
+   "meaning": "light",
+   "german": "Mach bitte das **Licht** an.",
+   "english": "Please turn the **light** on."
+  },
+  {
+   "id": 405,
+   "vocab": "lieb-",
+   "type": "other",
+   "meaning": "dear; kind",
+   "german": "**Lieber** Peter, wie geht es dir?",
+   "english": "**Dear** Peter, how are you?"
+  },
+  {
+   "id": 406,
+   "vocab": "lieben",
+   "type": "verb",
+   "meaning": "to love",
+   "german": "Ich **liebe** meine Kinder.",
+   "english": "I **love** my children."
+  },
+  {
+   "id": 407,
+   "vocab": "lieber",
+   "type": "other",
+   "meaning": "rather, prefer",
+   "german": "Ich trinke **lieber** Tee.",
+   "english": "I **prefer** tea."
+  },
+  {
+   "id": 408,
+   "vocab": "Lieblings-",
+   "type": "other",
+   "meaning": "favourite",
+   "german": "Blau ist meine **Lieblingsfarbe**.",
+   "english": "Blue is my **favourite colour**."
+  },
+  {
+   "id": 409,
+   "vocab": "das Lied, -er",
+   "type": "noun",
+   "meaning": "song",
+   "german": "Das **Lied** finde ich schön.",
+   "english": "I think the **song** is nice."
+  },
+  {
+   "id": 410,
+   "vocab": "liegen",
+   "type": "verb",
+   "meaning": "to lie; to be (situated)",
+   "german": "Die Stadt **liegt** am Meer.",
+   "english": "The city **is** by the sea."
+  },
+  {
+   "id": 411,
+   "vocab": "links",
+   "type": "other",
+   "meaning": "(on the) left",
+   "german": "Gehen Sie hier **links**.",
+   "english": "Go **left** here."
+  },
+  {
+   "id": 412,
+   "vocab": "der Lkw, -s",
+   "type": "noun",
+   "meaning": "lorry, truck",
+   "german": "Ein **Lkw** steht vor dem Haus.",
+   "english": "There's a **lorry** in front of the house."
+  },
+  {
+   "id": 413,
+   "vocab": "das Lokal",
+   "type": "noun",
+   "meaning": "pub, restaurant",
+   "german": "Das **Lokal** hat gutes Essen.",
+   "english": "The **restaurant** has good food."
+  },
+  {
+   "id": 414,
+   "vocab": "die Lösung, -en",
+   "type": "noun",
+   "meaning": "solution, answer",
+   "german": "Die **Lösungen** sind auf Seite 50.",
+   "english": "The **answers** are on page 50."
+  },
+  {
+   "id": 415,
+   "vocab": "lustig",
+   "type": "other",
+   "meaning": "funny",
+   "german": "Der Film ist sehr **lustig**.",
+   "english": "The film is very **funny**."
+  },
+  {
+   "id": 416,
+   "vocab": "machen",
+   "type": "verb",
+   "meaning": "to do; to make",
+   "german": "Was **machst** du heute?",
+   "english": "What are you **doing** today?"
+  },
+  {
+   "id": 417,
+   "vocab": "das Mädchen, -",
+   "type": "noun",
+   "meaning": "girl",
+   "german": "Das **Mädchen** heißt Lisa.",
+   "english": "The **girl** is called Lisa."
+  },
+  {
+   "id": 418,
+   "vocab": "man",
+   "type": "other",
+   "meaning": "one, you",
+   "german": "Wie schreibt **man** das?",
+   "english": "How do **you** write that?"
+  },
+  {
+   "id": 419,
+   "vocab": "der Mann, ¨-er",
+   "type": "noun",
+   "meaning": "man; husband",
+   "german": "Mein **Mann** arbeitet bei der Post.",
+   "english": "My **husband** works at the post office."
+  },
+  {
+   "id": 420,
+   "vocab": "männlich",
+   "type": "other",
+   "meaning": "male",
+   "german": "Das Formular fragt: **männlich** oder weiblich?",
+   "english": "The form asks: **male** or female?"
+  },
+  {
+   "id": 421,
+   "vocab": "die Maschine, -n",
+   "type": "noun",
+   "meaning": "machine",
+   "german": "Die **Maschine** macht Kaffee.",
+   "english": "The **machine** makes coffee."
+  },
+  {
+   "id": 422,
+   "vocab": "das Meer",
+   "type": "noun",
+   "meaning": "sea",
+   "german": "Im Urlaub schwimme ich im **Meer**.",
+   "english": "On holiday I swim in the **sea**."
+  },
+  {
+   "id": 423,
+   "vocab": "mehr",
+   "type": "other",
+   "meaning": "more",
+   "german": "Ich möchte **mehr** Kaffee, bitte.",
+   "english": "I'd like **more** coffee, please."
+  },
+  {
+   "id": 424,
+   "vocab": "mein",
+   "type": "other",
+   "meaning": "my",
+   "german": "Das ist **mein** Sohn.",
+   "english": "This is **my** son."
+  },
+  {
+   "id": 425,
+   "vocab": "meist-",
+   "type": "other",
+   "meaning": "most",
+   "german": "Die **meisten** Leute fahren mit dem Auto.",
+   "english": "**Most** people go by car."
+  },
+  {
+   "id": 426,
+   "vocab": "der Mensch, -en",
+   "type": "noun",
+   "meaning": "person, human",
+   "german": "Hier wohnen viele **Menschen**.",
+   "english": "Lots of **people** live here."
+  },
+  {
+   "id": 427,
+   "vocab": "mieten",
+   "type": "verb",
+   "meaning": "to rent",
+   "german": "Wir **mieten** eine Wohnung in der Stadt.",
+   "english": "We're **renting** a flat in town."
+  },
+  {
+   "id": 428,
+   "vocab": "die Miete",
+   "type": "noun",
+   "meaning": "rent",
+   "german": "Die **Miete** ist 700 Euro im Monat.",
+   "english": "The **rent** is 700 euros a month."
+  },
+  {
+   "id": 429,
+   "vocab": "die Milch",
+   "type": "noun",
+   "meaning": "milk",
+   "german": "Das Kind trinkt **Milch**.",
+   "english": "The child is drinking **milk**."
+  },
+  {
+   "id": 430,
+   "vocab": "mit",
+   "type": "other",
+   "meaning": "with",
+   "german": "Ich fahre **mit** meiner Familie in den Urlaub.",
+   "english": "I'm going on holiday **with** my family."
+  },
+  {
+   "id": 431,
+   "vocab": "mitbringen",
+   "type": "verb",
+   "meaning": "to bring (along)",
+   "german": "Kannst du Brot **mitbringen**?",
+   "english": "Can you **bring** some bread?"
+  },
+  {
+   "id": 432,
+   "vocab": "mitkommen",
+   "type": "verb",
+   "meaning": "to come along",
+   "german": "Kommst du **mit** ins Kino?",
+   "english": "Are you **coming** to the cinema **with** us?"
+  },
+  {
+   "id": 433,
+   "vocab": "mitmachen",
+   "type": "verb",
+   "meaning": "to join in",
+   "german": "Alle können **mitmachen**!",
+   "english": "Everyone can **join in**!"
+  },
+  {
+   "id": 434,
+   "vocab": "mitnehmen",
+   "type": "verb",
+   "meaning": "to take (along)",
+   "german": "**Nimm** eine Jacke **mit**!",
+   "english": "**Take** a jacket **with** you!"
+  },
+  {
+   "id": 435,
+   "vocab": "die Mitte",
+   "type": "noun",
+   "meaning": "middle",
+   "german": "In der **Mitte** vom Platz steht ein Baum.",
+   "english": "There's a tree in the **middle** of the square."
+  },
+  {
+   "id": 436,
+   "vocab": "die Möbel (Pl.)",
+   "type": "noun",
+   "meaning": "furniture",
+   "german": "Die **Möbel** sind neu.",
+   "english": "The **furniture** is new."
+  },
+  {
+   "id": 437,
+   "vocab": "möchten",
+   "type": "verb",
+   "meaning": "would like",
+   "german": "Ich **möchte** ein Eis.",
+   "english": "I **'d like** an ice cream."
+  },
+  {
+   "id": 438,
+   "vocab": "mögen",
+   "type": "verb",
+   "meaning": "to like",
+   "german": "**Magst** du Katzen?",
+   "english": "Do you **like** cats?"
+  },
+  {
+   "id": 439,
+   "vocab": "möglich",
+   "type": "other",
+   "meaning": "possible",
+   "german": "Ist das **möglich**?",
+   "english": "Is that **possible**?"
+  },
+  {
+   "id": 440,
+   "vocab": "der Moment",
+   "type": "noun",
+   "meaning": "moment",
+   "german": "Im **Moment** habe ich keine Zeit.",
+   "english": "At the **moment** I don't have time."
+  },
+  {
+   "id": 441,
+   "vocab": "morgen",
+   "type": "other",
+   "meaning": "tomorrow",
+   "german": "Bis **morgen**!",
+   "english": "See you **tomorrow**!"
+  },
+  {
+   "id": 442,
+   "vocab": "müde",
+   "type": "other",
+   "meaning": "tired",
+   "german": "Ich bin sehr **müde**.",
+   "english": "I'm very **tired**."
+  },
+  {
+   "id": 443,
+   "vocab": "der Mund",
+   "type": "noun",
+   "meaning": "mouth",
+   "german": "Mach den **Mund** auf, bitte.",
+   "english": "Open your **mouth**, please."
+  },
+  {
+   "id": 444,
+   "vocab": "müssen",
+   "type": "verb",
+   "meaning": "must, to have to",
+   "german": "Ich **muss** jetzt gehen.",
+   "english": "I **have to** go now."
+  },
+  {
+   "id": 445,
+   "vocab": "die Mutter, ¨-",
+   "type": "noun",
+   "meaning": "mother",
+   "german": "Meine **Mutter** ist Ärztin.",
+   "english": "My **mother** is a doctor."
+  },
+  {
+   "id": 446,
+   "vocab": "nach",
+   "type": "other",
+   "meaning": "after; to",
+   "german": "Wir fahren **nach** Berlin.",
+   "english": "We're going **to** Berlin."
+  },
+  {
+   "id": 447,
+   "vocab": "nächst-",
+   "type": "other",
+   "meaning": "next",
+   "german": "**Nächste** Woche habe ich Urlaub.",
+   "english": "**Next** week I'm on holiday."
+  },
+  {
+   "id": 448,
+   "vocab": "der Name, -n",
+   "type": "noun",
+   "meaning": "name",
+   "german": "Mein **Name** ist Klein.",
+   "english": "My **name** is Klein."
+  },
+  {
+   "id": 449,
+   "vocab": "nehmen",
+   "type": "verb",
+   "meaning": "to take",
+   "german": "Ich **nehme** den Bus.",
+   "english": "I'll **take** the bus."
+  },
+  {
+   "id": 450,
+   "vocab": "nein",
+   "type": "other",
+   "meaning": "no",
+   "german": "**Nein**, ich habe keine Kinder.",
+   "english": "**No**, I don't have any children."
+  },
+  {
+   "id": 451,
+   "vocab": "neu",
+   "type": "other",
+   "meaning": "new",
+   "german": "Die Schuhe sind **neu**.",
+   "english": "The shoes are **new**."
+  },
+  {
+   "id": 452,
+   "vocab": "nicht",
+   "type": "other",
+   "meaning": "not",
+   "german": "Das Zimmer ist **nicht** groß.",
+   "english": "The room is **not** big."
+  },
+  {
+   "id": 453,
+   "vocab": "nichts",
+   "type": "other",
+   "meaning": "nothing",
+   "german": "Ich verstehe **nichts**.",
+   "english": "I understand **nothing**."
+  },
+  {
+   "id": 454,
+   "vocab": "nie",
+   "type": "other",
+   "meaning": "never",
+   "german": "Er trinkt **nie** Alkohol.",
+   "english": "He **never** drinks alcohol."
+  },
+  {
+   "id": 455,
+   "vocab": "noch",
+   "type": "other",
+   "meaning": "still; yet; more",
+   "german": "Möchten Sie **noch** etwas?",
+   "english": "Would you like anything **else**?"
+  },
+  {
+   "id": 456,
+   "vocab": "normal",
+   "type": "other",
+   "meaning": "normal",
+   "german": "Das ist ganz **normal**.",
+   "english": "That's completely **normal**."
+  },
+  {
+   "id": 457,
+   "vocab": "die Nummer, -n",
+   "type": "noun",
+   "meaning": "number",
+   "german": "Wie ist Ihre Telefon**nummer**?",
+   "english": "What's your phone **number**?"
+  },
+  {
+   "id": 458,
+   "vocab": "nur",
+   "type": "other",
+   "meaning": "only",
+   "german": "Ich habe **nur** fünf Euro.",
+   "english": "I **only** have five euros."
+  },
+  {
+   "id": 459,
+   "vocab": "oben",
+   "type": "other",
+   "meaning": "upstairs; above",
+   "german": "Das Schlafzimmer ist **oben**.",
+   "english": "The bedroom is **upstairs**."
+  },
+  {
+   "id": 460,
+   "vocab": "das Obst",
+   "type": "noun",
+   "meaning": "fruit",
+   "german": "Auf dem Markt kaufe ich **Obst**.",
+   "english": "I buy **fruit** at the market."
+  },
+  {
+   "id": 461,
+   "vocab": "oder",
+   "type": "other",
+   "meaning": "or",
+   "german": "Kommst du heute **oder** morgen?",
+   "english": "Are you coming today **or** tomorrow?"
+  },
+  {
+   "id": 462,
+   "vocab": "öffnen",
+   "type": "verb",
+   "meaning": "to open",
+   "german": "Wann **öffnet** das Museum?",
+   "english": "When does the museum **open**?"
+  },
+  {
+   "id": 463,
+   "vocab": "geöffnet",
+   "type": "other",
+   "meaning": "open",
+   "german": "Die Bank ist bis 16 Uhr **geöffnet**.",
+   "english": "The bank is **open** until 4 pm."
+  },
+  {
+   "id": 464,
+   "vocab": "oft",
+   "type": "other",
+   "meaning": "often",
+   "german": "Wir gehen **oft** spazieren.",
+   "english": "We **often** go for walks."
+  },
+  {
+   "id": 465,
+   "vocab": "ohne",
+   "type": "other",
+   "meaning": "without",
+   "german": "Ich gehe nie **ohne** Handy aus dem Haus.",
+   "english": "I never leave the house **without** my mobile."
+  },
+  {
+   "id": 466,
+   "vocab": "das Öl",
+   "type": "noun",
+   "meaning": "oil",
+   "german": "Für den Salat brauche ich **Öl**.",
+   "english": "I need **oil** for the salad."
+  },
+  {
+   "id": 467,
+   "vocab": "die Oma, -s",
+   "type": "noun",
+   "meaning": "grandma",
+   "german": "Meine **Oma** kocht sehr gut.",
+   "english": "My **grandma** cooks very well."
+  },
+  {
+   "id": 468,
+   "vocab": "der Opa, -s",
+   "type": "noun",
+   "meaning": "grandpa",
+   "german": "Mein **Opa** spielt gern Karten.",
+   "english": "My **grandpa** likes playing cards."
+  },
+  {
+   "id": 469,
+   "vocab": "die Ordnung",
+   "type": "noun",
+   "meaning": "order",
+   "german": "Das Zimmer ist in **Ordnung**.",
+   "english": "The room is **fine**."
+  },
+  {
+   "id": 470,
+   "vocab": "der Ort, -e",
+   "type": "noun",
+   "meaning": "place",
+   "german": "Der **Ort** ist sehr schön.",
+   "english": "The **place** is very beautiful."
+  },
+  {
+   "id": 471,
+   "vocab": "das Papier",
+   "type": "noun",
+   "meaning": "paper",
+   "german": "Ich brauche ein Blatt **Papier**.",
+   "english": "I need a sheet of **paper**."
+  },
+  {
+   "id": 472,
+   "vocab": "die Papiere (Pl.)",
+   "type": "noun",
+   "meaning": "documents, papers",
+   "german": "Haben Sie Ihre **Papiere** dabei?",
+   "english": "Do you have your **papers** with you?"
+  },
+  {
+   "id": 473,
+   "vocab": "der Partner, - / die Partnerin, -nen",
+   "type": "noun",
+   "meaning": "partner",
+   "german": "Meine **Partnerin** kommt aus Polen.",
+   "english": "My **partner** comes from Poland."
+  },
+  {
+   "id": 474,
+   "vocab": "die Party",
+   "type": "noun",
+   "meaning": "party",
+   "german": "Die **Party** war super.",
+   "english": "The **party** was great."
+  },
+  {
+   "id": 475,
+   "vocab": "der Pass, ¨-e",
+   "type": "noun",
+   "meaning": "passport",
+   "german": "Zeigen Sie bitte Ihren **Pass**.",
+   "english": "Please show your **passport**."
+  },
+  {
+   "id": 476,
+   "vocab": "die Pause, -n",
+   "type": "noun",
+   "meaning": "break",
+   "german": "Um zehn Uhr haben wir **Pause**.",
+   "english": "We have a **break** at ten o'clock."
+  },
+  {
+   "id": 477,
+   "vocab": "der Plan, ¨-e",
+   "type": "noun",
+   "meaning": "plan; map",
+   "german": "Hast du einen **Plan** von der Stadt?",
+   "english": "Do you have a **map** of the city?"
+  },
+  {
+   "id": 478,
+   "vocab": "der Platz, ¨-e",
+   "type": "noun",
+   "meaning": "seat; square; room",
+   "german": "Bitte nehmen Sie **Platz**.",
+   "english": "Please take a **seat**."
+  },
+  {
+   "id": 479,
+   "vocab": "die Polizei",
+   "type": "noun",
+   "meaning": "police",
+   "german": "Die **Polizei** kommt sofort.",
+   "english": "The **police** are coming right away."
+  },
+  {
+   "id": 480,
+   "vocab": "die Pommes frites (Pl.)",
+   "type": "noun",
+   "meaning": "chips, French fries",
+   "german": "Die Kinder essen gern **Pommes frites**.",
+   "english": "The children like eating **chips**."
+  },
+  {
+   "id": 481,
+   "vocab": "die Post",
+   "type": "noun",
+   "meaning": "post office; mail",
+   "german": "Ist heute **Post** für mich da?",
+   "english": "Is there any **mail** for me today?"
+  },
+  {
+   "id": 482,
+   "vocab": "die Postleitzahl",
+   "type": "noun",
+   "meaning": "postcode",
+   "german": "Wie ist deine **Postleitzahl**?",
+   "english": "What's your **postcode**?"
+  },
+  {
+   "id": 483,
+   "vocab": "das Praktikum",
+   "type": "noun",
+   "meaning": "internship",
+   "german": "Mein Sohn macht ein **Praktikum** in einem Hotel.",
+   "english": "My son is doing an **internship** in a hotel."
+  },
+  {
+   "id": 484,
+   "vocab": "die Praxis",
+   "type": "noun",
+   "meaning": "(doctor's) practice",
+   "german": "Die **Praxis** von Dr. Braun ist im ersten Stock.",
+   "english": "Dr Braun's **practice** is on the first floor."
+  },
+  {
+   "id": 485,
+   "vocab": "der Preis, -e",
+   "type": "noun",
+   "meaning": "price",
+   "german": "Wie ist der **Preis** für das Zimmer?",
+   "english": "What's the **price** of the room?"
+  },
+  {
+   "id": 486,
+   "vocab": "das Problem, -e",
+   "type": "noun",
+   "meaning": "problem",
+   "german": "Ich habe ein **Problem** mit dem Computer.",
+   "english": "I have a **problem** with the computer."
+  },
+  {
+   "id": 487,
+   "vocab": "der Prospekt, -e",
+   "type": "noun",
+   "meaning": "brochure",
+   "german": "Hier ist ein **Prospekt** vom Hotel.",
+   "english": "Here's a **brochure** for the hotel."
+  },
+  {
+   "id": 488,
+   "vocab": "die Prüfung",
+   "type": "noun",
+   "meaning": "exam",
+   "german": "Die **Prüfung** ist am Freitag.",
+   "english": "The **exam** is on Friday."
+  },
+  {
+   "id": 489,
+   "vocab": "pünktlich",
+   "type": "other",
+   "meaning": "punctual, on time",
+   "german": "Bitte seid **pünktlich**!",
+   "english": "Please be **on time**!"
+  },
+  {
+   "id": 490,
+   "vocab": "Rad fahren",
+   "type": "verb",
+   "meaning": "to cycle",
+   "german": "Ich **fahre** gern **Rad**.",
+   "english": "I like **cycling**."
+  },
+  {
+   "id": 491,
+   "vocab": "rauchen",
+   "type": "verb",
+   "meaning": "to smoke",
+   "german": "Mein Vater **raucht** nicht mehr.",
+   "english": "My father doesn't **smoke** anymore."
+  },
+  {
+   "id": 492,
+   "vocab": "der Raum, ¨-e",
+   "type": "noun",
+   "meaning": "room",
+   "german": "Der **Raum** ist hell und groß.",
+   "english": "The **room** is bright and big."
+  },
+  {
+   "id": 493,
+   "vocab": "die Rechnung, -en",
+   "type": "noun",
+   "meaning": "bill",
+   "german": "Kann ich die **Rechnung** haben?",
+   "english": "Can I have the **bill**?"
+  },
+  {
+   "id": 494,
+   "vocab": "rechts",
+   "type": "other",
+   "meaning": "(on the) right",
+   "german": "Das Hotel ist **rechts**.",
+   "english": "The hotel is on the **right**."
+  },
+  {
+   "id": 495,
+   "vocab": "regnen",
+   "type": "verb",
+   "meaning": "to rain",
+   "german": "Es **regnet** heute.",
+   "english": "It's **raining** today."
+  },
+  {
+   "id": 496,
+   "vocab": "der Regen",
+   "type": "noun",
+   "meaning": "rain",
+   "german": "Ich gehe gern im **Regen** spazieren.",
+   "english": "I like walking in the **rain**."
+  },
+  {
+   "id": 497,
+   "vocab": "der Reis",
+   "type": "noun",
+   "meaning": "rice",
+   "german": "Wir essen **Reis** mit Gemüse.",
+   "english": "We're eating **rice** with vegetables."
+  },
+  {
+   "id": 498,
+   "vocab": "reisen",
+   "type": "verb",
+   "meaning": "to travel",
+   "german": "Wir **reisen** gern.",
+   "english": "We like **travelling**."
+  },
+  {
+   "id": 499,
+   "vocab": "die Reise",
+   "type": "noun",
+   "meaning": "journey, trip",
+   "german": "Die **Reise** war lang.",
+   "english": "The **journey** was long."
+  },
+  {
+   "id": 500,
+   "vocab": "das Reisebüro, -s",
+   "type": "noun",
+   "meaning": "travel agency",
+   "german": "Ich frage im **Reisebüro** nach dem Preis.",
+   "english": "I'll ask about the price at the **travel agency**."
+  },
+  {
+   "id": 501,
+   "vocab": "der Reiseführer",
+   "type": "noun",
+   "meaning": "guidebook; tour guide",
+   "german": "Der **Reiseführer** erklärt die Stadt.",
+   "english": "The **tour guide** explains the city."
+  },
+  {
+   "id": 502,
+   "vocab": "reparieren",
+   "type": "verb",
+   "meaning": "to repair",
+   "german": "Wer kann den Computer **reparieren**?",
+   "english": "Who can **repair** the computer?"
+  },
+  {
+   "id": 503,
+   "vocab": "die Reparatur",
+   "type": "noun",
+   "meaning": "repair",
+   "german": "Die **Reparatur** dauert zwei Tage.",
+   "english": "The **repair** takes two days."
+  },
+  {
+   "id": 504,
+   "vocab": "das Restaurant, -s",
+   "type": "noun",
+   "meaning": "restaurant",
+   "german": "Wir essen heute im **Restaurant**.",
+   "english": "We're eating at a **restaurant** today."
+  },
+  {
+   "id": 505,
+   "vocab": "die Rezeption",
+   "type": "noun",
+   "meaning": "reception",
+   "german": "Fragen Sie an der **Rezeption**.",
+   "english": "Ask at **reception**."
+  },
+  {
+   "id": 506,
+   "vocab": "richtig",
+   "type": "other",
+   "meaning": "right, correct",
+   "german": "Die Antwort ist **richtig**.",
+   "english": "The answer is **right**."
+  },
+  {
+   "id": 507,
+   "vocab": "riechen",
+   "type": "verb",
+   "meaning": "to smell",
+   "german": "Der Kuchen **riecht** gut!",
+   "english": "The cake **smells** good!"
+  },
+  {
+   "id": 508,
+   "vocab": "ruhig",
+   "type": "other",
+   "meaning": "quiet",
+   "german": "Das Hotel ist sehr **ruhig**.",
+   "english": "The hotel is very **quiet**."
+  },
+  {
+   "id": 509,
+   "vocab": "der Saft",
+   "type": "noun",
+   "meaning": "juice",
+   "german": "Ein Glas **Saft**, bitte.",
+   "english": "A glass of **juice**, please."
+  },
+  {
+   "id": 510,
+   "vocab": "sagen",
+   "type": "verb",
+   "meaning": "to say",
+   "german": "Wie **sagt** man das auf Deutsch?",
+   "english": "How do you **say** that in German?"
+  },
+  {
+   "id": 511,
+   "vocab": "der Salat",
+   "type": "noun",
+   "meaning": "salad",
+   "german": "Ich mache einen **Salat** mit Tomaten.",
+   "english": "I'm making a **salad** with tomatoes."
+  },
+  {
+   "id": 512,
+   "vocab": "das Salz",
+   "type": "noun",
+   "meaning": "salt",
+   "german": "Gib mir bitte das **Salz**.",
+   "english": "Please pass me the **salt**."
+  },
+  {
+   "id": 513,
+   "vocab": "der Satz, ¨-e",
+   "type": "noun",
+   "meaning": "sentence",
+   "german": "Lesen Sie den **Satz** laut.",
+   "english": "Read the **sentence** aloud."
+  },
+  {
+   "id": 514,
+   "vocab": "die S-Bahn",
+   "type": "noun",
+   "meaning": "suburban train",
+   "german": "Ich fahre mit der **S-Bahn** zum Flughafen.",
+   "english": "I take the **suburban train** to the airport."
+  },
+  {
+   "id": 515,
+   "vocab": "der Schalter",
+   "type": "noun",
+   "meaning": "counter",
+   "german": "Fahrkarten gibt es am **Schalter**.",
+   "english": "You can get tickets at the **counter**."
+  },
+  {
+   "id": 516,
+   "vocab": "scheinen",
+   "type": "verb",
+   "meaning": "to shine",
+   "german": "Die Sonne **scheint**.",
+   "english": "The sun is **shining**."
+  },
+  {
+   "id": 517,
+   "vocab": "schicken",
+   "type": "verb",
+   "meaning": "to send",
+   "german": "Ich **schicke** dir eine SMS.",
+   "english": "I'll **send** you a text."
+  },
+  {
+   "id": 518,
+   "vocab": "das Schild, -er",
+   "type": "noun",
+   "meaning": "sign",
+   "german": "Was steht auf dem **Schild**?",
+   "english": "What does the **sign** say?"
+  },
+  {
+   "id": 519,
+   "vocab": "der Schinken, -",
+   "type": "noun",
+   "meaning": "ham",
+   "german": "Ich esse ein Brötchen mit **Schinken**.",
+   "english": "I'm eating a roll with **ham**."
+  },
+  {
+   "id": 520,
+   "vocab": "schlafen",
+   "type": "verb",
+   "meaning": "to sleep",
+   "german": "Das Baby **schläft** schon.",
+   "english": "The baby is already **asleep**."
+  },
+  {
+   "id": 521,
+   "vocab": "schlecht",
+   "type": "other",
+   "meaning": "bad",
+   "german": "Mir geht es heute **schlecht**.",
+   "english": "I feel **bad** today."
+  },
+  {
+   "id": 522,
+   "vocab": "schließen",
+   "type": "verb",
+   "meaning": "to close",
+   "german": "Bitte **schließen** Sie die Tür.",
+   "english": "Please **close** the door."
+  },
+  {
+   "id": 523,
+   "vocab": "geschlossen",
+   "type": "other",
+   "meaning": "closed",
+   "german": "Das Restaurant ist heute **geschlossen**.",
+   "english": "The restaurant is **closed** today."
+  },
+  {
+   "id": 524,
+   "vocab": "der Schluss",
+   "type": "noun",
+   "meaning": "end",
+   "german": "Zum **Schluss** trinken wir einen Kaffee.",
+   "english": "At the **end** we have a coffee."
+  },
+  {
+   "id": 525,
+   "vocab": "der Schlüssel, -",
+   "type": "noun",
+   "meaning": "key",
+   "german": "Hast du den **Schlüssel**?",
+   "english": "Have you got the **key**?"
+  },
+  {
+   "id": 526,
+   "vocab": "schmecken",
+   "type": "verb",
+   "meaning": "to taste",
+   "german": "Schmeckt dir die Suppe? – Ja, sie **schmeckt** super!",
+   "english": "Do you like the soup? – Yes, it **tastes** great!"
+  },
+  {
+   "id": 527,
+   "vocab": "schnell",
+   "type": "other",
+   "meaning": "fast, quick(ly)",
+   "german": "Der Zug fährt sehr **schnell**.",
+   "english": "The train goes very **fast**."
+  },
+  {
+   "id": 528,
+   "vocab": "schon",
+   "type": "other",
+   "meaning": "already",
+   "german": "Ich bin **schon** da.",
+   "english": "I'm **already** here."
+  },
+  {
+   "id": 529,
+   "vocab": "schön",
+   "type": "other",
+   "meaning": "beautiful, nice",
+   "german": "Die Stadt ist sehr **schön**.",
+   "english": "The city is very **beautiful**."
+  },
+  {
+   "id": 530,
+   "vocab": "der Schrank, ¨-e",
+   "type": "noun",
+   "meaning": "cupboard, wardrobe",
+   "german": "Die Kleidung ist im **Schrank**.",
+   "english": "The clothes are in the **wardrobe**."
+  },
+  {
+   "id": 531,
+   "vocab": "schreiben",
+   "type": "verb",
+   "meaning": "to write",
+   "german": "**Schreiben** Sie bitte Ihren Namen.",
+   "english": "Please **write** your name."
+  },
+  {
+   "id": 532,
+   "vocab": "der Schuh, -e",
+   "type": "noun",
+   "meaning": "shoe",
+   "german": "Ich brauche neue **Schuhe**.",
+   "english": "I need new **shoes**."
+  },
+  {
+   "id": 533,
+   "vocab": "die Schule",
+   "type": "noun",
+   "meaning": "school",
+   "german": "Meine Tochter geht gern in die **Schule**.",
+   "english": "My daughter likes going to **school**."
+  },
+  {
+   "id": 534,
+   "vocab": "der Schüler, -",
+   "type": "noun",
+   "meaning": "pupil",
+   "german": "Der **Schüler** macht seine Hausaufgaben.",
+   "english": "The **pupil** is doing his homework."
+  },
+  {
+   "id": 535,
+   "vocab": "schwer",
+   "type": "other",
+   "meaning": "heavy; difficult",
+   "german": "Der Koffer ist **schwer**.",
+   "english": "The suitcase is **heavy**."
+  },
+  {
+   "id": 536,
+   "vocab": "die Schwester, -n",
+   "type": "noun",
+   "meaning": "sister",
+   "german": "Meine **Schwester** wohnt in Köln.",
+   "english": "My **sister** lives in Cologne."
+  },
+  {
+   "id": 537,
+   "vocab": "schwimmen",
+   "type": "verb",
+   "meaning": "to swim",
+   "german": "Ich **schwimme** gern.",
+   "english": "I like **swimming**."
+  },
+  {
+   "id": 538,
+   "vocab": "das Schwimmbad",
+   "type": "noun",
+   "meaning": "swimming pool",
+   "german": "Das **Schwimmbad** ist am Montag zu.",
+   "english": "The **swimming pool** is closed on Monday."
+  },
+  {
+   "id": 539,
+   "vocab": "der See",
+   "type": "noun",
+   "meaning": "lake",
+   "german": "Wir wohnen an einem **See**.",
+   "english": "We live by a **lake**."
+  },
+  {
+   "id": 540,
+   "vocab": "sehen",
+   "type": "verb",
+   "meaning": "to see",
+   "german": "**Siehst** du das Haus dort?",
+   "english": "Can you **see** the house over there?"
+  },
+  {
+   "id": 541,
+   "vocab": "die Sehenswürdigkeit, -en",
+   "type": "noun",
+   "meaning": "sight",
+   "german": "Welche **Sehenswürdigkeiten** gibt es hier?",
+   "english": "What **sights** are there here?"
+  },
+  {
+   "id": 542,
+   "vocab": "sehr",
+   "type": "other",
+   "meaning": "very",
+   "german": "Das Essen ist **sehr** gut.",
+   "english": "The food is **very** good."
+  },
+  {
+   "id": 543,
+   "vocab": "sein",
+   "type": "verb",
+   "meaning": "to be",
+   "german": "Ich **bin** Lehrerin.",
+   "english": "I **am** a teacher."
+  },
+  {
+   "id": 544,
+   "vocab": "weg sein",
+   "type": "verb",
+   "meaning": "to be gone",
+   "german": "Mein Fahrrad **ist weg**!",
+   "english": "My bike **is gone**!"
+  },
+  {
+   "id": 545,
+   "vocab": "zu sein",
+   "type": "verb",
+   "meaning": "to be closed",
+   "german": "Am Sonntag **ist** die Post **zu**.",
+   "english": "The post office **is closed** on Sunday."
+  },
+  {
+   "id": 546,
+   "vocab": "seit",
+   "type": "other",
+   "meaning": "since; for",
+   "german": "Ich lerne **seit** drei Monaten Deutsch.",
+   "english": "I've been learning German **for** three months."
+  },
+  {
+   "id": 547,
+   "vocab": "selbstständig",
+   "type": "other",
+   "meaning": "self-employed",
+   "german": "Mein Vater ist **selbstständig**.",
+   "english": "My father is **self-employed**."
+  },
+  {
+   "id": 548,
+   "vocab": "sich",
+   "type": "other",
+   "meaning": "oneself, himself, herself",
+   "german": "Er kauft **sich** ein neues Handy.",
+   "english": "He's buying **himself** a new mobile."
+  },
+  {
+   "id": 549,
+   "vocab": "sie",
+   "type": "other",
+   "meaning": "she; they",
+   "german": "Das ist Maria. **Sie** ist meine Kollegin.",
+   "english": "That's Maria. **She**'s my colleague."
+  },
+  {
+   "id": 550,
+   "vocab": "Sie",
+   "type": "other",
+   "meaning": "you (formal)",
+   "german": "Woher kommen **Sie**?",
+   "english": "Where do **you** come from?"
+  },
+  {
+   "id": 551,
+   "vocab": "sitzen",
+   "type": "verb",
+   "meaning": "to sit",
+   "german": "Wir **sitzen** im Garten.",
+   "english": "We're **sitting** in the garden."
+  },
+  {
+   "id": 552,
+   "vocab": "so",
+   "type": "other",
+   "meaning": "so; like this",
+   "german": "Das Wetter ist **so** schön!",
+   "english": "The weather is **so** nice!"
+  },
+  {
+   "id": 553,
+   "vocab": "das Sofa",
+   "type": "noun",
+   "meaning": "sofa",
+   "german": "Ich sitze auf dem **Sofa** und lese.",
+   "english": "I'm sitting on the **sofa** reading."
+  },
+  {
+   "id": 554,
+   "vocab": "sofort",
+   "type": "other",
+   "meaning": "immediately",
+   "german": "Ich komme **sofort**!",
+   "english": "I'm coming **immediately**!"
+  },
+  {
+   "id": 555,
+   "vocab": "der Sohn, ¨-e",
+   "type": "noun",
+   "meaning": "son",
+   "german": "Unser **Sohn** ist fünf Jahre alt.",
+   "english": "Our **son** is five years old."
+  },
+  {
+   "id": 556,
+   "vocab": "sollen",
+   "type": "verb",
+   "meaning": "should, to be supposed to",
+   "german": "Was **soll** ich mitbringen?",
+   "english": "What **should** I bring?"
+  },
+  {
+   "id": 557,
+   "vocab": "die Sonne",
+   "type": "noun",
+   "meaning": "sun",
+   "german": "Heute scheint die **Sonne**.",
+   "english": "The **sun** is shining today."
+  },
+  {
+   "id": 558,
+   "vocab": "spät",
+   "type": "other",
+   "meaning": "late",
+   "german": "Es ist schon **spät**.",
+   "english": "It's already **late**."
+  },
+  {
+   "id": 559,
+   "vocab": "später",
+   "type": "other",
+   "meaning": "later",
+   "german": "Bis **später**!",
+   "english": "See you **later**!"
+  },
+  {
+   "id": 560,
+   "vocab": "die Speisekarte",
+   "type": "noun",
+   "meaning": "menu",
+   "german": "Die **Speisekarte**, bitte!",
+   "english": "The **menu**, please!"
+  },
+  {
+   "id": 561,
+   "vocab": "spielen",
+   "type": "verb",
+   "meaning": "to play",
+   "german": "Die Kinder **spielen** im Park.",
+   "english": "The children are **playing** in the park."
+  },
+  {
+   "id": 562,
+   "vocab": "der Sport",
+   "type": "noun",
+   "meaning": "sport",
+   "german": "Ich mache gern **Sport**.",
+   "english": "I like doing **sport**."
+  },
+  {
+   "id": 563,
+   "vocab": "die Sprache, -n",
+   "type": "noun",
+   "meaning": "language",
+   "german": "Deutsch ist eine schöne **Sprache**.",
+   "english": "German is a beautiful **language**."
+  },
+  {
+   "id": 564,
+   "vocab": "sprechen",
+   "type": "verb",
+   "meaning": "to speak",
+   "german": "**Sprechen** Sie Englisch?",
+   "english": "Do you **speak** English?"
+  },
+  {
+   "id": 565,
+   "vocab": "die Stadt, ¨-e",
+   "type": "noun",
+   "meaning": "town, city",
+   "german": "Ich wohne in der **Stadt**.",
+   "english": "I live in **town**."
+  },
+  {
+   "id": 566,
+   "vocab": "stehen",
+   "type": "verb",
+   "meaning": "to stand; to be (written)",
+   "german": "Was **steht** in der E-Mail?",
+   "english": "What does it **say** in the email?"
+  },
+  {
+   "id": 567,
+   "vocab": "die Stelle, -n",
+   "type": "noun",
+   "meaning": "job, position",
+   "german": "Ich suche eine **Stelle** als Koch.",
+   "english": "I'm looking for a **job** as a cook."
+  },
+  {
+   "id": 568,
+   "vocab": "stellen",
+   "type": "verb",
+   "meaning": "to put (upright)",
+   "german": "Ich **stelle** die Flasche auf den Tisch.",
+   "english": "I **put** the bottle on the table."
+  },
+  {
+   "id": 569,
+   "vocab": "der Stock",
+   "type": "noun",
+   "meaning": "floor, storey",
+   "german": "Das Büro ist im zweiten **Stock**.",
+   "english": "The office is on the second **floor**."
+  },
+  {
+   "id": 570,
+   "vocab": "die Straße, -n",
+   "type": "noun",
+   "meaning": "street",
+   "german": "Die **Straße** ist sehr lang.",
+   "english": "The **street** is very long."
+  },
+  {
+   "id": 571,
+   "vocab": "die Straßenbahn",
+   "type": "noun",
+   "meaning": "tram",
+   "german": "Die **Straßenbahn** fährt alle zehn Minuten.",
+   "english": "The **tram** runs every ten minutes."
+  },
+  {
+   "id": 572,
+   "vocab": "studieren",
+   "type": "verb",
+   "meaning": "to study (at university)",
+   "german": "Ich **studiere** in Berlin.",
+   "english": "I'm **studying** in Berlin."
+  },
+  {
+   "id": 573,
+   "vocab": "das Studium",
+   "type": "noun",
+   "meaning": "(university) studies",
+   "german": "Das **Studium** dauert vier Jahre.",
+   "english": "The **course of study** lasts four years."
+  },
+  {
+   "id": 574,
+   "vocab": "der Student, -en",
+   "type": "noun",
+   "meaning": "student",
+   "german": "Der **Student** wohnt in einem kleinen Zimmer.",
+   "english": "The **student** lives in a small room."
+  },
+  {
+   "id": 575,
+   "vocab": "die Stunde, -n",
+   "type": "noun",
+   "meaning": "hour; lesson",
+   "german": "Der Film dauert zwei **Stunden**.",
+   "english": "The film lasts two **hours**."
+  },
+  {
+   "id": 576,
+   "vocab": "suchen",
+   "type": "verb",
+   "meaning": "to look for",
+   "german": "Ich **suche** meine Brille.",
+   "english": "I'm **looking for** my glasses."
+  },
+  {
+   "id": 577,
+   "vocab": "tanzen",
+   "type": "verb",
+   "meaning": "to dance",
+   "german": "**Tanzt** du gern?",
+   "english": "Do you like **dancing**?"
+  },
+  {
+   "id": 578,
+   "vocab": "die Tasche, -n",
+   "type": "noun",
+   "meaning": "bag",
+   "german": "Die **Tasche** ist sehr schön.",
+   "english": "The **bag** is very nice."
+  },
+  {
+   "id": 579,
+   "vocab": "das Taxi, -s",
+   "type": "noun",
+   "meaning": "taxi",
+   "german": "Ich rufe ein **Taxi**.",
+   "english": "I'll call a **taxi**."
+  },
+  {
+   "id": 580,
+   "vocab": "der Tee",
+   "type": "noun",
+   "meaning": "tea",
+   "german": "Möchten Sie **Tee** oder Kaffee?",
+   "english": "Would you like **tea** or coffee?"
+  },
+  {
+   "id": 581,
+   "vocab": "der Teil, -e",
+   "type": "noun",
+   "meaning": "part",
+   "german": "Der erste **Teil** der Prüfung ist leicht.",
+   "english": "The first **part** of the exam is easy."
+  },
+  {
+   "id": 582,
+   "vocab": "telefonieren",
+   "type": "verb",
+   "meaning": "to phone",
+   "german": "Ich **telefoniere** gerade mit meiner Mutter.",
+   "english": "I'm **on the phone** to my mother."
+  },
+  {
+   "id": 583,
+   "vocab": "das Telefon",
+   "type": "noun",
+   "meaning": "telephone",
+   "german": "Wo ist das **Telefon**?",
+   "english": "Where's the **phone**?"
+  },
+  {
+   "id": 584,
+   "vocab": "der Termin, -e",
+   "type": "noun",
+   "meaning": "appointment",
+   "german": "Ich habe heute einen **Termin** beim Arzt.",
+   "english": "I have a doctor's **appointment** today."
+  },
+  {
+   "id": 585,
+   "vocab": "der Test",
+   "type": "noun",
+   "meaning": "test",
+   "german": "Morgen schreiben wir einen **Test**.",
+   "english": "We're doing a **test** tomorrow."
+  },
+  {
+   "id": 586,
+   "vocab": "teuer",
+   "type": "other",
+   "meaning": "expensive",
+   "german": "Die Wohnung ist sehr **teuer**.",
+   "english": "The flat is very **expensive**."
+  },
+  {
+   "id": 587,
+   "vocab": "der Text, -e",
+   "type": "noun",
+   "meaning": "text",
+   "german": "Lesen Sie bitte den **Text**.",
+   "english": "Please read the **text**."
+  },
+  {
+   "id": 588,
+   "vocab": "das Thema",
+   "type": "noun",
+   "meaning": "topic",
+   "german": "Das **Thema** heute ist „Familie“.",
+   "english": "Today's **topic** is \"Family\"."
+  },
+  {
+   "id": 589,
+   "vocab": "das Ticket, -s",
+   "type": "noun",
+   "meaning": "ticket",
+   "german": "Ich habe das **Ticket** im Internet gekauft.",
+   "english": "I bought the **ticket** on the internet."
+  },
+  {
+   "id": 590,
+   "vocab": "der Tisch, -e",
+   "type": "noun",
+   "meaning": "table",
+   "german": "Der **Tisch** ist aus Holz.",
+   "english": "The **table** is made of wood."
+  },
+  {
+   "id": 591,
+   "vocab": "die Tochter, ¨-",
+   "type": "noun",
+   "meaning": "daughter",
+   "german": "Meine **Tochter** ist drei Jahre alt.",
+   "english": "My **daughter** is three years old."
+  },
+  {
+   "id": 592,
+   "vocab": "die Toilette, -n",
+   "type": "noun",
+   "meaning": "toilet",
+   "german": "Die **Toiletten** sind unten.",
+   "english": "The **toilets** are downstairs."
+  },
+  {
+   "id": 593,
+   "vocab": "die Tomate, -n",
+   "type": "noun",
+   "meaning": "tomato",
+   "german": "Die **Tomaten** sind sehr rot.",
+   "english": "The **tomatoes** are very red."
+  },
+  {
+   "id": 594,
+   "vocab": "tot",
+   "type": "other",
+   "meaning": "dead",
+   "german": "Der Fisch ist **tot**.",
+   "english": "The fish is **dead**."
+  },
+  {
+   "id": 595,
+   "vocab": "(sich) treffen",
+   "type": "verb",
+   "meaning": "to meet",
+   "german": "Wir **treffen** uns am Bahnhof.",
+   "english": "We're **meeting** at the station."
+  },
+  {
+   "id": 596,
+   "vocab": "die Treppe, -n",
+   "type": "noun",
+   "meaning": "stairs",
+   "german": "Die **Treppe** ist rechts.",
+   "english": "The **stairs** are on the right."
+  },
+  {
+   "id": 597,
+   "vocab": "trinken",
+   "type": "verb",
+   "meaning": "to drink",
+   "german": "Was **trinkst** du?",
+   "english": "What are you **drinking**?"
+  },
+  {
+   "id": 598,
+   "vocab": "tschüss",
+   "type": "other",
+   "meaning": "bye",
+   "german": "**Tschüss**, bis bald!",
+   "english": "**Bye**, see you soon!"
+  },
+  {
+   "id": 599,
+   "vocab": "tun",
+   "type": "verb",
+   "meaning": "to do",
+   "german": "Was kann ich für dich **tun**?",
+   "english": "What can I **do** for you?"
+  },
+  {
+   "id": 600,
+   "vocab": "über",
+   "type": "other",
+   "meaning": "over; above; about",
+   "german": "Die Lampe hängt **über** dem Tisch.",
+   "english": "The lamp hangs **above** the table."
+  },
+  {
+   "id": 601,
+   "vocab": "übernachten",
+   "type": "verb",
+   "meaning": "to stay the night",
+   "german": "Wir **übernachten** im Hotel.",
+   "english": "We're **staying the night** in a hotel."
+  },
+  {
+   "id": 602,
+   "vocab": "überweisen",
+   "type": "verb",
+   "meaning": "to transfer (money)",
+   "german": "Ich **überweise** das Geld morgen.",
+   "english": "I'll **transfer** the money tomorrow."
+  },
+  {
+   "id": 603,
+   "vocab": "die Uhr",
+   "type": "noun",
+   "meaning": "clock; o'clock",
+   "german": "Es ist drei **Uhr**.",
+   "english": "It's three **o'clock**."
+  },
+  {
+   "id": 604,
+   "vocab": "um",
+   "type": "other",
+   "meaning": "at (time)",
+   "german": "Wir essen **um** sieben.",
+   "english": "We eat **at** seven."
+  },
+  {
+   "id": 605,
+   "vocab": "umziehen",
+   "type": "verb",
+   "meaning": "to move (house)",
+   "german": "Wir **ziehen** nächste Woche **um**.",
+   "english": "We're **moving** next week."
+  },
+  {
+   "id": 606,
+   "vocab": "und",
+   "type": "other",
+   "meaning": "and",
+   "german": "Ich spreche Deutsch **und** Englisch.",
+   "english": "I speak German **and** English."
+  },
+  {
+   "id": 607,
+   "vocab": "unser",
+   "type": "other",
+   "meaning": "our",
+   "german": "**Unser** Haus ist klein.",
+   "english": "**Our** house is small."
+  },
+  {
+   "id": 608,
+   "vocab": "unten",
+   "type": "other",
+   "meaning": "downstairs; below",
+   "german": "Der Keller ist **unten**.",
+   "english": "The cellar is **downstairs**."
+  },
+  {
+   "id": 609,
+   "vocab": "unter",
+   "type": "other",
+   "meaning": "under",
+   "german": "Der Ball ist **unter** dem Bett.",
+   "english": "The ball is **under** the bed."
+  },
+  {
+   "id": 610,
+   "vocab": "der Unterricht",
+   "type": "noun",
+   "meaning": "lessons",
+   "german": "Der **Unterricht** ist am Nachmittag.",
+   "english": "**Lessons** are in the afternoon."
+  },
+  {
+   "id": 611,
+   "vocab": "unterschreiben",
+   "type": "verb",
+   "meaning": "to sign",
+   "german": "Bitte **unterschreiben** Sie den Brief.",
+   "english": "Please **sign** the letter."
+  },
+  {
+   "id": 612,
+   "vocab": "die Unterschrift",
+   "type": "noun",
+   "meaning": "signature",
+   "german": "Ich brauche Ihre **Unterschrift**.",
+   "english": "I need your **signature**."
+  },
+  {
+   "id": 613,
+   "vocab": "der Urlaub",
+   "type": "noun",
+   "meaning": "holiday",
+   "german": "Im **Urlaub** fahren wir ans Meer.",
+   "english": "On **holiday** we go to the seaside."
+  },
+  {
+   "id": 614,
+   "vocab": "der Vater, ¨-",
+   "type": "noun",
+   "meaning": "father",
+   "german": "Mein **Vater** heißt Karl.",
+   "english": "My **father** is called Karl."
+  },
+  {
+   "id": 615,
+   "vocab": "verboten",
+   "type": "other",
+   "meaning": "forbidden",
+   "german": "Rauchen ist hier **verboten**.",
+   "english": "Smoking is **forbidden** here."
+  },
+  {
+   "id": 616,
+   "vocab": "verdienen",
+   "type": "verb",
+   "meaning": "to earn",
+   "german": "Er **verdient** gut.",
+   "english": "He **earns** well."
+  },
+  {
+   "id": 617,
+   "vocab": "der Verein",
+   "type": "noun",
+   "meaning": "club",
+   "german": "Ich spiele Tennis in einem **Verein**.",
+   "english": "I play tennis in a **club**."
+  },
+  {
+   "id": 618,
+   "vocab": "verheiratet",
+   "type": "other",
+   "meaning": "married",
+   "german": "Ich bin **verheiratet**.",
+   "english": "I'm **married**."
+  },
+  {
+   "id": 619,
+   "vocab": "verkaufen",
+   "type": "verb",
+   "meaning": "to sell",
+   "german": "Ich **verkaufe** mein Fahrrad.",
+   "english": "I'm **selling** my bike."
+  },
+  {
+   "id": 620,
+   "vocab": "der Verkäufer, -",
+   "type": "noun",
+   "meaning": "shop assistant, salesperson",
+   "german": "Der **Verkäufer** ist sehr freundlich.",
+   "english": "The **shop assistant** is very friendly."
+  },
+  {
+   "id": 621,
+   "vocab": "vermieten",
+   "type": "verb",
+   "meaning": "to rent out",
+   "german": "Wir **vermieten** ein Zimmer.",
+   "english": "We **rent out** a room."
+  },
+  {
+   "id": 622,
+   "vocab": "der Vermieter",
+   "type": "noun",
+   "meaning": "landlord",
+   "german": "Der **Vermieter** wohnt im ersten Stock.",
+   "english": "The **landlord** lives on the first floor."
+  },
+  {
+   "id": 623,
+   "vocab": "verstehen",
+   "type": "verb",
+   "meaning": "to understand",
+   "german": "**Verstehen** Sie mich?",
+   "english": "Do you **understand** me?"
+  },
+  {
+   "id": 624,
+   "vocab": "der/die Verwandte, -n",
+   "type": "noun",
+   "meaning": "relative",
+   "german": "Am Wochenende besuchen wir **Verwandte**.",
+   "english": "At the weekend we're visiting **relatives**."
+  },
+  {
+   "id": 625,
+   "vocab": "viel",
+   "type": "other",
+   "meaning": "much, a lot",
+   "german": "Ich arbeite **viel**.",
+   "english": "I work **a lot**."
+  },
+  {
+   "id": 626,
+   "vocab": "vielleicht",
+   "type": "other",
+   "meaning": "perhaps, maybe",
+   "german": "**Vielleicht** regnet es morgen.",
+   "english": "**Maybe** it'll rain tomorrow."
+  },
+  {
+   "id": 627,
+   "vocab": "von",
+   "type": "other",
+   "meaning": "from; of",
+   "german": "Der Brief ist **von** meiner Schwester.",
+   "english": "The letter is **from** my sister."
+  },
+  {
+   "id": 628,
+   "vocab": "vor",
+   "type": "other",
+   "meaning": "in front of; before; ago",
+   "german": "Das Auto steht **vor** dem Haus.",
+   "english": "The car is **in front of** the house."
+  },
+  {
+   "id": 629,
+   "vocab": "der Vorname, -n",
+   "type": "noun",
+   "meaning": "first name",
+   "german": "Wie ist dein **Vorname**?",
+   "english": "What's your **first name**?"
+  },
+  {
+   "id": 630,
+   "vocab": "die Vorsicht",
+   "type": "noun",
+   "meaning": "caution, care",
+   "german": "**Vorsicht**, die Treppe!",
+   "english": "**Careful**, the stairs!"
+  },
+  {
+   "id": 631,
+   "vocab": "(sich) vorstellen",
+   "type": "verb",
+   "meaning": "to introduce (oneself)",
+   "german": "Ich möchte mich kurz **vorstellen**.",
+   "english": "I'd like to briefly **introduce** myself."
+  },
+  {
+   "id": 632,
+   "vocab": "die Vorwahl",
+   "type": "noun",
+   "meaning": "dialling code",
+   "german": "Die **Vorwahl** von Berlin ist 030.",
+   "english": "The **dialling code** for Berlin is 030."
+  },
+  {
+   "id": 633,
+   "vocab": "wandern",
+   "type": "verb",
+   "meaning": "to hike",
+   "german": "Am Wochenende **wandern** wir in den Bergen.",
+   "english": "At the weekend we **go hiking** in the mountains."
+  },
+  {
+   "id": 634,
+   "vocab": "wann",
+   "type": "other",
+   "meaning": "when",
+   "german": "**Wann** beginnt der Kurs?",
+   "english": "**When** does the course start?"
+  },
+  {
+   "id": 635,
+   "vocab": "warten",
+   "type": "verb",
+   "meaning": "to wait",
+   "german": "Bitte **warten** Sie hier.",
+   "english": "Please **wait** here."
+  },
+  {
+   "id": 636,
+   "vocab": "warum",
+   "type": "other",
+   "meaning": "why",
+   "german": "**Warum** kommst du so spät?",
+   "english": "**Why** are you so late?"
+  },
+  {
+   "id": 637,
+   "vocab": "was",
+   "type": "other",
+   "meaning": "what",
+   "german": "**Was** ist das?",
+   "english": "**What** is that?"
+  },
+  {
+   "id": 638,
+   "vocab": "was für ein",
+   "type": "other",
+   "meaning": "what kind of",
+   "german": "**Was für ein** Auto hast du?",
+   "english": "**What kind of** car do you have?"
+  },
+  {
+   "id": 639,
+   "vocab": "(sich) waschen",
+   "type": "verb",
+   "meaning": "to wash (oneself)",
+   "german": "Ich **wasche** mir die Hände.",
+   "english": "I'm **washing** my hands."
+  },
+  {
+   "id": 640,
+   "vocab": "das Wasser",
+   "type": "noun",
+   "meaning": "water",
+   "german": "Das **Wasser** ist kalt.",
+   "english": "The **water** is cold."
+  },
+  {
+   "id": 641,
+   "vocab": "wehtun",
+   "type": "verb",
+   "meaning": "to hurt",
+   "german": "Mein Rücken **tut** **weh**.",
+   "english": "My back **hurts**."
+  },
+  {
+   "id": 642,
+   "vocab": "weiblich",
+   "type": "other",
+   "meaning": "female",
+   "german": "Bitte kreuzen Sie an: männlich oder **weiblich**.",
+   "english": "Please tick: male or **female**."
+  },
+  {
+   "id": 643,
+   "vocab": "der Wein",
+   "type": "noun",
+   "meaning": "wine",
+   "german": "Möchtest du ein Glas **Wein**?",
+   "english": "Would you like a glass of **wine**?"
+  },
+  {
+   "id": 644,
+   "vocab": "weit",
+   "type": "other",
+   "meaning": "far",
+   "german": "Wohnst du **weit** von hier?",
+   "english": "Do you live **far** from here?"
+  },
+  {
+   "id": 645,
+   "vocab": "weiter",
+   "type": "other",
+   "meaning": "further, on",
+   "german": "Wie geht es **weiter**?",
+   "english": "What happens **next**?"
+  },
+  {
+   "id": 646,
+   "vocab": "welch-",
+   "type": "other",
+   "meaning": "which",
+   "german": "**Welche** Farbe magst du?",
+   "english": "**Which** colour do you like?"
+  },
+  {
+   "id": 647,
+   "vocab": "die Welt",
+   "type": "noun",
+   "meaning": "world",
+   "german": "Er reist um die **Welt**.",
+   "english": "He's travelling around the **world**."
+  },
+  {
+   "id": 648,
+   "vocab": "wenig",
+   "type": "other",
+   "meaning": "little, not much",
+   "german": "Ich habe **wenig** Zeit.",
+   "english": "I have **little** time."
+  },
+  {
+   "id": 649,
+   "vocab": "wer",
+   "type": "other",
+   "meaning": "who",
+   "german": "**Wer** ist das?",
+   "english": "**Who** is that?"
+  },
+  {
+   "id": 650,
+   "vocab": "werden",
+   "type": "verb",
+   "meaning": "to become",
+   "german": "Ich möchte Lehrer **werden**.",
+   "english": "I'd like to **become** a teacher."
+  },
+  {
+   "id": 651,
+   "vocab": "das Wetter",
+   "type": "noun",
+   "meaning": "weather",
+   "german": "Das **Wetter** ist heute schön.",
+   "english": "The **weather** is nice today."
+  },
+  {
+   "id": 652,
+   "vocab": "wichtig",
+   "type": "other",
+   "meaning": "important",
+   "german": "Das ist sehr **wichtig**!",
+   "english": "That's very **important**!"
+  },
+  {
+   "id": 653,
+   "vocab": "wie",
+   "type": "other",
+   "meaning": "how; like",
+   "german": "**Wie** geht es Ihnen?",
+   "english": "**How** are you?"
+  },
+  {
+   "id": 654,
+   "vocab": "wiederholen",
+   "type": "verb",
+   "meaning": "to repeat",
+   "german": "Bitte **wiederholen** Sie den Satz.",
+   "english": "Please **repeat** the sentence."
+  },
+  {
+   "id": 655,
+   "vocab": "(auf) Wiederhören",
+   "type": "other",
+   "meaning": "goodbye (on the phone)",
+   "german": "Danke für den Anruf. Auf **Wiederhören**!",
+   "english": "Thanks for calling. **Goodbye**!"
+  },
+  {
+   "id": 656,
+   "vocab": "(auf) Wiedersehen",
+   "type": "other",
+   "meaning": "goodbye",
+   "german": "Auf **Wiedersehen**, bis morgen!",
+   "english": "**Goodbye**, see you tomorrow!"
+  },
+  {
+   "id": 657,
+   "vocab": "wie viel",
+   "type": "other",
+   "meaning": "how much",
+   "german": "**Wie viel** kostet das?",
+   "english": "**How much** does that cost?"
+  },
+  {
+   "id": 658,
+   "vocab": "willkommen",
+   "type": "other",
+   "meaning": "welcome",
+   "german": "**Willkommen** in Deutschland!",
+   "english": "**Welcome** to Germany!"
+  },
+  {
+   "id": 659,
+   "vocab": "der Wind",
+   "type": "noun",
+   "meaning": "wind",
+   "german": "Heute ist viel **Wind**.",
+   "english": "There's a lot of **wind** today."
+  },
+  {
+   "id": 660,
+   "vocab": "wir",
+   "type": "other",
+   "meaning": "we",
+   "german": "**Wir** wohnen in Hamburg.",
+   "english": "**We** live in Hamburg."
+  },
+  {
+   "id": 661,
+   "vocab": "wissen",
+   "type": "verb",
+   "meaning": "to know (facts)",
+   "german": "Ich **weiß** es nicht.",
+   "english": "I don't **know**."
+  },
+  {
+   "id": 662,
+   "vocab": "wo",
+   "type": "other",
+   "meaning": "where",
+   "german": "**Wo** ist die Toilette?",
+   "english": "**Where**'s the toilet?"
+  },
+  {
+   "id": 663,
+   "vocab": "woher",
+   "type": "other",
+   "meaning": "where from",
+   "german": "**Woher** kommst du?",
+   "english": "**Where** do you come **from**?"
+  },
+  {
+   "id": 664,
+   "vocab": "wohin",
+   "type": "other",
+   "meaning": "where (to)",
+   "german": "**Wohin** gehst du?",
+   "english": "**Where** are you going?"
+  },
+  {
+   "id": 665,
+   "vocab": "wohnen",
+   "type": "verb",
+   "meaning": "to live",
+   "german": "Ich **wohne** in einer kleinen Wohnung.",
+   "english": "I **live** in a small flat."
+  },
+  {
+   "id": 666,
+   "vocab": "die Wohnung, -en",
+   "type": "noun",
+   "meaning": "flat, apartment",
+   "german": "Die **Wohnung** hat zwei Zimmer.",
+   "english": "The **flat** has two rooms."
+  },
+  {
+   "id": 667,
+   "vocab": "wollen",
+   "type": "verb",
+   "meaning": "to want",
+   "german": "Ich **will** nach Hause.",
+   "english": "I **want** to go home."
+  },
+  {
+   "id": 668,
+   "vocab": "das Wort, ¨-er",
+   "type": "noun",
+   "meaning": "word",
+   "german": "Dieses **Wort** ist neu für mich.",
+   "english": "This **word** is new to me."
+  },
+  {
+   "id": 669,
+   "vocab": "wunderbar",
+   "type": "other",
+   "meaning": "wonderful",
+   "german": "Der Urlaub war **wunderbar**.",
+   "english": "The holiday was **wonderful**."
+  },
+  {
+   "id": 670,
+   "vocab": "zahlen",
+   "type": "verb",
+   "meaning": "to pay",
+   "german": "Ich möchte bitte **zahlen**.",
+   "english": "I'd like to **pay**, please."
+  },
+  {
+   "id": 671,
+   "vocab": "die Zeit",
+   "type": "noun",
+   "meaning": "time",
+   "german": "Ich habe keine **Zeit**.",
+   "english": "I have no **time**."
+  },
+  {
+   "id": 672,
+   "vocab": "zurzeit",
+   "type": "other",
+   "meaning": "at the moment",
+   "german": "**Zurzeit** wohne ich bei meinem Bruder.",
+   "english": "**At the moment** I'm living with my brother."
+  },
+  {
+   "id": 673,
+   "vocab": "die Zeitung, -en",
+   "type": "noun",
+   "meaning": "newspaper",
+   "german": "Ich lese die **Zeitung** im Bus.",
+   "english": "I read the **newspaper** on the bus."
+  },
+  {
+   "id": 674,
+   "vocab": "die Zigarette, -n",
+   "type": "noun",
+   "meaning": "cigarette",
+   "german": "Er raucht zehn **Zigaretten** am Tag.",
+   "english": "He smokes ten **cigarettes** a day."
+  },
+  {
+   "id": 675,
+   "vocab": "das Zimmer, -",
+   "type": "noun",
+   "meaning": "room",
+   "german": "Mein **Zimmer** ist klein.",
+   "english": "My **room** is small."
+  },
+  {
+   "id": 676,
+   "vocab": "der Zoll",
+   "type": "noun",
+   "meaning": "customs",
+   "german": "Am Flughafen müssen wir durch den **Zoll**.",
+   "english": "At the airport we have to go through **customs**."
+  },
+  {
+   "id": 677,
+   "vocab": "zu",
+   "type": "other",
+   "meaning": "to; too; closed",
+   "german": "Ich gehe **zu** Fuß.",
+   "english": "I'm going **on** foot."
+  },
+  {
+   "id": 678,
+   "vocab": "zufrieden",
+   "type": "other",
+   "meaning": "satisfied",
+   "german": "Ich bin mit dem Hotel **zufrieden**.",
+   "english": "I'm **satisfied** with the hotel."
+  },
+  {
+   "id": 679,
+   "vocab": "der Zug, ¨-e",
+   "type": "noun",
+   "meaning": "train",
+   "german": "Der **Zug** kommt um 10 Uhr an.",
+   "english": "The **train** arrives at 10 o'clock."
+  },
+  {
+   "id": 680,
+   "vocab": "zurück",
+   "type": "other",
+   "meaning": "back",
+   "german": "Ich bin gleich **zurück**.",
+   "english": "I'll be **back** soon."
+  },
+  {
+   "id": 681,
+   "vocab": "zusammen",
+   "type": "other",
+   "meaning": "together",
+   "german": "Wir wohnen **zusammen**.",
+   "english": "We live **together**."
+  },
+  {
+   "id": 682,
+   "vocab": "zwischen",
+   "type": "other",
+   "meaning": "between",
+   "german": "Das Café ist **zwischen** der Bank und dem Kino.",
+   "english": "The café is **between** the bank and the cinema."
+  }
+ ]
+}

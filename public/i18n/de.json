@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "name": "Deutsch",
+    "dir": "ltr",
+    "lang": "de"
+  },
+  "app": {
+    "title": "Deutsche Wörter",
+    "tagline": "Deutschen Wortschatz lernen, Lektion für Lektion."
+  },
+  "nav": {
+    "home": "Start",
+    "levels": "Niveaus",
+    "lessons": "Lektionen",
+    "learned": "Gelernte Wörter",
+    "profile": "Profil",
+    "back": "Zurück",
+    "menu": "Menü",
+    "language": "Sprache der Oberfläche",
+    "theme": "Darstellung"
+  },
+  "theme": {
+    "system": "System",
+    "light": "Hell",
+    "dark": "Dunkel",
+    "toggle": "Darstellung wechseln"
+  },
+  "welcome": {
+    "heading": "Deutschen Wortschatz wirklich behalten",
+    "body": "Karten zum Umdrehen mit Beispielsatz, Übersetzung und Ton. Dein Fortschritt wird gespeichert, du kannst auf jedem Gerät weitermachen.",
+    "start": "Lernen beginnen",
+    "haveCode": "Ich habe schon einen Code",
+    "codeLabel": "Dein Code",
+    "codePlaceholder": "z. B. K7mPq2XbRtVn",
+    "continue": "Weiter",
+    "cancel": "Abbrechen",
+    "invalidCode": "Dieser Code sieht nicht richtig aus. Er hat 10 bis 12 Buchstaben und Zahlen.",
+    "notFound": "Diesen Code gibt es nicht. Bitte prüfe ihn und versuche es noch einmal.",
+    "creating": "Wird vorbereitet ...",
+    "feature1": "682 A1-Wörter aus der offiziellen Goethe-Liste",
+    "feature2": "Beispielsatz, Übersetzung und Ton auf jeder Karte",
+    "feature3": "Keine Anmeldung, kein Passwort - nur ein Code"
+  },
+  "home": {
+    "greeting": "Willkommen zurück",
+    "continueLearning": "Dort weitermachen, wo du warst",
+    "lessonProgress": "Lektion {n}, Wort {i} von {total}",
+    "allDone": "Du hast alle Wörter in diesem Niveau gelernt. Sehr gut.",
+    "chooseLevel": "Niveau wählen",
+    "currentLevel": "Aktuelles Niveau"
+  },
+  "levels": {
+    "heading": "Wähle dein Niveau",
+    "body": "Beginne mit A1. Weitere Niveaus kommen dazu, sobald die Übersetzungen fertig sind.",
+    "words": "{count} Wörter",
+    "lessons": "{count} Lektionen",
+    "comingSoon": "Kommt bald",
+    "comingSoonNote": "Verfügbar, sobald die persischen Übersetzungen fertig sind.",
+    "open": "Öffnen",
+    "continue": "Weiter",
+    "start": "Starten",
+    "progress": "{learned} von {total} Wörtern gelernt"
+  },
+  "lessons": {
+    "heading": "Lektionen {level}",
+    "lesson": "Lektion {n}",
+    "locked": "Gesperrt",
+    "lockedWhy": "Beende Lektion {n}, um diese freizuschalten.",
+    "complete": "Fertig",
+    "inProgress": "Angefangen",
+    "notStarted": "Noch nicht begonnen",
+    "progress": "{learned} / {total}",
+    "levelProgress": "{learned} von {total} Wörtern gelernt",
+    "open": "Lektion {n} öffnen",
+    "words": "Wörter"
+  },
+  "card": {
+    "position": "{i} / {total}",
+    "flipHint": "Tippe auf die Karte für die Bedeutung",
+    "flipBack": "Tippe, um zurückzugehen",
+    "flip": "Karte umdrehen",
+    "learned": "Gelernt",
+    "markLearned": "Als gelernt markieren",
+    "markNotLearned": "Markierung entfernen",
+    "previous": "Vorheriges Wort",
+    "next": "Nächstes Wort",
+    "speakWord": "Wort anhören",
+    "speakSentence": "Satz anhören",
+    "showBoth": "Englisch und Persisch zeigen",
+    "hideBoth": "Nur eine Sprache zeigen",
+    "meaning": "Bedeutung",
+    "example": "Beispiel",
+    "translation": "Übersetzung",
+    "noTranslation": "Übersetzung noch nicht verfügbar.",
+    "lessonLabel": "Lektion {n}",
+    "finishLesson": "Zurück zu den Lektionen",
+    "typeNoun": "Nomen",
+    "typeVerb": "Verb",
+    "typeOther": "Wort"
+  },
+  "celebrate": {
+    "heading": "Lektion {n} geschafft!",
+    "unlocked": "Lektion {n} ist jetzt frei.",
+    "levelDone": "Du hast alle Lektionen in diesem Niveau beendet.",
+    "nextLesson": "Lektion {n} starten",
+    "backToLessons": "Zurück zu den Lektionen",
+    "close": "Schließen"
+  },
+  "learned": {
+    "heading": "Gelernte Wörter",
+    "count": "{count} Wörter",
+    "empty": "Noch keine Wörter",
+    "emptyBody": "Wörter, die du als gelernt markierst, erscheinen hier, nach Lektion sortiert.",
+    "goLearn": "Lernen beginnen",
+    "lesson": "Lektion {n}",
+    "openWord": "{word} öffnen"
+  },
+  "profile": {
+    "heading": "Profil",
+    "yourCode": "Dein Code",
+    "codeNote": "Speichere diesen Code, um auf einem anderen Gerät weiterzumachen.",
+    "copy": "Code kopieren",
+    "copied": "Kopiert",
+    "created": "Konto erstellt am {date}",
+    "settings": "Einstellungen",
+    "interfaceLanguage": "Sprache der Oberfläche",
+    "translationLanguage": "Sprache der Übersetzung",
+    "translationNote": "In welcher Sprache die Bedeutungen auf den Karten stehen.",
+    "audioSpeed": "Sprechtempo",
+    "audioNormal": "Normal",
+    "audioSlow": "Langsam",
+    "theme": "Darstellung",
+    "level": "Niveau",
+    "switchLevel": "Niveau wechseln",
+    "signOut": "Anderen Code verwenden",
+    "signOutConfirm": "Dieses Gerät vergisst deinen Code. Hast du ihn gespeichert?",
+    "signOutNote": "Dein Fortschritt bleibt auf dem Server gespeichert.",
+    "confirm": "Ja, vergessen",
+    "cancel": "Abbrechen"
+  },
+  "audio": {
+    "unavailable": "Dein Browser hat keine deutsche Stimme, deshalb ist der Ton aus."
+  },
+  "sync": {
+    "offline": "Offline - wird später gespeichert",
+    "syncing": "Wird gespeichert ...",
+    "failed": "Speichern fehlgeschlagen. Neuer Versuch ...",
+    "saved": "Gespeichert"
+  },
+  "errors": {
+    "heading": "Etwas ist schiefgegangen",
+    "loadLevel": "Die Wörter für dieses Niveau konnten nicht geladen werden.",
+    "retry": "Noch einmal versuchen",
+    "notFound": "Diese Seite gibt es nicht.",
+    "goHome": "Zur Startseite",
+    "lessonLocked": "Diese Lektion ist noch gesperrt."
+  },
+  "a11y": {
+    "loading": "Lädt",
+    "progressBar": "Fortschritt",
+    "skipToContent": "Zum Inhalt springen"
+  }
+}
