@@ -4,7 +4,10 @@
  * the server through a retrying queue, so a tick never feels slow or gets lost.
  */
 import { ApiError, api, fetchVocabulary } from './api.js';
-import { computeLessonState, lessonRanges } from '../../shared/lessons.mjs';
+// public/ is the web root, so shared/ is one level up from js/ over HTTP even
+// though it is two on disk. Import specifiers ignore <base href>, so this depth
+// has to be right for the app to work under a sub-path.
+import { computeLessonState, lessonRanges } from '../shared/lessons.mjs';
 
 const USER_KEY = 'lg.userId';
 const QUEUE_KEY = 'lg.syncQueue';

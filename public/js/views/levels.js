@@ -7,7 +7,8 @@ import { navigate } from '../router.js';
 import { formatNumber } from '../text.js';
 import { learnedCount, state, updateProfile } from '../store.js';
 import { pageHeading } from '../ui.js';
-import { lessonRanges } from '../../../shared/lessons.mjs';
+// See the note in store.js: shared/ sits one level above js/ over HTTP.
+import { lessonRanges } from '../../shared/lessons.mjs';
 
 export default function levelsView() {
   const lang = locale();
