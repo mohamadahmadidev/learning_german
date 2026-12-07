@@ -41,6 +41,7 @@ scripts/        font copy and the lesson split check
 | Variable      | Meaning                                                       |
 | ------------- | ------------------------------------------------------------- |
 | `PORT`        | Port the server listens on                                    |
+| `HOST`        | Interface to bind; `127.0.0.1` behind a proxy                 |
 | `DB_PATH`     | SQLite file, created on first run                             |
 | `NODE_ENV`    | `production` on the server                                    |
 | `TRUST_PROXY` | `1` behind a proxy, so rate limits see the real client IP      |

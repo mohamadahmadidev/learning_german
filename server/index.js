@@ -15,6 +15,7 @@ const dataDir = path.join(rootDir, 'data');
 const publicDir = path.join(rootDir, 'public');
 
 const PORT = Number(process.env.PORT) || 3000;
+const HOST = process.env.HOST || undefined;
 const DB_PATH = process.env.DB_PATH || path.join(dataDir, 'app.db');
 
 /** '' , '/', 'deutsch' and '/deutsch/' all normalise to a usable <base href>. */
@@ -89,10 +90,13 @@ app.use((err, _req, res, _next) => {
   return res.status(500).json({ error: { code: 'server_error', message: 'Something went wrong.' } });
 });
 
-app.listen(PORT, () => {
+const onListening = () => {
   const enabled = levels.filter((l) => l.enabled).map((l) => `${l.name} (${l.total})`);
-  console.log(`learning-german listening on http://localhost:${PORT}${BASE_PATH}`);
+  console.log(`learning-german listening on http://${HOST ?? 'localhost'}:${PORT}${BASE_PATH}`);
   console.log(`  database: ${path.resolve(rootDir, DB_PATH)}`);
   console.log(`  base path: ${BASE_PATH}`);
   console.log(`  enabled levels: ${enabled.join(', ') || 'none'}`);
-});
+};
+
+if (HOST) app.listen(PORT, HOST, onListening);
+else app.listen(PORT, onListening);
