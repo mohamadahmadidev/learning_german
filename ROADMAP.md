@@ -2,7 +2,7 @@
 
 ## Done
 - [x] A1, A2, B1 vocabulary JSON files (Goethe word lists, example sentences, English)
-- [x] Persian translations for A1
+- [x] Persian translations for A1, A2 and B1
 
 ## Phase 1 – Foundation
 - [x] Project setup: Express server, SQLite, Tailwind build, folder structure, .env.example
@@ -11,7 +11,7 @@
 
 ## Phase 2 – Core learning
 - [x] Welcome screen (new user / continue with code)
-- [x] Level picker (A1 enabled, A2/B1 "coming soon")
+- [x] Level picker (A1, A2 and B1 all enabled)
 - [x] Lesson list with lock logic and progress bars
 - [x] Flip card view with navigation, swipe, keyboard
 - [x] Learned tick + server sync
@@ -28,9 +28,10 @@
 - [x] README with VPS deploy (pm2/systemd, Nginx, HTTPS, backups)
 - [x] Final QA checklist (section 14 of the prompt)
 
-## Next (future)
-- [ ] Persian translations for A2, then enable A2
-- [ ] Persian translations for B1, then enable B1
+## Phase 5 – A2 and B1 Persian
+- [x] Persian translations for all 1156 A2 entries, A2 enabled (39 lessons)
+- [x] Persian translations for all 2809 B1 entries, B1 enabled (94 lessons)
+- [x] `scripts/fa.js` translation pipeline (resumable overlays, validation, merge)
 
 ---
 
@@ -51,11 +52,16 @@
   so learning a lesson is one tap per word. Remove the `setTimeout` in
   `toggleLearnedForCurrent` (`public/js/views/card.js`) to turn this off.
 
-## Enabling A2 or B1 later
+## Adding a level later
 
-1. Add `vocab_meaning_fa` and `sentence_meaning_fa` to the entries in
-   `data/a2_vocabulary.json`.
-2. Set `"enabled": true` and `"translations": ["en", "fa"]` for that level in
-   `data/levels.json`.
-3. Restart the server. No code change is needed; lesson counts, locking and the
-   level picker all follow the config.
+1. Drop the vocabulary file in `data/` and add an entry to `data/levels.json`
+   with `"enabled": false` and `"translations": ["en"]`.
+2. Translate it with `scripts/fa.js`. `node scripts/fa.js next <level> 100`
+   prints the next untranslated entries; write them to
+   `data/fa/<level>/<start>-<end>.json` as `{"<id>": {"v": "...", "s": "..."}}`,
+   where `s` carries exactly one `** **` span and no Latin letters.
+   `node scripts/fa.js status` validates, `merge` writes the translations into
+   the vocabulary file.
+3. Set `"enabled": true` and `"translations": ["en", "fa"]`, then restart the
+   server. No code change is needed; lesson counts, locking and the level
+   picker all follow the config.
