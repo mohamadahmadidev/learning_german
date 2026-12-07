@@ -72,10 +72,15 @@ app.use(
   })
 );
 
+// Font file names carry their weight and subset, so a changed font is a new URL.
+app.use(
+  '/fonts',
+  express.static(path.join(publicDir, 'fonts'), { index: false, maxAge: '7d' })
+);
+
 app.use(
   express.static(publicDir, {
     index: false,
-    // Fonts and i18n bundles are content, not code, and keep the long cache.
     maxAge: process.env.NODE_ENV === 'production' ? '1h' : 0,
     setHeaders: revalidateCode,
   })

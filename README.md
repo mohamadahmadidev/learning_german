@@ -196,14 +196,6 @@ server {
         proxy_set_header X-Forwarded-Proto $scheme;
     }
 
-    # Vocabulary and fonts are stable content; let browsers keep them. CSS and
-    # JS deliberately revalidate, so they are left to the app's own headers.
-    location ~* ^/(data|fonts)/ {
-        proxy_pass http://127.0.0.1:3000;
-        proxy_set_header Host $host;
-        expires 7d;
-        add_header Cache-Control "public";
-    }
 }
 ```
 
@@ -225,10 +217,7 @@ handle_path /deutsch/* {
     request_body {
         max_size 64KB
     }
-    # Vocabulary and fonts are stable content. CSS and JS are left alone so the
-    # app's own no-cache headers survive; see "Caching" below.
-    @static path_regexp ^/(data|fonts)/
-    header @static Cache-Control "public, max-age=604800"
+    # No cache headers here: the app sets its own. See "Caching" below.
     reverse_proxy 127.0.0.1:3100
 }
 ```
@@ -292,9 +281,10 @@ the import fail and the page renders empty, which is why JS and CSS are served
 with `Cache-Control: no-cache`: the browser still stores them but revalidates,
 so an unchanged file costs a 304 and a changed one is picked up immediately.
 
-Fonts and vocabulary JSON are content rather than code, keep a long cache, and
-are safe to serve stale. A reverse proxy must not widen the cache on JS or CSS,
-which is why the proxy configs above match only `data` and `fonts`.
+Fonts and vocabulary JSON are content rather than code, keep a week-long cache,
+and are safe to serve stale. The app sets all of this itself, so a reverse proxy
+should add no `Cache-Control` of its own: Nginx and Caddy both append rather than
+replace, and two conflicting values leave the result up to the browser.
 
 ## Browser support and audio
 
