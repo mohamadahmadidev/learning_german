@@ -2,14 +2,17 @@
 <html lang="en" dir="ltr" class="h-full">
   <head>
     <meta charset="utf-8" />
+    <!-- The server rewrites this to BASE_PATH. Every asset, API and vocabulary
+         URL below and in js/ is relative, so it resolves against this. -->
+    <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>German Words</title>
     <meta name="description" content="Learn German vocabulary level by level with flip cards, example sentences, translations and audio." />
     <meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#11141b" media="(prefers-color-scheme: dark)" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="/css/app.css" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="css/app.css" />
     <script>
       // Apply theme and text direction before the first paint to avoid a flash.
       (function () {
@@ -69,6 +72,6 @@
       <div class="p-6 text-center">This app needs JavaScript to run.</div>
     </noscript>
 
-    <script type="module" src="/js/app.js"></script>
+    <script type="module" src="js/app.js"></script>
   </body>
 </html>

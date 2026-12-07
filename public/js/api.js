@@ -43,15 +43,16 @@ async function request(method, path, body) {
   return payload;
 }
 
+/** Paths are relative so they resolve against <base href> under a sub-path deploy. */
 export const api = {
-  getLevels: () => request('GET', '/api/levels'),
-  createUser: (data) => request('POST', '/api/users', data ?? {}),
-  getUser: (id) => request('GET', `/api/users/${encodeURIComponent(id)}`),
-  updateUser: (id, patch) => request('PATCH', `/api/users/${encodeURIComponent(id)}`, patch),
+  getLevels: () => request('GET', 'api/levels'),
+  createUser: (data) => request('POST', 'api/users', data ?? {}),
+  getUser: (id) => request('GET', `api/users/${encodeURIComponent(id)}`),
+  updateUser: (id, patch) => request('PATCH', `api/users/${encodeURIComponent(id)}`, patch),
   setLearned: (id, level, wordId, learned) =>
     request(
       learned ? 'PUT' : 'DELETE',
-      `/api/users/${encodeURIComponent(id)}/progress/${encodeURIComponent(level)}/${encodeURIComponent(wordId)}`
+      `api/users/${encodeURIComponent(id)}/progress/${encodeURIComponent(level)}/${encodeURIComponent(wordId)}`
     ),
 };
 

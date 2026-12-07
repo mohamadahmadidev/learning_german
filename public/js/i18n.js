@@ -15,7 +15,7 @@ let current = DEFAULT_LANGUAGE;
 export async function loadLanguage(lang) {
   const code = LANGUAGES.includes(lang) ? lang : DEFAULT_LANGUAGE;
   if (!bundles.has(code)) {
-    const res = await fetch(`/i18n/${code}.json`, { cache: 'no-cache' });
+    const res = await fetch(`i18n/${code}.json`, { cache: 'no-cache' });
     if (!res.ok) throw new Error(`Could not load language ${code}`);
     bundles.set(code, await res.json());
   }

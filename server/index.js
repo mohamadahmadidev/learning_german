@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import path from 'node:path';
 import url from 'node:url';
 import express from 'express';
@@ -15,6 +16,20 @@ const publicDir = path.join(rootDir, 'public');
 
 const PORT = Number(process.env.PORT) || 3000;
 const DB_PATH = process.env.DB_PATH || path.join(dataDir, 'app.db');
+
+/** '' , '/', 'deutsch' and '/deutsch/' all normalise to a usable <base href>. */
+function normalizeBasePath(value) {
+  const trimmed = (value ?? '').trim().replace(/^\/+|\/+$/g, '');
+  return trimmed ? `/${trimmed}/` : '/';
+}
+
+const BASE_PATH = normalizeBasePath(process.env.BASE_PATH);
+
+// The frontend keeps every URL relative, so the same build runs at the domain
+// root or behind a proxy that strips a prefix; only <base href> has to change.
+const appShell = fs
+  .readFileSync(path.join(publicDir, 'index.html'), 'utf8')
+  .replace('<base href="/" />', `<base href="${BASE_PATH}" />`);
 
 openDatabase(path.resolve(rootDir, DB_PATH));
 const levels = loadLevels(dataDir);
@@ -51,7 +66,7 @@ app.use(
 
 app.use(
   express.static(publicDir, {
-    index: 'index.html',
+    index: false,
     maxAge: process.env.NODE_ENV === 'production' ? '1h' : 0,
   })
 );
@@ -61,7 +76,9 @@ app.get('*', (req, res, next) => {
   if (req.path.startsWith('/api/') || req.path.startsWith('/data/') || req.path.startsWith('/shared/')) {
     return next();
   }
-  return res.sendFile(path.join(publicDir, 'index.html'));
+  // Never cached, so a changed BASE_PATH takes effect on the next request.
+  res.set('Cache-Control', 'no-cache');
+  return res.type('html').send(appShell);
 });
 
 app.use((err, _req, res, _next) => {
@@ -74,7 +91,8 @@ app.use((err, _req, res, _next) => {
 
 app.listen(PORT, () => {
   const enabled = levels.filter((l) => l.enabled).map((l) => `${l.name} (${l.total})`);
-  console.log(`learning-german listening on http://localhost:${PORT}`);
+  console.log(`learning-german listening on http://localhost:${PORT}${BASE_PATH}`);
   console.log(`  database: ${path.resolve(rootDir, DB_PATH)}`);
+  console.log(`  base path: ${BASE_PATH}`);
   console.log(`  enabled levels: ${enabled.join(', ') || 'none'}`);
 });

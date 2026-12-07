@@ -38,12 +38,18 @@ scripts/        font copy and the lesson split check
 
 `.env` (never committed; see `.env.example`):
 
-| Variable      | Meaning                                                |
-| ------------- | ------------------------------------------------------ |
-| `PORT`        | Port the server listens on                             |
-| `DB_PATH`     | SQLite file, created on first run                      |
-| `NODE_ENV`    | `production` on the server                             |
-| `TRUST_PROXY` | `1` behind Nginx, so rate limits see the real client IP |
+| Variable      | Meaning                                                       |
+| ------------- | ------------------------------------------------------------- |
+| `PORT`        | Port the server listens on                                    |
+| `DB_PATH`     | SQLite file, created on first run                             |
+| `NODE_ENV`    | `production` on the server                                    |
+| `TRUST_PROXY` | `1` behind a proxy, so rate limits see the real client IP      |
+| `BASE_PATH`   | URL prefix when not served from the domain root, e.g. `deutsch` |
+
+Every URL in the frontend is relative and resolves against a `<base href>` that
+the server rewrites from `BASE_PATH`, so the same build runs at `/` or under a
+prefix. The proxy must strip the prefix before forwarding (Caddy's
+`handle_path`, Nginx's `proxy_pass` with a trailing slash).
 
 Levels are configured in `data/levels.json`:
 
@@ -204,6 +210,21 @@ sudo ln -s /etc/nginx/sites-available/german-words /etc/nginx/sites-enabled/
 sudo nginx -t
 sudo systemctl reload nginx
 ```
+
+### 4b. Caddy, under a sub-path
+
+To serve the app at `https://example.com/deutsch/` from a Caddy site that also
+hosts other things, add this inside the existing site block. `handle_path`
+strips the prefix, which is what `BASE_PATH=deutsch` in `.env` expects:
+
+```caddy
+redir /deutsch /deutsch/ 308
+handle_path /deutsch/* {
+    reverse_proxy 127.0.0.1:3100
+}
+```
+
+Caddy obtains and renews the certificate itself, so section 5 does not apply.
 
 ### 5. HTTPS with Let's Encrypt
 

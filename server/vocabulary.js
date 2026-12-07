@@ -31,7 +31,7 @@ export function loadLevels(dataDir) {
       id: level.id,
       name: level.name ?? level.id.toUpperCase(),
       file: level.file,
-      url: `/data/${level.file}`,
+      url: `data/${level.file}`,
       enabled: Boolean(level.enabled),
       lessonSize: level.lessonSize ?? DEFAULT_LESSON_SIZE,
       translations: level.translations ?? (hasPersian ? ['en', 'fa'] : ['en']),
