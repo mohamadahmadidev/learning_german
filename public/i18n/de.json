@@ -93,6 +93,7 @@
     "translation": "Übersetzung",
     "noTranslation": "Übersetzung noch nicht verfügbar.",
     "lessonLabel": "Lektion {n}",
+    "stillToLearn": "Noch {count} in dieser Lektion zu lernen",
     "finishLesson": "Zurück zu den Lektionen",
     "typeNoun": "Nomen",
     "typeVerb": "Verb",

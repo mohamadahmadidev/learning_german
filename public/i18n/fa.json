@@ -93,6 +93,7 @@
     "translation": "ترجمه",
     "noTranslation": "ترجمه هنوز موجود نیست.",
     "lessonLabel": "درس {n}",
+    "stillToLearn": "{count} واژه دیگر در این درس باقی مانده",
     "finishLesson": "بازگشت به درس‌ها",
     "typeNoun": "اسم",
     "typeVerb": "فعل",

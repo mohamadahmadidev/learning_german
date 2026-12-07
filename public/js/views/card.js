@@ -318,15 +318,26 @@ export default async function cardView({ params, query }) {
     back.setAttribute('aria-hidden', String(!flipped));
   }
 
+  /** The next word still to learn, searching forward then wrapping to the start. */
+  function nextUnlearnedIndex(from) {
+    for (let step = 1; step <= words.length; step += 1) {
+      const candidate = (from + step) % words.length;
+      if (!isLearned(level.id, words[candidate].id)) return candidate;
+    }
+    return -1;
+  }
+
   function toggleLearnedForCurrent() {
     const word = words[index];
-    const wasComplete = words.every((item) => isLearned(level.id, item.id));
     const learned = !isLearned(level.id, word.id);
     setLearned(level.id, word.id, learned);
     renderStatus();
 
-    if (!learned || wasComplete) return;
-    if (words.every((item) => isLearned(level.id, item.id))) {
+    // Unticking is a correction, not progress, so the card stays put.
+    if (!learned) return;
+
+    const target = nextUnlearnedIndex(index);
+    if (target === -1) {
       const next = lessons.find((item) => item.number === lesson.number + 1);
       celebrate({
         lessonNumber: lesson.number,
@@ -334,10 +345,16 @@ export default async function cardView({ params, query }) {
         onNext: (n) => navigate(`/level/${level.id}/lesson/${n}`),
         onBack: () => navigate(`/level/${level.id}`),
       });
-    } else if (index < words.length - 1) {
-      // Ticking means "done with this one", so move on once the check is seen.
-      setTimeout(() => go(index + 1), 280);
+      return;
     }
+
+    // Wrapping back to a skipped word reads as a glitch without a reason for it.
+    if (target < index) {
+      const left = words.filter((item) => !isLearned(level.id, item.id)).length;
+      toast(t('card.stillToLearn', { count: formatNumber(left, locale()) }));
+    }
+    // Ticking means "done with this one", so move on once the check is seen.
+    setTimeout(() => go(target), 280);
   }
 
   inner.addEventListener('click', (event) => {

@@ -11,9 +11,9 @@
     "id": "a2",
     "name": "A2",
     "file": "a2_vocabulary.json",
-    "enabled": false,
+    "enabled": true,
     "lessonSize": 30,
-    "translations": ["en"]
+    "translations": ["en", "fa"]
   },
   {
     "id": "b1",
