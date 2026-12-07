@@ -196,8 +196,9 @@ server {
         proxy_set_header X-Forwarded-Proto $scheme;
     }
 
-    # Vocabulary, fonts and CSS are versioned content; let browsers keep them.
-    location ~* ^/(data|fonts|css)/ {
+    # Vocabulary and fonts are stable content; let browsers keep them. CSS and
+    # JS deliberately revalidate, so they are left to the app's own headers.
+    location ~* ^/(data|fonts)/ {
         proxy_pass http://127.0.0.1:3000;
         proxy_set_header Host $host;
         expires 7d;
@@ -221,6 +222,13 @@ strips the prefix, which is what `BASE_PATH=deutsch` in `.env` expects:
 ```caddy
 redir /deutsch /deutsch/ 308
 handle_path /deutsch/* {
+    request_body {
+        max_size 64KB
+    }
+    # Vocabulary and fonts are stable content. CSS and JS are left alone so the
+    # app's own no-cache headers survive; see "Caching" below.
+    @static path_regexp ^/(data|fonts)/
+    header @static Cache-Control "public, max-age=604800"
     reverse_proxy 127.0.0.1:3100
 }
 ```
@@ -275,6 +283,18 @@ npm ci
 npm run build
 sudo systemctl restart german-words     # or: pm2 restart german-words
 ```
+
+## Caching
+
+The frontend ships as an unbundled ES module graph, so a browser can only run
+it if every file in that graph came from the same deploy. One stale module makes
+the import fail and the page renders empty, which is why JS and CSS are served
+with `Cache-Control: no-cache`: the browser still stores them but revalidates,
+so an unchanged file costs a 304 and a changed one is picked up immediately.
+
+Fonts and vocabulary JSON are content rather than code, keep a long cache, and
+are safe to serve stale. A reverse proxy must not widen the cache on JS or CSS,
+which is why the proxy configs above match only `data` and `fonts`.
 
 ## Browser support and audio
 

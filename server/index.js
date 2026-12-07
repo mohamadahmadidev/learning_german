@@ -56,19 +56,28 @@ app.use(
   express.static(dataDir, { index: false, extensions: false, maxAge: '7d' })
 );
 
+// Code is revalidated on every load. The ES module graph only works if every
+// file in it came from the same deploy, and a single stale module leaves a
+// blank page, so a 304 round trip is worth more than the saved request.
+const revalidateCode = (res, filePath) => {
+  if (/\.(m?js|css)$/.test(filePath)) res.setHeader('Cache-Control', 'no-cache');
+};
+
 // The lesson splitter is shared verbatim between server and browser.
 app.use(
   '/shared',
   express.static(path.join(rootDir, 'shared'), {
     index: false,
-    maxAge: process.env.NODE_ENV === 'production' ? '1h' : 0,
+    setHeaders: revalidateCode,
   })
 );
 
 app.use(
   express.static(publicDir, {
     index: false,
+    // Fonts and i18n bundles are content, not code, and keep the long cache.
     maxAge: process.env.NODE_ENV === 'production' ? '1h' : 0,
+    setHeaders: revalidateCode,
   })
 );
 
