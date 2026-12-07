@@ -60,18 +60,21 @@ export default async function cardView({ params, query }) {
   const barFill = lessonBar.firstChild;
 
   const front = el('div', {
-    class: 'flip-face absolute inset-0 flex flex-col items-center justify-center gap-4 p-6 text-center',
+    class: 'flip-face flip-face-front surface absolute inset-0 flex flex-col items-center justify-center gap-4 p-6 text-center',
   });
+  // Scrolling lives on a child, not the face itself: Safari loses
+  // backface-visibility on a scrolling face and the front bleeds through.
   // Short backs sit centred; long ones scroll from the top.
-  const back = el('div', {
-    class: 'flip-face flip-face-back absolute inset-0 flex flex-col overflow-y-auto overscroll-contain p-6',
+  const back = el('div', { class: 'flip-face flip-face-back surface absolute inset-0' });
+  const backScroller = el('div', {
+    class: 'flex h-full w-full flex-col overflow-y-auto overscroll-contain rounded-3xl p-6',
   });
   const backBody = el('div', { class: 'my-auto' });
 
   const inner = el(
     'div',
     {
-      class: 'flip-inner surface relative h-full w-full cursor-pointer select-none',
+      class: 'flip-inner relative h-full w-full cursor-pointer select-none rounded-3xl',
       role: 'button',
       tabindex: '0',
       'aria-label': t('card.flip'),
@@ -126,7 +129,9 @@ export default async function cardView({ params, query }) {
   function renderBack(word) {
     back.textContent = '';
     backBody.textContent = '';
-    back.appendChild(backBody);
+    backScroller.textContent = '';
+    backScroller.appendChild(backBody);
+    back.appendChild(backScroller);
     const lang = translationLanguage(level.id);
     const langs = showBoth ? ['en', 'fa'] : [lang];
 

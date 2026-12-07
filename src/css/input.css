@@ -175,13 +175,26 @@
   .flip-inner.is-flipped {
     transform: rotateY(180deg);
   }
-  /* In RTL the card still flips around the same axis; content direction is set per element. */
+  /* In RTL the card still flips around the same axis; content direction is set
+     per element. The rotating element carries no background, border-radius or
+     shadow of its own: Safari flattens a preserve-3d context when it does, and
+     the front face then shows through the back mirrored. Each face is styled
+     as the card surface instead. */
   .flip-face {
     backface-visibility: hidden;
     -webkit-backface-visibility: hidden;
   }
   .flip-face-back {
     transform: rotateY(180deg);
+  }
+  /* Belt and braces: hide the away-facing side once the card is half turned,
+     so it can never bleed through even if 3D is flattened. */
+  .flip-face {
+    transition: visibility 0s linear 0.28s;
+  }
+  .flip-inner:not(.is-flipped) .flip-face-back,
+  .flip-inner.is-flipped .flip-face-front {
+    visibility: hidden;
   }
 
   .no-scrollbar::-webkit-scrollbar {
@@ -200,6 +213,7 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
     scroll-behavior: auto !important;
   }
   .flip-inner {
