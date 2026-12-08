@@ -9,7 +9,17 @@ import { el, frag, icon, progressBar } from '../dom.js';
 import { isRtl, locale, t } from '../i18n.js';
 import { navigate } from '../router.js';
 import { isAudioAvailable, speak, stopSpeaking } from '../audio.js';
-import { formatNumber, renderMarkedText, speakableSentence, speakableWord, stripMarkers } from '../text.js';
+import {
+  diffChars,
+  diffTokens,
+  formatNumber,
+  matchesSimilar,
+  matchesSoft,
+  renderMarkedText,
+  speakableSentence,
+  speakableWord,
+  stripMarkers,
+} from '../text.js';
 import {
   getLevelConfig,
   isLearned,
@@ -23,6 +33,8 @@ import {
 import { backLink, celebrate, toast } from '../ui.js';
 
 const AUDIO_HINT_KEY = 'lg.audioHintShown';
+const CORRECTION_DEBOUNCE_MS = 280;
+const SENTENCE_MATCH_THRESHOLD = 0.8;
 
 export default async function cardView({ params, query }) {
   const level = getLevelConfig(params.levelId);
@@ -49,6 +61,7 @@ export default async function cardView({ params, query }) {
   let index = clamp(Number.parseInt(query.w ?? '0', 10) || 0, 0, words.length - 1);
   let flipped = false;
   let showBoth = Boolean(state.user?.settings?.showBothTranslations);
+  let correctionTimer = 0;
 
   maybeShowAudioHint();
 
@@ -85,6 +98,77 @@ export default async function cardView({ params, query }) {
 
   const scene = el('div', { class: 'flip-scene h-[24rem] w-full sm:h-[26rem]' }, inner);
   const learnedButton = el('button', { type: 'button', class: 'btn w-full' });
+
+  const vocabInput = el('input', {
+    type: 'text',
+    id: 'practice-vocab',
+    class: 'field',
+    dir: 'ltr',
+    lang: 'de',
+    autocomplete: 'off',
+    autocapitalize: 'off',
+    autocorrect: 'off',
+    spellcheck: 'false',
+    enterkeyhint: 'next',
+    'aria-label': t('card.writeWord'),
+  });
+  const sentenceInput = el('textarea', {
+    id: 'practice-sentence',
+    class: 'field',
+    dir: 'ltr',
+    lang: 'de',
+    rows: '3',
+    autocomplete: 'off',
+    autocapitalize: 'off',
+    autocorrect: 'off',
+    spellcheck: 'false',
+    enterkeyhint: 'done',
+    'aria-label': t('card.writeSentence'),
+  });
+  const vocabMatchIcon = el('span', {
+    class: 'pointer-events-none absolute end-3 top-1/2 -translate-y-1/2 text-emerald-600 opacity-0 transition dark:text-emerald-400',
+    'aria-hidden': 'true',
+  });
+  vocabMatchIcon.appendChild(icon('check', 'h-5 w-5'));
+  const sentenceMatchIcon = el('span', {
+    class: 'pointer-events-none absolute end-3 top-3 text-emerald-600 opacity-0 transition dark:text-emerald-400',
+    'aria-hidden': 'true',
+  });
+  sentenceMatchIcon.appendChild(icon('check', 'h-5 w-5'));
+  const vocabFeedback = el('div', { class: 'min-h-0', 'aria-live': 'polite' });
+  const sentenceFeedback = el('div', { class: 'min-h-0', 'aria-live': 'polite' });
+  const practiceHint = el('p', {
+    class: 'text-xs text-ink-400 dark:text-ink-500',
+    text: t('card.writeHint'),
+  });
+
+  const practicePanel = el(
+    'div.mt-5.space-y-3',
+    {},
+    el(
+      'div',
+      {},
+      el('label', {
+        class: 'mb-1.5 block text-sm font-semibold text-ink-700 dark:text-ink-200',
+        for: 'practice-vocab',
+        text: t('card.writeWord'),
+      }),
+      el('div.relative', {}, vocabInput, vocabMatchIcon),
+      vocabFeedback
+    ),
+    el(
+      'div',
+      {},
+      el('label', {
+        class: 'mb-1.5 block text-sm font-semibold text-ink-700 dark:text-ink-200',
+        for: 'practice-sentence',
+        text: t('card.writeSentence'),
+      }),
+      el('div.relative', {}, sentenceInput, sentenceMatchIcon),
+      sentenceFeedback
+    ),
+    practiceHint
+  );
 
   const prevButton = el(
     'button.icon-btn',
@@ -251,16 +335,142 @@ export default async function cardView({ params, query }) {
     );
   }
 
-  function renderLearnedButton(word) {
+  function expectedVocab(word) {
+    return stripMarkers(word.vocab);
+  }
+
+  function expectedSentence(word) {
+    return stripMarkers(word.german);
+  }
+
+  function practiceMatches(word) {
+    return (
+      matchesSoft(vocabInput.value, expectedVocab(word)) &&
+      matchesSimilar(sentenceInput.value, expectedSentence(word), SENTENCE_MATCH_THRESHOLD)
+    );
+  }
+
+  function setFieldState(input, iconNode, { matched, mismatched }) {
+    input.classList.toggle('field-match', matched);
+    input.classList.toggle('field-mismatch', mismatched);
+    iconNode.classList.toggle('opacity-0', !matched);
+    iconNode.classList.toggle('opacity-100', matched);
+  }
+
+  function clearFeedback(target) {
+    target.textContent = '';
+  }
+
+  function renderCorrectionParts(parts, spaced) {
+    const nodes = [];
+    for (const part of parts) {
+      if (part.op === 'equal') {
+        nodes.push(el('span.corr-ok', { text: part.expected ?? part.typed ?? '' }));
+      } else if (part.op === 'replace') {
+        nodes.push(el('span.corr-bad', { text: part.typed ?? '' }));
+        nodes.push(el('span.corr-fix', { text: part.expected ?? '' }));
+      } else if (part.op === 'delete') {
+        nodes.push(el('span.corr-bad', { text: part.typed ?? '' }));
+      } else if (part.op === 'insert') {
+        nodes.push(el('span.corr-fix', { text: part.expected ?? '' }));
+      }
+      if (spaced) nodes.push(document.createTextNode(' '));
+    }
+    return nodes;
+  }
+
+  function renderFieldFeedback(target, { ok, value, expected, mode }) {
+    clearFeedback(target);
+    if (!value.trim()) return;
+
+    if (ok) {
+      target.appendChild(
+        el('div.practice-correction-ok', {}, icon('check', 'h-4 w-4'), el('span', { text: t('card.writeReady') }))
+      );
+      return;
+    }
+
+    const parts = mode === 'chars' ? diffChars(value, expected) : diffTokens(value, expected);
+    target.appendChild(
+      el(
+        'div.practice-correction',
+        { dir: 'ltr', lang: 'de' },
+        el('p', {
+          class: 'mb-1 text-[0.65rem] font-bold uppercase tracking-wide text-rose-600 dark:text-rose-300',
+          text: t('card.correction'),
+        }),
+        el('p', { class: 'font-medium' }, ...renderCorrectionParts(parts, mode !== 'chars'))
+      )
+    );
+  }
+
+  function renderPracticeFields(word, { reset = false, showCorrections = true } = {}) {
     const learned = isLearned(level.id, word.id);
+    if (reset) {
+      vocabInput.value = '';
+      sentenceInput.value = '';
+      clearFeedback(vocabFeedback);
+      clearFeedback(sentenceFeedback);
+    }
+
+    const vocabValue = vocabInput.value;
+    const sentenceValue = sentenceInput.value;
+    const vocabOk = matchesSoft(vocabValue, expectedVocab(word));
+    const sentenceOk = matchesSimilar(sentenceValue, expectedSentence(word), SENTENCE_MATCH_THRESHOLD);
+    const vocabFilled = vocabValue.trim() !== '';
+    const sentenceFilled = sentenceValue.trim() !== '';
+
+    setFieldState(vocabInput, vocabMatchIcon, {
+      matched: !learned && vocabOk && vocabFilled,
+      mismatched: !learned && vocabFilled && !vocabOk,
+    });
+    setFieldState(sentenceInput, sentenceMatchIcon, {
+      matched: !learned && sentenceOk && sentenceFilled,
+      mismatched: !learned && sentenceFilled && !sentenceOk,
+    });
+
+    if (learned || !showCorrections) {
+      clearFeedback(vocabFeedback);
+      clearFeedback(sentenceFeedback);
+    } else {
+      renderFieldFeedback(vocabFeedback, {
+        ok: vocabOk,
+        value: vocabValue,
+        expected: expectedVocab(word),
+        mode: 'chars',
+      });
+      renderFieldFeedback(sentenceFeedback, {
+        ok: sentenceOk,
+        value: sentenceValue,
+        expected: expectedSentence(word),
+        mode: 'tokens',
+      });
+    }
+
+    const ready = !learned && practiceMatches(word);
+    practiceHint.hidden = learned || ready;
+    practiceHint.textContent = t('card.writeHint');
+    vocabInput.disabled = learned;
+    sentenceInput.disabled = learned;
+    practicePanel.classList.toggle('opacity-70', learned);
+    renderLearnedButton(word, ready);
+  }
+
+  function renderLearnedButton(word, ready = false) {
+    const learned = isLearned(level.id, word.id);
+    const active = learned || ready;
     learnedButton.textContent = '';
-    learnedButton.className = learned
+    learnedButton.disabled = !learned && !ready;
+    learnedButton.className = active
       ? 'btn w-full bg-emerald-600 text-white hover:bg-emerald-700 dark:bg-emerald-500 dark:text-ink-950'
-      : 'btn w-full border border-ink-200 bg-white text-ink-800 hover:bg-ink-50 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-100 dark:hover:bg-ink-800';
+      : 'btn w-full border border-ink-200 bg-white text-ink-400 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-500';
     learnedButton.setAttribute('aria-pressed', String(learned));
-    learnedButton.setAttribute('aria-label', learned ? t('card.markNotLearned') : t('card.markLearned'));
+    learnedButton.setAttribute(
+      'aria-label',
+      learned ? t('card.markNotLearned') : ready ? t('card.markLearned') : t('card.writeHint')
+    );
     learnedButton.append(
-      learned ? checkMark() : el('span', { class: 'h-5 w-5 rounded-full border-2 border-current opacity-40' }),
+      active ? checkMark() : el('span', { class: 'h-5 w-5 rounded-full border-2 border-current opacity-40' }),
       el('span', { text: t('card.learned') })
     );
   }
@@ -286,15 +496,19 @@ export default async function cardView({ params, query }) {
 
     prevButton.disabled = index === 0;
     nextButton.disabled = index === words.length - 1;
-    renderLearnedButton(word);
+    renderPracticeFields(word);
   }
 
   function renderCard() {
-    const word = words[index];
+    clearTimeout(correctionTimer);
     flipped = false;
+    vocabInput.value = '';
+    sentenceInput.value = '';
+    clearFeedback(vocabFeedback);
+    clearFeedback(sentenceFeedback);
     inner.classList.remove('is-flipped');
-    renderFront(word);
-    renderBack(word);
+    renderFront(words[index]);
+    renderBack(words[index]);
     front.setAttribute('aria-hidden', 'false');
     back.setAttribute('aria-hidden', 'true');
     renderStatus();
@@ -327,15 +541,7 @@ export default async function cardView({ params, query }) {
     return -1;
   }
 
-  function toggleLearnedForCurrent() {
-    const word = words[index];
-    const learned = !isLearned(level.id, word.id);
-    setLearned(level.id, word.id, learned);
-    renderStatus();
-
-    // Unticking is a correction, not progress, so the card stays put.
-    if (!learned) return;
-
+  function advanceAfterLearn() {
     const target = nextUnlearnedIndex(index);
     if (target === -1) {
       const next = lessons.find((item) => item.number === lesson.number + 1);
@@ -353,9 +559,57 @@ export default async function cardView({ params, query }) {
       const left = words.filter((item) => !isLearned(level.id, item.id)).length;
       toast(t('card.stillToLearn', { count: formatNumber(left, locale()) }));
     }
-    // Ticking means "done with this one", so move on once the check is seen.
     setTimeout(() => go(target), 280);
   }
+
+  function markCurrentLearned() {
+    const word = words[index];
+    if (isLearned(level.id, word.id)) return;
+    if (!practiceMatches(word)) return;
+    setLearned(level.id, word.id, true);
+    renderStatus();
+    advanceAfterLearn();
+  }
+
+  function onLearnedButtonClick() {
+    const word = words[index];
+    if (isLearned(level.id, word.id)) {
+      // Unticking is a correction, not progress, so the card stays put.
+      clearTimeout(correctionTimer);
+      setLearned(level.id, word.id, false);
+      renderPracticeFields(word, { reset: true });
+      renderStatus();
+      return;
+    }
+    markCurrentLearned();
+  }
+
+  function onPracticeInput() {
+    const word = words[index];
+    // Match state updates immediately; correction diffs wait a beat so typing stays calm.
+    renderPracticeFields(word, { showCorrections: false });
+    clearTimeout(correctionTimer);
+    correctionTimer = window.setTimeout(() => {
+      if (words[index]?.id !== word.id) return;
+      renderPracticeFields(word, { showCorrections: true });
+    }, CORRECTION_DEBOUNCE_MS);
+  }
+
+  vocabInput.addEventListener('input', onPracticeInput);
+  sentenceInput.addEventListener('input', onPracticeInput);
+  vocabInput.addEventListener('keydown', (event) => {
+    if (event.key !== 'Enter') return;
+    event.preventDefault();
+    sentenceInput.focus();
+  });
+  sentenceInput.addEventListener('keydown', (event) => {
+    if (event.key !== 'Enter' || event.shiftKey) return;
+    event.preventDefault();
+    const word = words[index];
+    if (practiceMatches(word) && !isLearned(level.id, word.id)) {
+      learnedButton.focus();
+    }
+  });
 
   inner.addEventListener('click', (event) => {
     if (event.target.closest('button, a')) return;
@@ -369,7 +623,7 @@ export default async function cardView({ params, query }) {
     }
   });
 
-  learnedButton.addEventListener('click', toggleLearnedForCurrent);
+  learnedButton.addEventListener('click', onLearnedButtonClick);
 
   function onKeyDown(event) {
     if (event.metaKey || event.ctrlKey || event.altKey) return;
@@ -441,7 +695,8 @@ export default async function cardView({ params, query }) {
       lessonBar
     ),
     scene,
-    el('div.mt-5.flex.items-center.gap-3', {}, prevButton, el('div.flex-1', {}, learnedButton), nextButton),
+    practicePanel,
+    el('div.mt-4.flex.items-center.gap-3', {}, prevButton, el('div.flex-1', {}, learnedButton), nextButton),
     el('p', {
       class: 'mt-4 hidden text-center text-xs text-ink-400 sm:block dark:text-ink-500',
       text: `${t('card.flip')}: Space \u00b7 \u2190 \u2192`,
@@ -451,6 +706,7 @@ export default async function cardView({ params, query }) {
   return {
     node,
     destroy() {
+      clearTimeout(correctionTimer);
       document.removeEventListener('keydown', onKeyDown);
       stopSpeaking();
     },

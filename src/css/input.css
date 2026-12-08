@@ -139,6 +139,36 @@
       placeholder:text-ink-400 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30
       dark:border-ink-700 dark:bg-ink-950 dark:text-ink-50 dark:placeholder:text-ink-500;
   }
+  .field-match {
+    @apply border-emerald-500 bg-emerald-50/60 focus:border-brand-500 focus:ring-emerald-500/30
+      dark:border-emerald-400 dark:bg-emerald-500/10 dark:focus:border-emerald-400 dark:focus:ring-emerald-400/25;
+  }
+  .field-mismatch {
+    @apply border-rose-400 bg-rose-50/50 focus:border-rose-400 focus:ring-rose-400/25
+      dark:border-rose-400/70 dark:bg-rose-500/10 dark:focus:border-rose-400 dark:focus:ring-rose-400/20;
+  }
+  textarea.field {
+    @apply min-h-[5.5rem] resize-y py-3 leading-relaxed;
+  }
+  .practice-correction {
+    @apply mt-2 rounded-2xl border border-rose-200/80 bg-rose-50/70 px-3.5 py-2.5 text-sm leading-relaxed text-ink-700
+      dark:border-rose-500/20 dark:bg-rose-500/10 dark:text-ink-200;
+  }
+  .practice-correction-ok {
+    @apply mt-2 flex items-center gap-2 rounded-2xl border border-emerald-200/80 bg-emerald-50/70 px-3.5 py-2.5 text-sm font-medium text-emerald-800
+      dark:border-emerald-500/20 dark:bg-emerald-500/10 dark:text-emerald-300;
+  }
+  .corr-bad {
+    @apply mx-0.5 inline rounded-sm bg-rose-200/80 px-0.5 font-semibold text-rose-700 line-through
+      dark:bg-rose-500/25 dark:text-rose-300;
+  }
+  .corr-fix {
+    @apply mx-0.5 inline rounded-sm bg-emerald-200/70 px-0.5 font-semibold text-emerald-800
+      dark:bg-emerald-500/20 dark:text-emerald-300;
+  }
+  .corr-ok {
+    @apply text-ink-700 dark:text-ink-200;
+  }
 
   .chip {
     @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-semibold;

@@ -48,9 +48,9 @@
   everything else about unlocking is still derived from `progress`.
 - **German interface** defaults card translations to Persian and can switch to
   English in Profile.
-- **Ticking advances the card** to the next unlearned word after a short pause,
-  so learning a lesson is one tap per word. Remove the `setTimeout` in
-  `toggleLearnedForCurrent` (`public/js/views/card.js`) to turn this off.
+- **Write-to-learn.** Learners type the vocab and German sentence (sentence
+  passes at ≥80% similarity). Mismatches show a colored correction; Learned
+  turns green only when both match, and the card advances on that click.
 
 ## Adding a level later
 
