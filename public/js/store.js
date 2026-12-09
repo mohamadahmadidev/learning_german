@@ -12,6 +12,7 @@ import { computeLessonState, lessonRanges } from '../shared/lessons.mjs';
 const USER_KEY = 'lg.userId';
 const QUEUE_KEY = 'lg.syncQueue';
 const PREFS_KEY = 'lg.prefs';
+const RESUME_KEY = 'lg.resume';
 
 const listeners = new Set();
 
@@ -21,6 +22,8 @@ export const state = {
   progress: new Map(),
   /** @type {Map<string, number>} furthest unlocked lesson per level */
   unlockFloor: new Map(),
+  /** @type {Map<string, { lesson: number, wordId: number, wordIndex: number }>} */
+  resume: new Map(),
   /** @type {Array} level config from the server */
   levels: [],
   /** @type {Map<string, Array>} vocabulary entries per level */
@@ -173,9 +176,29 @@ export function levelStatus(levelId) {
 
 /* --------------------------------- session -------------------------------- */
 
+function readLocalResume() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(RESUME_KEY) ?? '{}');
+    return raw && typeof raw === 'object' ? raw : {};
+  } catch {
+    return {};
+  }
+}
+
+function writeLocalResumeForUser(userId, cursors) {
+  try {
+    const all = readLocalResume();
+    all[userId] = cursors;
+    localStorage.setItem(RESUME_KEY, JSON.stringify(all));
+  } catch {
+    /* private mode */
+  }
+}
+
 function adoptProfile(profile) {
   state.user = {
     id: profile.id,
+    username: profile.username ?? null,
     lang: profile.lang,
     level: profile.level,
     created_at: profile.created_at,
@@ -188,19 +211,46 @@ function adoptProfile(profile) {
   state.unlockFloor = new Map(
     Object.entries(profile.progress ?? {}).map(([levelId, data]) => [levelId, data.unlockedThrough ?? 1])
   );
+
+  // Prefer the server cursor; fall back to any device-local snapshot for this user.
+  const local = readLocalResume()[profile.id] ?? {};
+  const resumeEntries = Object.entries(profile.progress ?? {})
+    .map(([levelId, data]) => {
+      const cursor = data.resume ?? local[levelId] ?? null;
+      return cursor ? [levelId, cursor] : null;
+    })
+    .filter(Boolean);
+  state.resume = new Map(resumeEntries);
+  writeLocalResumeForUser(profile.id, Object.fromEntries(state.resume));
+
   setStoredUserId(profile.id);
   saveLocalPrefs({ lang: profile.lang, theme: profile.settings?.theme });
   emit('user');
   return state.user;
 }
 
-export async function createUser({ lang, level } = {}) {
-  const profile = await api.createUser({ lang, level });
+export async function createUser({ lang, level, username } = {}) {
+  const profile = await api.createUser({ lang, level, username });
   return adoptProfile(profile);
 }
 
 export async function signInWithCode(code) {
   const profile = await api.getUser(code.trim());
+  return adoptProfile(profile);
+}
+
+/** Continue with a memorable username (or fall back to the account code). */
+export async function signInWithUsernameOrCode(value) {
+  const trimmed = value.trim();
+  if (/^[A-Za-z0-9]{10,12}$/.test(trimmed)) {
+    try {
+      return await signInWithCode(trimmed);
+    } catch (err) {
+      // A string that looks like a code might still be a username; try that next.
+      if (!(err instanceof ApiError) || (err.status !== 404 && err.status !== 400)) throw err;
+    }
+  }
+  const profile = await api.getUserByUsername(trimmed);
   return adoptProfile(profile);
 }
 
@@ -225,6 +275,7 @@ export function signOut() {
   state.user = null;
   state.progress = new Map();
   state.unlockFloor = new Map();
+  state.resume = new Map();
   emit('user');
 }
 
@@ -233,6 +284,7 @@ export async function updateProfile(patch) {
   // Apply locally first so the UI reacts instantly.
   if (patch.lang) state.user.lang = patch.lang;
   if (patch.level !== undefined) state.user.level = patch.level;
+  if (patch.username !== undefined) state.user.username = patch.username;
   if (patch.settings) state.user.settings = { ...state.user.settings, ...patch.settings };
   saveLocalPrefs({ lang: state.user.lang, theme: state.user.settings.theme });
   emit('profile');
@@ -240,9 +292,13 @@ export async function updateProfile(patch) {
   try {
     const profile = await api.updateUser(state.user.id, patch);
     state.user.settings = profile.settings ?? state.user.settings;
+    state.user.username = profile.username ?? state.user.username;
     return state.user;
-  } catch {
-    // Settings are not critical; the local value stays and syncs next time.
+  } catch (err) {
+    // Username conflicts must surface; other settings stay local and sync later.
+    if (err instanceof ApiError && (err.code === 'username_taken' || err.code === 'invalid_username')) {
+      throw err;
+    }
     return state.user;
   }
 }
@@ -386,6 +442,7 @@ export function startSyncWatchers() {
   window.addEventListener('online', () => {
     retryDelay = 1000;
     flushQueue();
+    flushResume();
   });
   window.addEventListener('offline', () => {
     state.syncStatus = readQueue().length ? 'offline' : 'idle';
@@ -393,6 +450,10 @@ export function startSyncWatchers() {
   });
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') flushQueue();
+    else flushResume();
+  });
+  window.addEventListener('pagehide', () => {
+    flushResume();
   });
   state.pendingCount = readQueue().length;
   flushQueue();
@@ -401,13 +462,83 @@ export function startSyncWatchers() {
 /* ----------------------------- derived helpers ---------------------------- */
 
 /**
- * Where "continue where you left off" should go: the first unlearned word of
- * the lowest unlocked lesson that is not finished.
- * @returns {{ lesson: number, index: number, wordIndex: number } | null}
+ * Persist the exact card the learner is looking at. Written locally immediately
+ * and synced to the server (debounced) so a return visit opens the same vocab.
+ */
+let resumeTimer = null;
+let resumePending = null;
+
+export function saveResume(levelId, { lesson, wordId, wordIndex }) {
+  if (!state.user || !levelId) return;
+  const cursor = {
+    lesson: Number(lesson),
+    wordId: Number(wordId),
+    wordIndex: Number(wordIndex),
+  };
+  if (!Number.isInteger(cursor.lesson) || !Number.isInteger(cursor.wordId) || !Number.isInteger(cursor.wordIndex)) {
+    return;
+  }
+
+  const previous = state.resume.get(levelId);
+  if (
+    previous &&
+    previous.lesson === cursor.lesson &&
+    previous.wordId === cursor.wordId &&
+    previous.wordIndex === cursor.wordIndex
+  ) {
+    return;
+  }
+
+  state.resume.set(levelId, cursor);
+  writeLocalResumeForUser(state.user.id, Object.fromEntries(state.resume));
+  emit('resume');
+
+  resumePending = { levelId, cursor };
+  clearTimeout(resumeTimer);
+  resumeTimer = setTimeout(flushResume, 350);
+}
+
+export async function flushResume() {
+  clearTimeout(resumeTimer);
+  resumeTimer = null;
+  const pending = resumePending;
+  resumePending = null;
+  if (!pending || !state.user) return;
+  try {
+    await api.setResume(state.user.id, pending.levelId, pending.cursor);
+  } catch {
+    // Local cursor still holds; next navigation or visibility flush retries.
+    resumePending = pending;
+  }
+}
+
+/**
+ * Where "continue where you left off" should go.
+ * Prefers the saved cursor when that lesson is still unlocked; otherwise the
+ * first unlearned word of the lowest incomplete unlocked lesson.
+ * @returns {{ lesson: number, wordIndex: number, total: number, wordId?: number } | null}
  */
 export function resumePoint(levelId) {
   const lessons = lessonsOf(levelId);
   if (!lessons.length) return null;
+
+  const saved = state.resume.get(levelId);
+  if (saved) {
+    const lesson = lessons.find((item) => item.number === saved.lesson && item.unlocked);
+    if (lesson) {
+      let wordIndex = lesson.words.findIndex((word) => word.id === saved.wordId);
+      if (wordIndex < 0) {
+        wordIndex = Math.min(Math.max(saved.wordIndex, 0), lesson.words.length - 1);
+      }
+      return {
+        lesson: lesson.number,
+        wordIndex,
+        wordId: lesson.words[wordIndex]?.id,
+        total: lesson.words.length,
+      };
+    }
+  }
+
   const unlocked = lessons.filter((lesson) => lesson.unlocked);
   const target = unlocked.find((lesson) => !lesson.complete) ?? unlocked[unlocked.length - 1];
   if (!target) return null;
@@ -416,7 +547,32 @@ export function resumePoint(levelId) {
     0,
     target.words.findIndex((word) => !learned.has(word.id))
   );
-  return { lesson: target.number, wordIndex, total: target.words.length };
+  return {
+    lesson: target.number,
+    wordIndex,
+    wordId: target.words[wordIndex]?.id,
+    total: target.words.length,
+  };
+}
+
+/** Opening a specific lesson: restore the saved index when it matches. */
+export function lessonStartIndex(levelId, lessonNumber) {
+  const lessons = lessonsOf(levelId);
+  const lesson = lessons.find((item) => item.number === Number(lessonNumber));
+  if (!lesson) return 0;
+
+  const saved = state.resume.get(levelId);
+  if (saved && saved.lesson === lesson.number) {
+    let wordIndex = lesson.words.findIndex((word) => word.id === saved.wordId);
+    if (wordIndex < 0) {
+      wordIndex = Math.min(Math.max(saved.wordIndex, 0), lesson.words.length - 1);
+    }
+    return wordIndex;
+  }
+
+  const learned = learnedSet(levelId);
+  const firstOpen = lesson.words.findIndex((word) => !learned.has(word.id));
+  return firstOpen >= 0 ? firstOpen : 0;
 }
 
 /** Which language the card meanings use, given the interface language. */

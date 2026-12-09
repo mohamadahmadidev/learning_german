@@ -1,7 +1,8 @@
 /**
- * Profile and settings: the user's code, interface language, translation
+ * Profile and settings: username, backup code, interface language, translation
  * language, audio speed, appearance and level.
  */
+import { ApiError } from '../api.js';
 import { el, frag, icon } from '../dom.js';
 import { LANGUAGES, currentLanguage, direction, languageName, locale, t } from '../i18n.js';
 import { navigate } from '../router.js';
@@ -9,9 +10,32 @@ import { formatDate } from '../text.js';
 import { getLevelConfig, signOut, state, updateProfile } from '../store.js';
 import { applyTheme, openModal, pageHeading, toast } from '../ui.js';
 
+const USERNAME_PATTERN = /^[A-Za-z][A-Za-z0-9_]{2,23}$/;
+
 export default function profileView({ rerender, onLanguage }) {
   const user = state.user;
   const level = getLevelConfig(user.level);
+
+  /* ------------------------------- username ------------------------------ */
+
+  const usernameCard = user.username
+    ? el(
+        'section.surface.p-5',
+        {},
+        el('h2', { class: 'font-semibold', text: t('profile.yourUsername') }),
+        el('p', { class: 'mt-1 text-sm text-ink-500 dark:text-ink-400', text: t('profile.usernameNote') }),
+        el('code', {
+          class:
+            'mt-4 block select-all break-all rounded-2xl bg-ink-100 px-4 py-3 text-center text-lg font-bold tracking-wide dark:bg-ink-800',
+          dir: 'ltr',
+          text: user.username,
+        }),
+        el('p', {
+          class: 'mt-4 text-xs text-ink-400 dark:text-ink-500',
+          text: t('profile.created', { date: formatDate(user.created_at, locale()) }),
+        })
+      )
+    : usernameSetupCard(rerender);
 
   /* --------------------------------- code -------------------------------- */
 
@@ -48,16 +72,12 @@ export default function profileView({ rerender, onLanguage }) {
   );
 
   const codeCard = el(
-    'section.surface.p-5',
+    'section.surface.mt-4.p-5',
     {},
     el('h2', { class: 'font-semibold', text: t('profile.yourCode') }),
     el('p', { class: 'mt-1 text-sm text-ink-500 dark:text-ink-400', text: t('profile.codeNote') }),
     el('div.mt-4', {}, codeBox),
-    copyButton,
-    el('p', {
-      class: 'mt-4 text-xs text-ink-400 dark:text-ink-500',
-      text: t('profile.created', { date: formatDate(user.created_at, locale()) }),
-    })
+    copyButton
   );
 
   /* ------------------------------- settings ------------------------------ */
@@ -160,12 +180,21 @@ export default function profileView({ rerender, onLanguage }) {
   );
 
   function confirmSignOut() {
+    const identity = user.username || user.id;
     openModal(
       (close) =>
         frag(
           el('h2', { id: 'signout-title', class: 'text-lg font-bold', text: t('profile.signOut') }),
           el('p', { class: 'mt-2 text-ink-600 dark:text-ink-300', text: t('profile.signOutConfirm') }),
-          el('div.mt-4', {}, el('code', { class: 'block rounded-xl bg-ink-100 px-3 py-2 text-center font-bold tracking-widest dark:bg-ink-800', dir: 'ltr', text: user.id })),
+          el(
+            'div.mt-4',
+            {},
+            el('code', {
+              class: 'block rounded-xl bg-ink-100 px-3 py-2 text-center font-bold tracking-wide dark:bg-ink-800',
+              dir: 'ltr',
+              text: identity,
+            })
+          ),
           el(
             'div.mt-6.flex.gap-2',
             {},
@@ -194,7 +223,70 @@ export default function profileView({ rerender, onLanguage }) {
     );
   }
 
-  return frag(pageHeading(t('profile.heading')), codeCard, settingsCard, signOutCard);
+  return frag(pageHeading(t('profile.heading')), usernameCard, codeCard, settingsCard, signOutCard);
+}
+
+function usernameSetupCard(rerender) {
+  const error = el('p', {
+    class: 'mt-2 text-sm font-medium text-rose-600 dark:text-rose-400',
+    role: 'alert',
+    hidden: true,
+  });
+  const input = el('input', {
+    type: 'text',
+    id: 'profile-username',
+    class: 'field font-mono tracking-wide',
+    dir: 'ltr',
+    autocomplete: 'username',
+    autocapitalize: 'none',
+    spellcheck: 'false',
+    maxlength: '24',
+    placeholder: t('welcome.usernamePlaceholder'),
+  });
+
+  const form = el(
+    'form.mt-4.space-y-3',
+    { novalidate: true },
+    input,
+    el('p', { class: 'text-xs text-ink-500 dark:text-ink-400', text: t('welcome.usernameHint') }),
+    error,
+    el('button.btn-primary', { type: 'submit', class: 'w-full', text: t('profile.saveUsername') })
+  );
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const username = input.value.trim();
+    error.hidden = true;
+    if (!USERNAME_PATTERN.test(username)) {
+      error.textContent = t('welcome.invalidUsername');
+      error.hidden = false;
+      input.focus();
+      return;
+    }
+    const submit = form.querySelector('button[type="submit"]');
+    submit.disabled = true;
+    try {
+      await updateProfile({ username });
+      toast(t('profile.usernameSaved'), { tone: 'success', duration: 1800 });
+      rerender();
+    } catch (err) {
+      submit.disabled = false;
+      error.textContent =
+        err instanceof ApiError && err.code === 'username_taken'
+          ? t('welcome.usernameTaken')
+          : t('welcome.invalidUsername');
+      error.hidden = false;
+      input.focus();
+    }
+  });
+
+  return el(
+    'section.surface.p-5',
+    {},
+    el('h2', { class: 'font-semibold', text: t('profile.chooseUsername') }),
+    el('p', { class: 'mt-1 text-sm text-ink-500 dark:text-ink-400', text: t('profile.chooseUsernameNote') }),
+    form
+  );
 }
 
 function settingRow(label, hint, control) {

@@ -98,7 +98,11 @@ export default async function homeView() {
     tile('#/learned', 'check', t('nav.learned'), t('learned.count', { count: formatNumber(status.learnedCount, lang) }))
   );
 
-  return frag(pageHeading(`${t('home.greeting')}!`, t('app.tagline')), continueCard, links);
+  const greeting = state.user.username
+    ? t('home.greetingNamed', { name: state.user.username })
+    : `${t('home.greeting')}!`;
+
+  return frag(pageHeading(greeting, t('app.tagline')), continueCard, links);
 }
 
 function tile(href, iconName, title, subtitle) {

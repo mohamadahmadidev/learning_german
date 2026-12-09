@@ -1,49 +1,83 @@
 /**
- * Welcome screen: start fresh (the server mints a code) or continue with an
- * existing code from another device.
+ * Welcome screen: create an account with a username, or continue with an
+ * existing username (or the backup code from Profile).
  */
 import { ApiError } from '../api.js';
 import { el, frag, icon } from '../dom.js';
 import { currentLanguage, t } from '../i18n.js';
 import { navigate } from '../router.js';
-import { createUser, signInWithCode } from '../store.js';
+import { createUser, signInWithUsernameOrCode } from '../store.js';
 
+const USERNAME_PATTERN = /^[A-Za-z][A-Za-z0-9_]{2,23}$/;
 const CODE_PATTERN = /^[A-Za-z0-9]{10,12}$/;
 
 export default function welcomeView() {
-  const error = el('p', {
+  const createError = el('p', {
+    class: 'mt-2 text-sm font-medium text-rose-600 dark:text-rose-400',
+    role: 'alert',
+    hidden: true,
+  });
+  const continueError = el('p', {
     class: 'mt-2 text-sm font-medium text-rose-600 dark:text-rose-400',
     role: 'alert',
     hidden: true,
   });
 
-  const startButton = el(
-    'button.btn-primary',
-    { type: 'button', class: 'w-full' },
-    el('span', { text: t('welcome.start') })
-  );
-
-  const codeInput = el('input', {
+  const usernameInput = el('input', {
     type: 'text',
-    id: 'code-input',
-    class: 'field font-mono tracking-wider',
+    id: 'username-input',
+    class: 'field font-mono tracking-wide',
     dir: 'ltr',
-    autocomplete: 'off',
+    autocomplete: 'username',
     autocapitalize: 'none',
     spellcheck: 'false',
-    inputmode: 'text',
-    maxlength: '12',
-    placeholder: t('welcome.codePlaceholder'),
-    'aria-describedby': 'code-error',
+    maxlength: '24',
+    placeholder: t('welcome.usernamePlaceholder'),
+    'aria-describedby': 'username-error',
   });
-  error.id = 'code-error';
+  createError.id = 'username-error';
 
-  const codeForm = el(
+  const startForm = el(
+    'form.space-y-3',
+    { novalidate: true },
+    el('label', {
+      class: 'block text-sm font-semibold',
+      for: 'username-input',
+      text: t('welcome.usernameLabel'),
+    }),
+    usernameInput,
+    el('p', {
+      class: 'text-xs text-ink-500 dark:text-ink-400',
+      text: t('welcome.usernameHint'),
+    }),
+    createError,
+    el(
+      'button.btn-primary',
+      { type: 'submit', class: 'w-full' },
+      el('span', { text: t('welcome.start') })
+    )
+  );
+
+  const loginInput = el('input', {
+    type: 'text',
+    id: 'login-input',
+    class: 'field font-mono tracking-wider',
+    dir: 'ltr',
+    autocomplete: 'username',
+    autocapitalize: 'none',
+    spellcheck: 'false',
+    maxlength: '24',
+    placeholder: t('welcome.loginPlaceholder'),
+    'aria-describedby': 'login-error',
+  });
+  continueError.id = 'login-error';
+
+  const continueForm = el(
     'form.mt-4.space-y-3',
     { hidden: true, novalidate: true },
-    el('label', { class: 'block text-sm font-semibold', for: 'code-input', text: t('welcome.codeLabel') }),
-    codeInput,
-    error,
+    el('label', { class: 'block text-sm font-semibold', for: 'login-input', text: t('welcome.loginLabel') }),
+    loginInput,
+    continueError,
     el(
       'div.flex.gap-2',
       {},
@@ -53,9 +87,9 @@ export default function welcomeView() {
         text: t('welcome.cancel'),
         on: {
           click: () => {
-            codeForm.hidden = true;
+            continueForm.hidden = true;
             revealButton.hidden = false;
-            error.hidden = true;
+            continueError.hidden = true;
             revealButton.focus();
           },
         },
@@ -66,54 +100,77 @@ export default function welcomeView() {
   const revealButton = el('button.btn-secondary', {
     type: 'button',
     class: 'mt-3 w-full',
-    text: t('welcome.haveCode'),
+    text: t('welcome.haveAccount'),
     on: {
       click: () => {
         revealButton.hidden = true;
-        codeForm.hidden = false;
-        codeInput.focus();
+        continueForm.hidden = false;
+        loginInput.focus();
       },
     },
   });
 
-  function showError(message) {
-    error.textContent = message;
-    error.hidden = false;
+  function showCreateError(message) {
+    createError.textContent = message;
+    createError.hidden = false;
   }
 
-  startButton.addEventListener('click', async () => {
-    startButton.disabled = true;
-    startButton.textContent = t('welcome.creating');
-    error.hidden = true;
+  function showContinueError(message) {
+    continueError.textContent = message;
+    continueError.hidden = false;
+  }
+
+  startForm.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const username = usernameInput.value.trim();
+    createError.hidden = true;
+    if (!USERNAME_PATTERN.test(username)) {
+      showCreateError(t('welcome.invalidUsername'));
+      usernameInput.focus();
+      return;
+    }
+    const submit = startForm.querySelector('button[type="submit"]');
+    submit.disabled = true;
+    submit.textContent = t('welcome.creating');
     try {
-      await createUser({ lang: currentLanguage() });
+      await createUser({ lang: currentLanguage(), username });
       navigate('/levels');
     } catch (err) {
-      startButton.disabled = false;
-      startButton.textContent = t('welcome.start');
-      showError(err instanceof ApiError ? err.message : t('errors.heading'));
+      submit.disabled = false;
+      submit.textContent = t('welcome.start');
+      if (err instanceof ApiError && err.code === 'username_taken') {
+        showCreateError(t('welcome.usernameTaken'));
+      } else if (err instanceof ApiError && err.code === 'invalid_username') {
+        showCreateError(t('welcome.invalidUsername'));
+      } else {
+        showCreateError(err instanceof ApiError ? err.message : t('errors.heading'));
+      }
+      usernameInput.focus();
+      usernameInput.select();
     }
   });
 
-  codeForm.addEventListener('submit', async (event) => {
+  continueForm.addEventListener('submit', async (event) => {
     event.preventDefault();
-    const code = codeInput.value.trim();
-    error.hidden = true;
-    if (!CODE_PATTERN.test(code)) {
-      showError(t('welcome.invalidCode'));
-      codeInput.focus();
+    const value = loginInput.value.trim();
+    continueError.hidden = true;
+    if (!USERNAME_PATTERN.test(value) && !CODE_PATTERN.test(value)) {
+      showContinueError(t('welcome.invalidLogin'));
+      loginInput.focus();
       return;
     }
-    const submit = codeForm.querySelector('button[type="submit"]');
+    const submit = continueForm.querySelector('button[type="submit"]');
     submit.disabled = true;
     try {
-      await signInWithCode(code);
+      await signInWithUsernameOrCode(value);
       navigate('/');
     } catch (err) {
       submit.disabled = false;
-      showError(err instanceof ApiError && err.status === 404 ? t('welcome.notFound') : t('errors.heading'));
-      codeInput.focus();
-      codeInput.select();
+      showContinueError(
+        err instanceof ApiError && err.status === 404 ? t('welcome.notFound') : t('errors.heading')
+      );
+      loginInput.focus();
+      loginInput.select();
     }
   });
 
@@ -154,9 +211,9 @@ export default function welcomeView() {
     el(
       'section.surface.mx-auto.mt-8.max-w-md.p-6',
       { class: 'animate-fade-in' },
-      startButton,
+      startForm,
       revealButton,
-      codeForm
+      continueForm
     ),
     el('ul', { class: 'mx-auto mt-8 max-w-md space-y-3 text-sm' }, ...features)
   );

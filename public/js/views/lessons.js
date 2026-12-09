@@ -5,7 +5,7 @@ import { el, frag, icon, progressBar } from '../dom.js';
 import { locale, t } from '../i18n.js';
 import { navigate } from '../router.js';
 import { formatNumber } from '../text.js';
-import { getLevelConfig, lessonsOf, levelStatus, loadVocabulary } from '../store.js';
+import { getLevelConfig, lessonStartIndex, lessonsOf, levelStatus, loadVocabulary } from '../store.js';
 import { backLink, pageHeading, toast } from '../ui.js';
 
 export default async function lessonsView({ params }) {
@@ -67,10 +67,16 @@ export default async function lessonsView({ params }) {
           text: lesson.learned > 0 ? t('lessons.inProgress') : t('lessons.notStarted'),
         });
 
+    const startAt = lessonStartIndex(level.id, lesson.number);
+    const href =
+      startAt > 0
+        ? `#/level/${level.id}/lesson/${lesson.number}?w=${startAt}`
+        : `#/level/${level.id}/lesson/${lesson.number}`;
+
     return el(
       'a',
       {
-        href: `#/level/${level.id}/lesson/${lesson.number}`,
+        href,
         class:
           'surface flex items-center gap-4 p-4 transition hover:border-brand-300 hover:shadow-card-lg dark:hover:border-brand-500/40',
         'aria-label': t('lessons.open', { n: formatNumber(lesson.number, lang) }),

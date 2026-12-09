@@ -21,10 +21,13 @@ import {
   stripMarkers,
 } from '../text.js';
 import {
+  flushResume,
   getLevelConfig,
   isLearned,
+  lessonStartIndex,
   lessonsOf,
   loadVocabulary,
+  saveResume,
   setLearned,
   state,
   translationLanguage,
@@ -58,12 +61,17 @@ export default async function cardView({ params, query }) {
   }
 
   const words = lesson.words;
-  let index = clamp(Number.parseInt(query.w ?? '0', 10) || 0, 0, words.length - 1);
+  const requested = query.w !== undefined ? Number.parseInt(query.w, 10) : Number.NaN;
+  const initialIndex = Number.isInteger(requested)
+    ? requested
+    : lessonStartIndex(level.id, lesson.number);
+  let index = clamp(initialIndex, 0, words.length - 1);
   let flipped = false;
   let showBoth = Boolean(state.user?.settings?.showBothTranslations);
   let correctionTimer = 0;
 
   maybeShowAudioHint();
+  persistPosition();
 
   /* ------------------------------- structure ------------------------------ */
 
@@ -516,12 +524,19 @@ export default async function cardView({ params, query }) {
 
   /* ------------------------------- behaviour ------------------------------ */
 
+  function persistPosition() {
+    const word = words[index];
+    if (!word) return;
+    saveResume(level.id, { lesson: lesson.number, wordId: word.id, wordIndex: index });
+  }
+
   function go(nextIndex) {
     const target = clamp(nextIndex, 0, words.length - 1);
     if (target === index) return;
     index = target;
     stopSpeaking();
     window.history.replaceState(null, '', `#/level/${level.id}/lesson/${lesson.number}?w=${index}`);
+    persistPosition();
     renderCard();
   }
 
@@ -567,6 +582,7 @@ export default async function cardView({ params, query }) {
     if (isLearned(level.id, word.id)) return;
     if (!practiceMatches(word)) return;
     setLearned(level.id, word.id, true);
+    persistPosition();
     renderStatus();
     advanceAfterLearn();
   }
@@ -708,6 +724,8 @@ export default async function cardView({ params, query }) {
     destroy() {
       clearTimeout(correctionTimer);
       document.removeEventListener('keydown', onKeyDown);
+      persistPosition();
+      flushResume();
       stopSpeaking();
     },
   };

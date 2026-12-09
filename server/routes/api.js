@@ -2,12 +2,16 @@ import express from 'express';
 import rateLimit from 'express-rate-limit';
 import {
   USER_ID_PATTERN,
+  USERNAME_PATTERN,
   createUser,
   getProgress,
+  getResume,
   getUnlockFloors,
   getUser,
+  getUserByUsername,
   markLearned,
   raiseUnlockFloor,
+  setResume,
   unmarkLearned,
   updateUser,
 } from '../db.js';
@@ -57,10 +61,11 @@ function sanitizeSettings(input) {
   return settings;
 }
 
-/** Profile plus per-level progress and lesson state. */
+/** Profile plus per-level progress, lesson state and resume cursors. */
 function buildProfile(user) {
   const progress = getProgress(user.id);
   const floors = getUnlockFloors(user.id);
+  const resume = getResume(user.id);
   const levels = {};
   for (const level of getLevels()) {
     const learned = progress[level.id] ?? [];
@@ -71,6 +76,7 @@ function buildProfile(user) {
       total: state.total,
       unlockedThrough: state.unlockedThrough,
       lessons: state.lessons,
+      resume: resume[level.id] ?? null,
     };
   }
   return { ...user, progress: levels };
@@ -104,8 +110,39 @@ export function createApiRouter() {
     const lang = UI_LANGUAGES.includes(body.lang) ? body.lang : 'en';
     const level = getLevel(body.level)?.enabled ? body.level : null;
     const settings = sanitizeSettings(body.settings) ?? {};
-    const user = createUser({ lang, level, settings });
-    res.status(201).json(buildProfile(user));
+
+    if (typeof body.username !== 'string' || !USERNAME_PATTERN.test(body.username.trim())) {
+      return fail(
+        res,
+        400,
+        'invalid_username',
+        'Username must be 3–24 characters, start with a letter, and use only letters, digits or underscores.'
+      );
+    }
+
+    try {
+      const user = createUser({ lang, level, settings, username: body.username });
+      return res.status(201).json(buildProfile(user));
+    } catch (err) {
+      if (err.code === 'username_taken') {
+        return fail(res, 409, 'username_taken', 'That username is already taken. Pick another.');
+      }
+      if (err.code === 'invalid_username') {
+        return fail(res, 400, 'invalid_username', 'Username is invalid.');
+      }
+      throw err;
+    }
+  });
+
+  // Look up by username before the :id route so "name" is never treated as a code.
+  router.get('/users/name/:username', (req, res) => {
+    const username = req.params.username?.trim() ?? '';
+    if (!USERNAME_PATTERN.test(username)) {
+      return fail(res, 400, 'invalid_username', 'That username does not look valid.');
+    }
+    const user = getUserByUsername(username);
+    if (!user) return fail(res, 404, 'not_found', 'No account found for this username.');
+    return res.json(buildProfile(user));
   });
 
   router.get('/users/:id', requireUser, (req, res) => {
@@ -140,8 +177,30 @@ export function createApiRouter() {
       patch.settings = settings;
     }
 
-    const user = updateUser(req.user.id, patch);
-    return res.json(buildProfile(user));
+    if (body.username !== undefined) {
+      if (typeof body.username !== 'string' || !USERNAME_PATTERN.test(body.username.trim())) {
+        return fail(
+          res,
+          400,
+          'invalid_username',
+          'Username must be 3–24 characters, start with a letter, and use only letters, digits or underscores.'
+        );
+      }
+      patch.username = body.username;
+    }
+
+    try {
+      const user = updateUser(req.user.id, patch);
+      return res.json(buildProfile(user));
+    } catch (err) {
+      if (err.code === 'username_taken') {
+        return fail(res, 409, 'username_taken', 'That username is already taken. Pick another.');
+      }
+      if (err.code === 'invalid_username') {
+        return fail(res, 400, 'invalid_username', 'Username is invalid.');
+      }
+      throw err;
+    }
   });
 
   const progressPath = '/users/:id/progress/:level/:wordId';
@@ -186,6 +245,26 @@ export function createApiRouter() {
     if (wordId === null) return undefined;
     unmarkLearned(req.user.id, req.level.id, wordId);
     return res.json({ ok: true, level: req.level.id, wordId, learned: false });
+  });
+
+  router.put('/users/:id/resume/:level', writeLimiter, requireUser, requireEnabledLevel, (req, res) => {
+    const body = req.body ?? {};
+    const lesson = Number(body.lesson);
+    const wordId = Number(body.wordId);
+    const wordIndex = Number(body.wordIndex);
+
+    if (!Number.isInteger(lesson) || lesson < 1) {
+      return fail(res, 400, 'invalid_resume', 'Lesson must be a positive integer.');
+    }
+    if (!Number.isInteger(wordId) || !hasWord(req.level.id, wordId)) {
+      return fail(res, 400, 'invalid_resume', 'Word id is not part of this level.');
+    }
+    if (!Number.isInteger(wordIndex) || wordIndex < 0) {
+      return fail(res, 400, 'invalid_resume', 'Word index must be a non-negative integer.');
+    }
+
+    const cursor = setResume(req.user.id, req.level.id, { lesson, wordId, wordIndex });
+    return res.json({ ok: true, level: req.level.id, resume: cursor });
   });
 
   router.use((_req, res) => fail(res, 404, 'not_found', 'Unknown endpoint.'));

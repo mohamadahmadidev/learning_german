@@ -5,7 +5,7 @@ import { el, frag, icon, progressBar } from '../dom.js';
 import { locale, t } from '../i18n.js';
 import { navigate } from '../router.js';
 import { formatNumber } from '../text.js';
-import { learnedCount, state, updateProfile } from '../store.js';
+import { learnedCount, loadVocabulary, resumePoint, state, updateProfile } from '../store.js';
 import { pageHeading } from '../ui.js';
 // See the note in store.js: shared/ sits one level above js/ over HTTP.
 import { lessonRanges } from '../../shared/lessons.mjs';
@@ -53,7 +53,7 @@ export default function levelsView() {
       );
     }
 
-    const started = learned > 0;
+    const started = learned > 0 || state.resume.has(level.id);
     return el(
       'button',
       {
@@ -63,6 +63,16 @@ export default function levelsView() {
         on: {
           click: async () => {
             await updateProfile({ level: level.id });
+            try {
+              await loadVocabulary(level.id);
+              const resume = resumePoint(level.id);
+              if (started && resume) {
+                navigate(`/level/${level.id}/lesson/${resume.lesson}?w=${resume.wordIndex}`);
+                return;
+              }
+            } catch {
+              /* fall through to the lesson list */
+            }
             navigate(`/level/${level.id}`);
           },
         },

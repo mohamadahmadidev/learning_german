@@ -48,12 +48,16 @@ export const api = {
   getLevels: () => request('GET', 'api/levels'),
   createUser: (data) => request('POST', 'api/users', data ?? {}),
   getUser: (id) => request('GET', `api/users/${encodeURIComponent(id)}`),
+  getUserByUsername: (username) =>
+    request('GET', `api/users/name/${encodeURIComponent(username)}`),
   updateUser: (id, patch) => request('PATCH', `api/users/${encodeURIComponent(id)}`, patch),
   setLearned: (id, level, wordId, learned) =>
     request(
       learned ? 'PUT' : 'DELETE',
       `api/users/${encodeURIComponent(id)}/progress/${encodeURIComponent(level)}/${encodeURIComponent(wordId)}`
     ),
+  setResume: (id, level, cursor) =>
+    request('PUT', `api/users/${encodeURIComponent(id)}/resume/${encodeURIComponent(level)}`, cursor),
 };
 
 /** Vocabulary files are static JSON; the browser cache handles repeat visits. */
